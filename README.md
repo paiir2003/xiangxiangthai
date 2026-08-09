@@ -89,7 +89,7 @@ powershell -ExecutionPolicy Bypass -File scripts/prepare-content.ps1
 ## 微信开发者工具运行
 
 1. 安装微信开发者工具，导入本项目根目录的 `project.config.json`。
-2. 将测试 AppID 配置为项目实际 AppID；仓库中的 `touristappid` 只用于无 AppID 的本地骨架。
+2. 确认 `project.config.json` 中的 AppID 与微信公众平台项目一致，并使用管理员或已加入项目成员的微信登录开发者工具。
 3. 编译后先验证首页、场景、学习卡、收藏/还不熟、搜索和性别表达切换。
 4. 云端内容启用前，在 `miniprogram/config/content.ts` 填写已备案 HTTPS 地址，并在小程序后台配置合法域名。
 5. 当前音频全部是显式占位资源，只会提示“音频待生成”；不得把它当作音频功能验收通过。

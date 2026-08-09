@@ -3,6 +3,7 @@
 .env.*
 *.local.*
 private.config.json
+project.private.config.json
 miniprogram/private.config.json
 
 # Dependencies and temporary files
