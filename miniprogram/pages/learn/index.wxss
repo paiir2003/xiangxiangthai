@@ -7,6 +7,7 @@
 
 .category-section {
   margin-top: 30rpx;
+  width: 100%;
 }
 
 .category-header {
@@ -23,12 +24,20 @@
   align-items: center;
   justify-content: space-between;
   width: 100%;
+  box-sizing: border-box;
   background: #ffffff;
   border: 2rpx solid #eadfc9;
   border-radius: 24rpx;
   margin-bottom: 14rpx;
+  margin-left: 0;
+  margin-right: 0;
   padding: 22rpx 24rpx;
   text-align: left;
+}
+
+.lesson-copy {
+  flex: 1;
+  min-width: 0;
 }
 
 .lesson-title,
