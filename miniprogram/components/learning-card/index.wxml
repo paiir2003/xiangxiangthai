@@ -1,0 +1,33 @@
+<view wx:if="{{item && variant}}" class="learning-card">
+  <text class="context">{{variant.politenessNote}} · {{item.reviewStatus}}</text>
+  <text class="thai" lang="th">{{variant.thai}}</text>
+  <text class="romanization">{{variant.romanization}}</text>
+  <text class="pronunciation-meta">{{item.pronunciationMeta}}</text>
+  <text class="chinese-sound">中文辅助发音：{{variant.chinesePronunciation}}</text>
+
+  <button class="reveal-button" bindtap="reveal" disabled="{{revealed}}">{{revealed ? '已揭晓' : '揭晓中文意思'}}</button>
+  <view wx:if="{{revealed}}" class="meaning">
+    <text class="meaning-title">{{item.chinese}}</text>
+    <text class="usage-note">{{item.usageNote}}</text>
+  </view>
+
+  <view class="audio-grid">
+    <button class="audio-button" data-speed="normal" bindtap="play">▶ 普通{{variant.audio.normal.available ? '' : ' · 待生成'}}</button>
+    <button class="audio-button" data-speed="slow" bindtap="play">◷ 慢速{{variant.audio.slow.available ? '' : ' · 待生成'}}</button>
+  </view>
+
+  <button class="favorite-button {{favorite ? 'selected' : ''}}" bindtap="toggleFavorite">{{favorite ? '♥ 已收藏' : '♡ 收藏'}}</button>
+
+  <view class="state-grid">
+    <button class="state-button {{learningState === 'review' ? 'selected' : ''}}" data-state="review" bindtap="mark">还不熟</button>
+    <button class="state-button known {{learningState === 'known' ? 'selected' : ''}}" data-state="known" bindtap="mark">认识</button>
+  </view>
+
+  <view class="details" wx:if="{{item.breakdown.length || item.commonMistake}}">
+    <text class="details-title">词语拆解和使用说明</text>
+    <view class="breakdown-row" wx:for="{{item.breakdown}}" wx:key="order">
+      <text lang="th">{{item.thai}}</text><text>{{item.chinese}}</text>
+    </view>
+    <text wx:if="{{item.commonMistake}}" class="warning">容易读错：{{item.commonMistake}}</text>
+  </view>
+</view>

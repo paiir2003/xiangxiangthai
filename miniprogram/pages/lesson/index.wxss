@@ -1,0 +1,22 @@
+.lesson-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14rpx;
+}
+
+.progress-track {
+  height: 12rpx;
+  background: #eadfc9;
+  border-radius: 20rpx;
+  overflow: hidden;
+  margin-bottom: 24rpx;
+}
+
+.progress-value {
+  height: 100%;
+  background: #f5b800;
+}
+
+.next-button {
+  margin-top: 24rpx;
+}

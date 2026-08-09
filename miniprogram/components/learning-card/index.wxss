@@ -1,0 +1,121 @@
+.learning-card {
+  background: #ffffff;
+  border: 2rpx solid #eadfc9;
+  border-radius: 32rpx;
+  padding: 30rpx;
+}
+
+.context,
+.thai,
+.romanization,
+.pronunciation-meta,
+.chinese-sound,
+.meaning-title,
+.usage-note,
+.details-title,
+.warning {
+  display: block;
+}
+
+.context,
+.pronunciation-meta,
+.usage-note,
+.warning {
+  color: #766759;
+  font-size: 25rpx;
+}
+
+.thai {
+  font-size: 58rpx;
+  line-height: 1.5;
+  text-align: center;
+  margin: 34rpx 0 12rpx;
+  word-break: break-word;
+}
+
+.romanization,
+.pronunciation-meta {
+  text-align: center;
+}
+
+.romanization {
+  font-size: 34rpx;
+  margin-bottom: 10rpx;
+}
+
+.chinese-sound {
+  background: #fff0b0;
+  border-radius: 20rpx;
+  padding: 16rpx;
+  text-align: center;
+  margin: 24rpx 0 16rpx;
+}
+
+.reveal-button {
+  background: #f5b800;
+  color: #3e2719;
+  border-radius: 22rpx;
+}
+
+.meaning {
+  text-align: center;
+  padding: 20rpx 0 6rpx;
+}
+
+.meaning-title {
+  font-size: 38rpx;
+  font-weight: 500;
+}
+
+.audio-grid,
+.state-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+  margin-top: 20rpx;
+}
+
+.audio-button,
+.state-button,
+.favorite-button {
+  background: #ffffff;
+  border: 2rpx solid #eadfc9;
+  border-radius: 22rpx;
+  font-size: 27rpx;
+}
+
+.favorite-button {
+  margin-top: 16rpx;
+}
+
+.selected {
+  background: #fff0b0;
+  border-color: #f5b800;
+}
+
+.known.selected {
+  background: #e8f4ea;
+  border-color: #2f7d4a;
+  color: #2f7d4a;
+}
+
+.details {
+  border-top: 2rpx solid #eadfc9;
+  padding-top: 22rpx;
+  margin-top: 24rpx;
+}
+
+.details-title {
+  font-weight: 500;
+  margin-bottom: 14rpx;
+}
+
+.breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10rpx 0;
+}
+
+.warning {
+  margin-top: 12rpx;
+}

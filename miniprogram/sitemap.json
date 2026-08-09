@@ -1,0 +1,4 @@
+{
+  "desc": "象象泰语内部 MVP",
+  "rules": [{ "action": "allow", "page": "*" }]
+}

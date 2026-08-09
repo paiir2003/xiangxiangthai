@@ -1,0 +1,29 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/learn/index",
+    "pages/profile/index",
+    "pages/onboarding/index",
+    "pages/lesson/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "象象泰语",
+    "navigationBarBackgroundColor": "#FFF9EC",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FFF9EC",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#766759",
+    "selectedColor": "#4A2A18",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/home/index", "text": "首页" },
+      { "pagePath": "pages/learn/index", "text": "学习" },
+      { "pagePath": "pages/profile/index", "text": "我的" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

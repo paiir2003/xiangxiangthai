@@ -1,0 +1,45 @@
+.onboarding-page {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  padding-top: 80rpx;
+}
+
+.brand-avatar {
+  width: 240rpx;
+  height: 240rpx;
+  border-radius: 50%;
+  align-self: center;
+  margin-bottom: 36rpx;
+}
+
+.welcome-title {
+  text-align: center;
+  font-size: 44rpx;
+  font-weight: 500;
+  margin-bottom: 18rpx;
+}
+
+.welcome-copy,
+.notice {
+  color: #766759;
+  text-align: center;
+  line-height: 1.65;
+}
+
+.gender-button {
+  margin-top: 24rpx;
+  width: 100%;
+  border-radius: 24rpx;
+}
+
+.female-button {
+  background: #fff0b0;
+  color: #4a2a18;
+}
+
+.notice {
+  font-size: 24rpx;
+  margin-top: 28rpx;
+}

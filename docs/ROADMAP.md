@@ -42,6 +42,8 @@
 
 ## M3：样例内容链路
 
+状态：本地链路已完成；真实 HTTPS 上传、微信开发者工具拉取和回退演练待云环境配置后验收。
+
 交付：
 
 - 微信原生小程序工程骨架；
@@ -132,4 +134,3 @@
 5. `feat: complete MVP learning loop`
 6. `content: add internal MVP course set`
 7. `fix: resolve internal testing issues`
-

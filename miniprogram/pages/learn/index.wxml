@@ -1,0 +1,25 @@
+<view class="page">
+  <input class="search-input" type="text" placeholder="搜索：不要辣、去机场……" value="{{searchKeyword}}" bindinput="onSearchInput" />
+
+  <view wx:if="{{searchKeyword}}" class="search-results">
+    <text class="section-title">搜索结果</text>
+    <button class="result-row" wx:for="{{searchResults}}" wx:key="id" data-id="{{item.lessonId}}" bindtap="openLesson">
+      <text>{{item.chinese}}</text><text class="thai-preview">{{item.thai}}</text>
+    </button>
+    <text wx:if="{{searchResults.length === 0}}" class="secondary-text">没有找到相关表达</text>
+  </view>
+
+  <block wx:else>
+    <view wx:for="{{categories}}" wx:key="id" class="category-section">
+      <view class="category-header">
+        <text class="section-title category-name">{{item.title}}</text>
+        <text class="secondary-text">{{item.description}}</text>
+      </view>
+      <button class="lesson-row" wx:for="{{item.lessons}}" wx:for-item="lesson" wx:key="id" data-id="{{lesson.id}}" bindtap="openLesson">
+        <view><text class="lesson-title">{{lesson.title}}</text><text class="secondary-text">{{lesson.summary}}</text></view>
+        <text>›</text>
+      </button>
+      <text wx:if="{{item.lessons.length === 0}}" class="secondary-text empty-copy">内容准备中</text>
+    </view>
+  </block>
+</view>

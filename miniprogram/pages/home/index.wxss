@@ -1,0 +1,76 @@
+.brand-row,
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-row {
+  justify-content: flex-start;
+  gap: 20rpx;
+  margin-bottom: 28rpx;
+}
+
+.brand-avatar {
+  width: 104rpx;
+  height: 104rpx;
+  border-radius: 50%;
+}
+
+.brand-name,
+.brand-subtitle,
+.category-title {
+  display: block;
+}
+
+.brand-name {
+  font-size: 38rpx;
+  font-weight: 500;
+}
+
+.daily-card {
+  background: #fff3c4;
+  border-color: #f5b800;
+}
+
+.card-title,
+.category-title {
+  font-weight: 500;
+}
+
+.lesson-heading {
+  margin: 10rpx 0 24rpx;
+}
+
+.progress-track {
+  height: 14rpx;
+  background: #eadfc9;
+  border-radius: 20rpx;
+  overflow: hidden;
+  margin-top: 22rpx;
+}
+
+.progress-value {
+  height: 100%;
+  background: #f5b800;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18rpx;
+}
+
+.category-card {
+  min-height: 160rpx;
+  background: #ffffff;
+  border: 2rpx solid #eadfc9;
+  border-radius: 28rpx;
+  padding: 24rpx;
+  text-align: left;
+}
+
+.update-notice {
+  display: block;
+  text-align: center;
+}

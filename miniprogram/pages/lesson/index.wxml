@@ -1,0 +1,17 @@
+<view class="page lesson-page">
+  <view class="lesson-header">
+    <text>{{lessonTitle}}</text>
+    <text class="secondary-text">{{currentNumber}} / {{total}}</text>
+  </view>
+  <view class="progress-track"><view class="progress-value" style="width: {{percent}}%"></view></view>
+  <learning-card
+    item="{{item}}"
+    variant="{{variant}}"
+    favorite="{{favorite}}"
+    learning-state="{{learningState}}"
+    bindplay="onPlay"
+    bindfavorite="onFavorite"
+    bindmark="onMark"
+  />
+  <button class="primary-button next-button" bindtap="nextItem">下一句</button>
+</view>

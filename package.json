@@ -1,0 +1,13 @@
+{
+  "name": "xiangxiang-thai-miniprogram",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "象象泰语微信原生小程序",
+  "scripts": {
+    "content:export": "powershell -ExecutionPolicy Bypass -File scripts/export-workbook.ps1",
+    "content:build": "node scripts/build-content.mjs",
+    "test": "node --test scripts/*.test.mjs tests/*.test.mjs",
+    "validate": "node scripts/validate-project.mjs"
+  }
+}

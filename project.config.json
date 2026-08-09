@@ -1,0 +1,16 @@
+{
+  "description": "象象泰语微信原生小程序",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "miniprogram/",
+  "appid": "touristappid",
+  "projectname": "xiangxiang-thai",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "useCompilerPlugins": ["typescript"],
+    "urlCheck": true
+  },
+  "condition": {}
+}

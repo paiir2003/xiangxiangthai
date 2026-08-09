@@ -1,0 +1,41 @@
+.stats-card,
+.gender-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+  text-align: center;
+}
+
+.stat-value,
+.version {
+  display: block;
+}
+
+.stat-value {
+  font-size: 42rpx;
+  font-weight: 500;
+}
+
+.settings-title {
+  margin-top: 0;
+}
+
+.gender-grid {
+  grid-template-columns: 1fr 1fr;
+}
+
+.gender-button,
+.clear-button {
+  border-radius: 22rpx;
+  background: #ffffff;
+  border: 2rpx solid #eadfc9;
+}
+
+.gender-button.selected {
+  background: #fff0b0;
+  border-color: #f5b800;
+}
+
+.clear-button {
+  color: #a34237;
+}

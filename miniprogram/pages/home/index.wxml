@@ -1,0 +1,29 @@
+<view class="page home-page">
+  <view class="brand-row">
+    <image class="brand-avatar" src="/assets/brand/avatar.png" mode="aspectFill" />
+    <view>
+      <text class="brand-name">象象泰语</text>
+      <text class="secondary-text brand-subtitle">สวัสดี · 今天也学 5 句</text>
+    </view>
+  </view>
+
+  <view class="card daily-card">
+    <view class="row"><text class="card-title">每日 5 句</text><text>{{dailyCount}} / 5</text></view>
+    <view class="progress-track"><view class="progress-value" style="width: {{dailyPercent}}%"></view></view>
+  </view>
+
+  <view class="card">
+    <text class="secondary-text">继续学习</text>
+    <view class="row lesson-heading"><text class="card-title">{{continueTitle}}</text><text>{{continueProgress}}</text></view>
+    <button class="primary-button" bindtap="continueLearning">继续学习</button>
+  </view>
+
+  <text wx:if="{{updateNotice}}" class="secondary-text update-notice">{{updateNotice}}</text>
+  <text class="section-title">常用场景</text>
+  <view class="category-grid">
+    <button class="category-card" wx:for="{{categories}}" wx:key="id" data-id="{{item.id}}" bindtap="openCategory">
+      <text class="category-title">{{item.title}}</text>
+      <text class="secondary-text">{{item.description}}</text>
+    </button>
+  </view>
+</view>

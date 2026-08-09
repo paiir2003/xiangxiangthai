@@ -1,0 +1,8 @@
+<view class="page onboarding-page">
+  <image class="brand-avatar" src="/assets/brand/avatar.png" mode="aspectFill" />
+  <text class="welcome-title">欢迎来到象象泰语</text>
+  <text class="welcome-copy">先选择你希望优先学习的表达方式，之后可以在“我的”中修改。</text>
+  <button class="primary-button gender-button" data-gender="male" bindtap="chooseGender">学习男性表达</button>
+  <button class="gender-button female-button" data-gender="female" bindtap="chooseGender">学习女性表达</button>
+  <text class="notice">选择只影响礼貌词和对应音频，不会限制课程内容。</text>
+</view>

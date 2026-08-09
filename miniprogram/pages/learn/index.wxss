@@ -1,0 +1,50 @@
+.search-input {
+  background: #ffffff;
+  border: 2rpx solid #eadfc9;
+  border-radius: 24rpx;
+  padding: 22rpx 26rpx;
+}
+
+.category-section {
+  margin-top: 30rpx;
+}
+
+.category-header {
+  margin-bottom: 14rpx;
+}
+
+.category-name {
+  margin-bottom: 6rpx;
+}
+
+.lesson-row,
+.result-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: #ffffff;
+  border: 2rpx solid #eadfc9;
+  border-radius: 24rpx;
+  margin-bottom: 14rpx;
+  padding: 22rpx 24rpx;
+  text-align: left;
+}
+
+.lesson-title,
+.thai-preview,
+.empty-copy {
+  display: block;
+}
+
+.lesson-title {
+  font-weight: 500;
+}
+
+.thai-preview {
+  font-size: 32rpx;
+}
+
+.empty-copy {
+  padding: 18rpx 0;
+}
