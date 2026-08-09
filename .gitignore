@@ -1,0 +1,16 @@
+# Local secrets and machine-specific settings
+.env
+.env.*
+*.local.*
+private.config.json
+miniprogram/private.config.json
+
+# Dependencies and temporary files
+node_modules/
+.tmp/
+*.log
+*.inspect.ndjson
+
+# Generated cloud content is rebuilt from the workbook
+content/generated/*
+!content/generated/.gitkeep
