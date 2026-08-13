@@ -7,11 +7,10 @@
   <learning-card
     item="{{item}}"
     variant="{{variant}}"
+    breakdown="{{breakdown}}"
     favorite="{{favorite}}"
-    learning-state="{{learningState}}"
     bindplay="onPlay"
     bindfavorite="onFavorite"
-    bindmark="onMark"
   />
-  <button class="primary-button next-button" bindtap="nextItem">下一句</button>
+  <button class="primary-button next-button" bindtap="nextItem">{{nextButtonText}}</button>
 </view>

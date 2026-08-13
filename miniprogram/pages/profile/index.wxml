@@ -2,7 +2,6 @@
   <view class="card stats-card">
     <view><text class="stat-value">{{studiedCount}}</text><text class="secondary-text">已学习</text></view>
     <view><text class="stat-value">{{favoriteCount}}</text><text class="secondary-text">收藏</text></view>
-    <view><text class="stat-value">{{reviewCount}}</text><text class="secondary-text">待复习</text></view>
   </view>
 
   <view class="card">

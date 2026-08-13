@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "v2026.08.003",
+  "minimumAppVersion": "0.1.0",
+  "channel": "internal",
+  "containsUnreviewedContent": true,
+  "contentFile": "content.json",
+  "contentBytes": 91206,
+  "counts": {
+    "categories": 8,
+    "lessons": 8,
+    "items": 25,
+    "dialogues": 1
+  }
+}

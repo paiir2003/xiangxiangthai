@@ -60,20 +60,28 @@ export function validateSource(source) {
     requireText(item.reviewStatus, `LearningItem ${item.id}.reviewStatus`, errors);
     const itemVariants = source.variants.filter((variant) => variant.itemId === item.id);
     if (!itemVariants.length) errors.push(`LearningItem ${item.id} 没有表达变体`);
+    const itemBreakdown = source.breakdown.filter((part) => part.itemId === item.id);
+    if (!itemBreakdown.length) errors.push(`LearningItem ${item.id} 没有词语拆解`);
   }
 
   for (const variant of source.variants) {
     if (!items.has(variant.itemId)) errors.push(`Variant ${variant.id} 引用了不存在的 LearningItem：${variant.itemId}`);
     requireText(variant.thai, `Variant ${variant.id}.thai`, errors);
-    requireText(variant.romanization, `Variant ${variant.id}.romanization`, errors);
-    requireText(variant.chinesePronunciation, `Variant ${variant.id}.chinesePronunciation`, errors);
+    requireText(variant.romanization, `Variant ${variant.id}.romanization（带声调罗马音）`, errors);
     if (!audio.has(variant.audioNormalId)) errors.push(`Variant ${variant.id} 普通音频不存在：${variant.audioNormalId}`);
-    if (!audio.has(variant.audioSlowId)) errors.push(`Variant ${variant.id} 慢速音频不存在：${variant.audioSlowId}`);
   }
 
   for (const asset of source.audio) {
     if (!items.has(asset.itemId)) errors.push(`Audio ${asset.id} 引用了不存在的 LearningItem：${asset.itemId}`);
     requireText(asset.path, `Audio ${asset.id}.path`, errors);
+  }
+
+  for (const part of source.breakdown) {
+    if (!items.has(part.itemId)) errors.push(`Breakdown 引用了不存在的 LearningItem：${part.itemId}`);
+    requireText(part.thai, `Breakdown ${part.itemId}.thai`, errors);
+    requireText(part.romanization, `Breakdown ${part.itemId}.romanization`, errors);
+    requireText(part.chinese, `Breakdown ${part.itemId}.chinese`, errors);
+    requireText(part.note, `Breakdown ${part.itemId}.note`, errors);
   }
 
   for (const dialogue of source.dialogues) {
@@ -93,17 +101,14 @@ export function buildBundle(source, contentVersion) {
   const variantsByItem = new Map();
   for (const variant of source.variants) {
     const normal = audioById.get(variant.audioNormalId);
-    const slow = audioById.get(variant.audioSlowId);
     const entry = {
       id: variant.id,
       type: variant.type,
       thai: variant.thai,
       romanization: variant.romanization,
-      chinesePronunciation: variant.chinesePronunciation,
       politenessNote: variant.politenessNote || "",
       audio: {
         normal: { id: normal.id, path: normal.path, available: normal.reviewStatus === "已通过" },
-        slow: { id: slow.id, path: slow.path, available: slow.reviewStatus === "已通过" },
       },
       reviewStatus: variant.reviewStatus,
     };
@@ -166,7 +171,7 @@ async function writeJson(filePath, value) {
   await fs.writeFile(filePath, `${JSON.stringify(value, null, 2)}\n`, "utf8");
 }
 
-export async function buildContent({ contentVersion = process.env.CONTENT_VERSION || "v2026.08.002" } = {}) {
+export async function buildContent({ contentVersion = process.env.CONTENT_VERSION || "v2026.08.004" } = {}) {
   const sourcePath = path.join(projectRoot, "content", "source", "content-source.json");
   const source = JSON.parse(await fs.readFile(sourcePath, "utf8"));
   const bundle = buildBundle(source, contentVersion);

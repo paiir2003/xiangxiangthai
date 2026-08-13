@@ -1,4 +1,5 @@
 .learning-card {
+  position: relative;
   background: #ffffff;
   border: 2rpx solid #eadfc9;
   border-radius: 32rpx;
@@ -9,12 +10,22 @@
 .thai,
 .romanization,
 .pronunciation-meta,
-.chinese-sound,
+.meaning-label,
 .meaning-title,
 .usage-note,
 .details-title,
-.warning {
+.warning,
+.breakdown-thai,
+.breakdown-romanization,
+.breakdown-chinese,
+.breakdown-note {
   display: block;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .context,
@@ -29,7 +40,7 @@
   font-size: 58rpx;
   line-height: 1.5;
   text-align: center;
-  margin: 34rpx 0 12rpx;
+  margin: 30rpx 0 12rpx;
   word-break: break-word;
 }
 
@@ -40,26 +51,44 @@
 
 .romanization {
   font-size: 34rpx;
-  margin-bottom: 10rpx;
+  color: #4a2a18;
+  margin-bottom: 12rpx;
 }
 
-.chinese-sound {
-  background: #fff0b0;
-  border-radius: 20rpx;
-  padding: 16rpx;
-  text-align: center;
-  margin: 24rpx 0 16rpx;
+.favorite-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72rpx;
+  height: 72rpx;
+  min-width: 72rpx;
+  margin: -14rpx -12rpx 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
 }
 
-.reveal-button {
-  background: #f5b800;
-  color: #3e2719;
-  border-radius: 22rpx;
+.favorite-icon::after {
+  border: 0;
+}
+
+.favorite-image {
+  width: 42rpx;
+  height: 42rpx;
 }
 
 .meaning {
   text-align: center;
-  padding: 20rpx 0 6rpx;
+  background: #fff6d3;
+  border-radius: 20rpx;
+  padding: 20rpx 18rpx;
+  margin: 24rpx 0 20rpx;
+}
+
+.meaning-label {
+  color: #8b7968;
+  font-size: 23rpx;
+  margin-bottom: 6rpx;
 }
 
 .meaning-title {
@@ -67,52 +96,15 @@
   font-weight: 500;
 }
 
-.audio-grid,
-.state-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16rpx;
-  margin-top: 20rpx;
-}
-
-.audio-button,
-.state-button,
-.favorite-button {
+.audio-button {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
   background: #ffffff;
   border: 2rpx solid #eadfc9;
   border-radius: 22rpx;
   font-size: 27rpx;
-}
-
-.audio-button,
-.state-button {
-  box-sizing: border-box;
-  min-width: 0;
-  width: 100%;
-  margin-left: 0;
-  margin-right: 0;
-  padding-left: 8rpx;
-  padding-right: 8rpx;
-  white-space: nowrap;
-}
-
-.favorite-button {
-  box-sizing: border-box;
-  width: 100%;
-  margin-left: 0;
-  margin-right: 0;
-  margin-top: 16rpx;
-}
-
-.selected {
-  background: #fff0b0;
-  border-color: #f5b800;
-}
-
-.known.selected {
-  background: #e8f4ea;
-  border-color: #2f7d4a;
-  color: #2f7d4a;
+  color: #4a2a18;
 }
 
 .details {
@@ -123,13 +115,46 @@
 
 .details-title {
   font-weight: 500;
-  margin-bottom: 14rpx;
+  margin-bottom: 8rpx;
 }
 
 .breakdown-row {
   display: flex;
-  justify-content: space-between;
-  padding: 10rpx 0;
+  gap: 20rpx;
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid #f1e8d9;
+}
+
+.breakdown-row:last-of-type {
+  border-bottom: 0;
+}
+
+.breakdown-word {
+  width: 38%;
+  flex-shrink: 0;
+}
+
+.breakdown-thai {
+  font-size: 31rpx;
+  line-height: 1.4;
+}
+
+.breakdown-romanization,
+.breakdown-note {
+  color: #766759;
+  font-size: 23rpx;
+  line-height: 1.45;
+  margin-top: 4rpx;
+}
+
+.breakdown-explanation {
+  flex: 1;
+  min-width: 0;
+}
+
+.breakdown-chinese {
+  font-size: 27rpx;
+  line-height: 1.4;
 }
 
 .warning {

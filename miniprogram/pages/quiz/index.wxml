@@ -1,0 +1,32 @@
+<view class="page quiz-page">
+  <view class="quiz-header">
+    <text class="lesson-name">{{lessonTitle}}</text>
+    <text class="secondary-text">{{currentNumber}} / {{total}}</text>
+  </view>
+  <view class="progress-track"><view class="progress-value" style="width: {{percent}}%"></view></view>
+
+  <text class="question-title">请选择正确的泰语表达</text>
+  <view class="prompt-card">
+    <text class="prompt-text">{{prompt}}</text>
+    <button class="prompt-audio" bindtap="playPrompt" aria-label="播放题目发音">
+      <image class="prompt-audio-icon" src="/assets/icons/volume-up-fill.svg" mode="aspectFit"></image>
+    </button>
+  </view>
+
+  <view class="options-grid">
+    <button
+      wx:for="{{options}}"
+      wx:key="itemId"
+      class="answer-card {{selectedId === item.itemId ? 'selected' : ''}} {{confirmed && item.itemId === correctId ? 'correct' : ''}} {{confirmed && selectedId === item.itemId && item.itemId !== correctId ? 'wrong' : ''}}"
+      data-id="{{item.itemId}}"
+      bindtap="selectOption"
+    >
+      <text class="answer-thai" lang="th">{{item.thai}}</text>
+      <text class="answer-romanization">{{item.romanization}}</text>
+      <text wx:if="{{confirmed && item.itemId === correctId}}" class="answer-result">正确答案</text>
+      <text wx:if="{{confirmed && selectedId === item.itemId && item.itemId !== correctId}}" class="answer-result wrong-text">再复习一下</text>
+    </button>
+  </view>
+
+  <button class="confirm-button" disabled="{{!selectedId}}" bindtap="confirmAnswer">{{confirmText}}</button>
+</view>

@@ -49,16 +49,16 @@ $schemas = [ordered]@{
         sheet = "表达变体"
         columns = [ordered]@{
             id = "variant_id*"; itemId = "学习卡 ID*"; type = "表达类型*"; thai = "泰文*"
-            romanization = "常见罗马转写*"; chinesePronunciation = "中文辅助发音*"
-            audioNormalId = "普通音频 ID*"; audioSlowId = "慢速音频 ID*"; politenessNote = "礼貌/语气说明"
+            romanization = "带声调罗马音*"
+            audioNormalId = "普通音频 ID*"; politenessNote = "礼貌/语气说明"
             reviewStatus = "审核状态*"; reviewNote = "审核备注"; contentVersion = "内容版本*"
         }
     }
     breakdown = [ordered]@{
         sheet = "词语拆解"
         columns = [ordered]@{
-            itemId = "学习卡 ID*"; order = "片段排序*"; thai = "泰文*"; romanization = "罗马转写*"
-            chinese = "中文意思*"; note = "补充说明"; reviewStatus = "审核状态*"
+            itemId = "学习卡 ID*"; order = "片段排序*"; thai = "泰文*"; romanization = "带声调罗马音*"
+            chinese = "独立中文意思*"; note = "独立用法说明*"; reviewStatus = "审核状态*"
         }
     }
     dialogues = [ordered]@{

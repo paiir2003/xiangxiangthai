@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import content from "../content/generated/v2026.08.002/content.json" with { type: "json" };
-import { lessonProgress, searchItems, selectVariant, todayKey } from "../miniprogram/utils/learning.ts";
+import content from "../cloud-dist/v2026.08.004/content.json" with { type: "json" };
+import { buildLessonQuiz, lessonProgress, searchItems, selectVariant, todayKey } from "../miniprogram/utils/learning.ts";
 
 test("gender-specific variants and neutral fallback are selected", () => {
   const greeting = content.items.find((item) => item.id === "item_basic_001");
@@ -22,4 +22,20 @@ test("lesson progress counts studied items", () => {
 
 test("today key uses local calendar date", () => {
   assert.equal(todayKey(new Date(2026, 7, 9, 8, 0, 0)), "2026-08-09");
+});
+
+test("lesson quiz includes every lesson item with four unique options", () => {
+  const questions = buildLessonQuiz(content, "lesson_basic_01", "male");
+  assert.equal(questions.length, 5);
+  assert.ok(questions.every((question) => question.options.length === 4));
+  assert.ok(questions.every((question) => new Set(question.options.map((option) => option.itemId)).size === 4));
+  assert.ok(questions.every((question) => question.options.some((option) => option.itemId === question.correctItemId)));
+});
+
+test("every release lesson generates a five-question quiz", () => {
+  for (const { id: lessonId } of content.lessons) {
+    const questions = buildLessonQuiz(content, lessonId, "female");
+    assert.equal(questions.length, 5);
+    assert.ok(questions.every((question) => question.options.length === 4));
+  }
 });

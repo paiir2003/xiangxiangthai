@@ -1,7 +1,7 @@
 import { audioService } from "../../services/audio-service";
 import { contentService } from "../../services/content-service";
 import { storageService } from "../../services/storage-service";
-import type { ItemVariant, LearningItem, LearningState } from "../../types/content";
+import type { BreakdownPart, ItemVariant, LearningItem } from "../../types/content";
 import { selectVariant } from "../../utils/learning";
 
 Page({
@@ -15,8 +15,9 @@ Page({
     percent: 0,
     item: null as LearningItem | null,
     variant: null as ItemVariant | null,
+    breakdown: [] as BreakdownPart[],
     favorite: false,
-    learningState: "" as LearningState | "",
+    nextButtonText: "下一句",
   },
 
   onLoad(query: { lessonId?: string }) {
@@ -40,20 +41,22 @@ Page({
     const item = bundle.items.find((entry) => entry.id === itemId);
     if (!item) return;
     const progress = storageService.getProgress();
+    const variant = selectVariant(item, storageService.getGender());
     this.setData({
       currentIndex: index,
       currentNumber: index + 1,
       percent: this.data.total ? (index + 1) / this.data.total * 100 : 0,
       item,
-      variant: selectVariant(item, storageService.getGender()),
+      variant,
+      breakdown: item.breakdown.filter((part) => variant.thai.includes(part.thai)),
       favorite: progress.favorites.includes(item.id),
-      learningState: progress.itemStates[item.id] || "",
+      nextButtonText: index + 1 >= this.data.itemIds.length ? "开始测试" : "下一句",
     });
   },
 
-  onPlay(event: { detail: { speed: "normal" | "slow" } }) {
+  onPlay() {
     if (!this.data.variant) return;
-    audioService.play(this.data.variant.audio[event.detail.speed]);
+    audioService.play(this.data.variant.audio.normal);
   },
 
   onFavorite() {
@@ -62,15 +65,10 @@ Page({
     this.setData({ favorite: progress.favorites.includes(this.data.item.id) });
   },
 
-  onMark(event: { detail: { state: LearningState } }) {
-    if (!this.data.item) return;
-    storageService.markItem(this.data.item.id, this.data.lessonId, event.detail.state);
-    this.setData({ learningState: event.detail.state });
-  },
-
   nextItem() {
+    if (this.data.item) storageService.markItem(this.data.item.id, this.data.lessonId, "known");
     if (this.data.currentIndex + 1 >= this.data.itemIds.length) {
-      wx.showToast({ title: "本课已完成", icon: "success" });
+      wx.navigateTo({ url: `/pages/quiz/index?lessonId=${this.data.lessonId}` });
       return;
     }
     this.showItem(this.data.currentIndex + 1);

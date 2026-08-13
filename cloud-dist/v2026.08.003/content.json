@@ -1,0 +1,2884 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "contentVersion": "v2026.08.003",
+    "channel": "internal",
+    "containsUnreviewedContent": true
+  },
+  "categories": [
+    {
+      "id": "cat_pronunciation",
+      "title": "发音入门",
+      "description": "够用就好的发音、声调和少量字母基础",
+      "order": 10,
+      "status": "启用",
+      "cover": ""
+    },
+    {
+      "id": "cat_basic",
+      "title": "基础交流",
+      "description": "问候、感谢与日常基础表达",
+      "order": 20,
+      "status": "启用",
+      "cover": ""
+    },
+    {
+      "id": "cat_food",
+      "title": "点餐",
+      "description": "餐厅与街边摊常用表达",
+      "order": 30,
+      "status": "启用",
+      "cover": ""
+    },
+    {
+      "id": "cat_transport",
+      "title": "交通",
+      "description": "打车、公共交通与问路",
+      "order": 40,
+      "status": "启用",
+      "cover": ""
+    },
+    {
+      "id": "cat_shopping",
+      "title": "购物",
+      "description": "询价、选择与结账",
+      "order": 50,
+      "status": "启用",
+      "cover": ""
+    },
+    {
+      "id": "cat_stay",
+      "title": "住宿",
+      "description": "入住、设施与基础沟通",
+      "order": 60,
+      "status": "启用",
+      "cover": ""
+    },
+    {
+      "id": "cat_emergency",
+      "title": "紧急情况",
+      "description": "求助与必要沟通",
+      "order": 70,
+      "status": "启用",
+      "cover": ""
+    },
+    {
+      "id": "cat_nightlife",
+      "title": "酒吧与夜生活",
+      "description": "基础消费与轻度社交",
+      "order": 80,
+      "status": "启用",
+      "cover": ""
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson_pron_01",
+      "categoryId": "cat_pronunciation",
+      "title": "先听懂声音和声调",
+      "summary": "认识泰语发音的基本特点",
+      "order": 10,
+      "estimatedMinutes": 8,
+      "itemIds": [
+        "item_pron_001"
+      ],
+      "dialogueIds": [],
+      "status": "草稿"
+    },
+    {
+      "id": "lesson_basic_01",
+      "categoryId": "cat_basic",
+      "title": "第一次见面",
+      "summary": "学习问候、感谢和礼貌回应",
+      "order": 10,
+      "estimatedMinutes": 8,
+      "itemIds": [
+        "item_basic_001",
+        "item_basic_002",
+        "item_basic_003",
+        "item_basic_004"
+      ],
+      "dialogueIds": [
+        "dialogue_basic_001"
+      ],
+      "status": "草稿"
+    },
+    {
+      "id": "lesson_food_01",
+      "categoryId": "cat_food",
+      "title": "进店点餐",
+      "summary": "菜单、口味与结账",
+      "order": 10,
+      "estimatedMinutes": 8,
+      "itemIds": [
+        "item_food_001",
+        "item_food_002",
+        "item_food_003"
+      ],
+      "dialogueIds": [],
+      "status": "草稿"
+    },
+    {
+      "id": "lesson_transport_01",
+      "categoryId": "cat_transport",
+      "title": "打车去机场",
+      "summary": "说明目的地和询问价格",
+      "order": 10,
+      "estimatedMinutes": 8,
+      "itemIds": [
+        "item_transport_001",
+        "item_transport_002"
+      ],
+      "dialogueIds": [],
+      "status": "草稿"
+    },
+    {
+      "id": "lesson_nightlife_01",
+      "categoryId": "cat_nightlife",
+      "title": "点单与轻度社交",
+      "summary": "酒吧基础消费与轻度社交",
+      "order": 10,
+      "estimatedMinutes": 8,
+      "itemIds": [
+        "item_night_001",
+        "item_night_002",
+        "item_night_003"
+      ],
+      "dialogueIds": [],
+      "status": "草稿"
+    },
+    {
+      "id": "lesson_shopping_01",
+      "categoryId": "cat_shopping",
+      "title": "买东西与结账",
+      "summary": "询价、讲价、选购和付款",
+      "order": 10,
+      "estimatedMinutes": 8,
+      "itemIds": [
+        "item_shopping_001",
+        "item_shopping_002",
+        "item_shopping_003",
+        "item_shopping_004"
+      ],
+      "dialogueIds": [],
+      "status": "草稿"
+    },
+    {
+      "id": "lesson_stay_01",
+      "categoryId": "cat_stay",
+      "title": "办理入住",
+      "summary": "预订、入住、网络和设施沟通",
+      "order": 10,
+      "estimatedMinutes": 8,
+      "itemIds": [
+        "item_stay_001",
+        "item_stay_002",
+        "item_stay_003",
+        "item_stay_004"
+      ],
+      "dialogueIds": [],
+      "status": "草稿"
+    },
+    {
+      "id": "lesson_emergency_01",
+      "categoryId": "cat_emergency",
+      "title": "紧急求助",
+      "summary": "呼救、报警、救护车和就医",
+      "order": 10,
+      "estimatedMinutes": 8,
+      "itemIds": [
+        "item_emergency_001",
+        "item_emergency_002",
+        "item_emergency_003",
+        "item_emergency_004"
+      ],
+      "dialogueIds": [],
+      "status": "草稿"
+    }
+  ],
+  "items": [
+    {
+      "id": "item_pron_001",
+      "lessonId": "lesson_pron_01",
+      "order": 10,
+      "chinese": "长音示例：乌鸦",
+      "usageNote": "用于认识泰语长音，正式讲解待专业人员补充",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "不要把单个辅音孤立读成固定中文音节",
+      "searchKeywords": [
+        "发音",
+        "长音",
+        "乌鸦"
+      ],
+      "tags": [
+        "发音入门",
+        "长音"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_pron_001_neutral",
+          "type": "中性",
+          "thai": "กา",
+          "romanization": "gaa",
+          "politenessNote": "发音示例",
+          "audio": {
+            "normal": {
+              "id": "audio_pron_001_neutral_normal",
+              "path": "audio/item_pron_001/neutral-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_pron_001_neutral_slow",
+              "path": "audio/item_pron_001/neutral-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "กา",
+          "romanization": "gaa",
+          "chinese": "乌鸦",
+          "note": "名词；这里也用于示范长元音 aa 和中平调。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_basic_001",
+      "lessonId": "lesson_basic_01",
+      "order": 10,
+      "chinese": "你好",
+      "usageNote": "初次见面或日常问候",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "注意长短音与句末礼貌词",
+      "searchKeywords": [
+        "你好",
+        "问候",
+        "打招呼"
+      ],
+      "tags": [
+        "基础交流",
+        "问候"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_basic_001_male",
+          "type": "男性",
+          "thai": "สวัสดีครับ",
+          "romanization": "sà-wàt-dii khráp",
+          "politenessNote": "男性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_basic_001_male_normal",
+              "path": "audio/item_basic_001/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_basic_001_male_slow",
+              "path": "audio/item_basic_001/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_basic_001_female",
+          "type": "女性",
+          "thai": "สวัสดีค่ะ",
+          "romanization": "sà-wàt-dii khâ",
+          "politenessNote": "女性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_basic_001_female_normal",
+              "path": "audio/item_basic_001/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_basic_001_female_slow",
+              "path": "audio/item_basic_001/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "สวัสดี",
+          "romanization": "sà-wàt-dii",
+          "chinese": "你好、问候",
+          "note": "正式与日常都可使用的通用问候语。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者常放在句末，使表达更礼貌。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性陈述礼貌词",
+          "note": "女性说话者用于陈述句句末；疑问句通常使用 คะ。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_basic_002",
+      "lessonId": "lesson_basic_01",
+      "order": 20,
+      "chinese": "谢谢",
+      "usageNote": "表达感谢",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "",
+      "searchKeywords": [
+        "谢谢",
+        "感谢"
+      ],
+      "tags": [
+        "基础交流",
+        "礼貌"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_basic_002_male",
+          "type": "男性",
+          "thai": "ขอบคุณครับ",
+          "romanization": "khɔ̀ɔp-khun khráp",
+          "politenessNote": "男性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_basic_002_male_normal",
+              "path": "audio/item_basic_002/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_basic_002_male_slow",
+              "path": "audio/item_basic_002/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_basic_002_female",
+          "type": "女性",
+          "thai": "ขอบคุณค่ะ",
+          "romanization": "khɔ̀ɔp-khun khâ",
+          "politenessNote": "女性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_basic_002_female_normal",
+              "path": "audio/item_basic_002/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_basic_002_female_slow",
+              "path": "audio/item_basic_002/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ขอบ",
+          "romanization": "khɔ̀ɔp",
+          "chinese": "构成“感谢”",
+          "note": "在 ขอบคุณ 中与 คุณ 构成固定词；单独常见义是“边缘”，这里不要逐字直译。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "คุณ",
+          "romanization": "khun",
+          "chinese": "您、你；尊称",
+          "note": "可独立作第二人称或置于姓名前表示尊称。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性礼貌词",
+          "note": "女性说话者用于陈述句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_basic_003",
+      "lessonId": "lesson_basic_01",
+      "order": 30,
+      "chinese": "对不起 / 不好意思",
+      "usageNote": "道歉或礼貌引起注意",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "具体语气需结合场景审核",
+      "searchKeywords": [
+        "对不起",
+        "不好意思",
+        "抱歉"
+      ],
+      "tags": [
+        "基础交流",
+        "礼貌"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_basic_003_male",
+          "type": "男性",
+          "thai": "ขอโทษครับ",
+          "romanization": "khɔ̌ɔ-thôot khráp",
+          "politenessNote": "男性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_basic_003_male_normal",
+              "path": "audio/item_basic_003/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_basic_003_male_slow",
+              "path": "audio/item_basic_003/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_basic_003_female",
+          "type": "女性",
+          "thai": "ขอโทษค่ะ",
+          "romanization": "khɔ̌ɔ-thôot khâ",
+          "politenessNote": "女性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_basic_003_female_normal",
+              "path": "audio/item_basic_003/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_basic_003_female_slow",
+              "path": "audio/item_basic_003/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ขอ",
+          "romanization": "khɔ̌ɔ",
+          "chinese": "请求、请",
+          "note": "放在动词或名词前表达请求。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "โทษ",
+          "romanization": "thôot",
+          "chinese": "过错、责罚",
+          "note": "与 ขอ 组成 ขอโทษ，固定表示“道歉、对不起”。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性礼貌词",
+          "note": "女性说话者用于陈述句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_basic_004",
+      "lessonId": "lesson_basic_01",
+      "order": 40,
+      "chinese": "没关系",
+      "usageNote": "回应道歉或表示不要紧",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "",
+      "searchKeywords": [
+        "没关系",
+        "不要紧"
+      ],
+      "tags": [
+        "基础交流",
+        "回应"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_basic_004_male",
+          "type": "男性",
+          "thai": "ไม่เป็นไรครับ",
+          "romanization": "mâi-pen-rai khráp",
+          "politenessNote": "男性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_basic_004_male_normal",
+              "path": "audio/item_basic_004/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_basic_004_male_slow",
+              "path": "audio/item_basic_004/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_basic_004_female",
+          "type": "女性",
+          "thai": "ไม่เป็นไรค่ะ",
+          "romanization": "mâi-pen-rai khâ",
+          "politenessNote": "女性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_basic_004_female_normal",
+              "path": "audio/item_basic_004/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_basic_004_female_slow",
+              "path": "audio/item_basic_004/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ไม่",
+          "romanization": "mâi",
+          "chinese": "不、没有",
+          "note": "放在动词或形容词前表示否定。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "เป็น",
+          "romanization": "pen",
+          "chinese": "是、成为",
+          "note": "常用于身份、状态或构成固定表达。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ไร",
+          "romanization": "rai",
+          "chinese": "什么、任何事",
+          "note": "อะไร 的口语缩略形式；在 ไม่เป็นไร 中构成“没关系”。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性礼貌词",
+          "note": "女性说话者用于陈述句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_food_001",
+      "lessonId": "lesson_food_01",
+      "order": 10,
+      "chinese": "请给我菜单",
+      "usageNote": "在餐厅索取菜单",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "",
+      "searchKeywords": [
+        "菜单",
+        "请给我菜单"
+      ],
+      "tags": [
+        "点餐",
+        "餐厅"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_food_001_male",
+          "type": "男性",
+          "thai": "ขอเมนูหน่อยครับ",
+          "romanization": "khɔ̌ɔ mee-nuu nɔ̀i khráp",
+          "politenessNote": "男性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_food_001_male_normal",
+              "path": "audio/item_food_001/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_food_001_male_slow",
+              "path": "audio/item_food_001/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_food_001_female",
+          "type": "女性",
+          "thai": "ขอเมนูหน่อยค่ะ",
+          "romanization": "khɔ̌ɔ mee-nuu nɔ̀i khâ",
+          "politenessNote": "女性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_food_001_female_normal",
+              "path": "audio/item_food_001/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_food_001_female_slow",
+              "path": "audio/item_food_001/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ขอ",
+          "romanization": "khɔ̌ɔ",
+          "chinese": "请给、请求",
+          "note": "放在需要的物品前，礼貌提出请求。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "เมนู",
+          "romanization": "mee-nuu",
+          "chinese": "菜单",
+          "note": "餐厅场景中的外来词。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "หน่อย",
+          "romanization": "nɔ̀i",
+          "chinese": "一下、请",
+          "note": "放在请求句中缓和语气，不一定表示数量少。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性礼貌词",
+          "note": "女性说话者用于陈述句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_food_002",
+      "lessonId": "lesson_food_01",
+      "order": 20,
+      "chinese": "不要辣",
+      "usageNote": "点餐时表达不吃辣",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "需审核不同菜品语境下是否自然",
+      "searchKeywords": [
+        "不要辣",
+        "不辣",
+        "辣"
+      ],
+      "tags": [
+        "点餐",
+        "口味"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_food_002_male",
+          "type": "男性",
+          "thai": "ไม่เผ็ดครับ",
+          "romanization": "mâi-phèt khráp",
+          "politenessNote": "男性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_food_002_male_normal",
+              "path": "audio/item_food_002/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_food_002_male_slow",
+              "path": "audio/item_food_002/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_food_002_female",
+          "type": "女性",
+          "thai": "ไม่เผ็ดค่ะ",
+          "romanization": "mâi-phèt khâ",
+          "politenessNote": "女性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_food_002_female_normal",
+              "path": "audio/item_food_002/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_food_002_female_slow",
+              "path": "audio/item_food_002/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ไม่",
+          "romanization": "mâi",
+          "chinese": "不、不要",
+          "note": "放在形容词前表示否定。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "เผ็ด",
+          "romanization": "phèt",
+          "chinese": "辣",
+          "note": "描述食物辣度。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性礼貌词",
+          "note": "女性说话者用于陈述句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_food_003",
+      "lessonId": "lesson_food_01",
+      "order": 30,
+      "chinese": "请结账",
+      "usageNote": "用餐结束后请求结账",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "",
+      "searchKeywords": [
+        "结账",
+        "买单"
+      ],
+      "tags": [
+        "点餐",
+        "结账"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_food_003_male",
+          "type": "男性",
+          "thai": "คิดเงินด้วยครับ",
+          "romanization": "khít-ngən dûai khráp",
+          "politenessNote": "男性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_food_003_male_normal",
+              "path": "audio/item_food_003/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_food_003_male_slow",
+              "path": "audio/item_food_003/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_food_003_female",
+          "type": "女性",
+          "thai": "คิดเงินด้วยค่ะ",
+          "romanization": "khít-ngən dûai khâ",
+          "politenessNote": "女性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_food_003_female_normal",
+              "path": "audio/item_food_003/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_food_003_female_slow",
+              "path": "audio/item_food_003/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "คิด",
+          "romanization": "khít",
+          "chinese": "计算、想",
+          "note": "与 เงิน 连用时表示计算账款。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "เงิน",
+          "romanization": "ngən",
+          "chinese": "钱、款项",
+          "note": "可独立表示金钱。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ด้วย",
+          "romanization": "dûai",
+          "chinese": "也、一起；请",
+          "note": "在请求句末可使“请结账”的表达更自然。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性礼貌词",
+          "note": "女性说话者用于陈述句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_transport_001",
+      "lessonId": "lesson_transport_01",
+      "order": 10,
+      "chinese": "去机场",
+      "usageNote": "向司机说明目的地",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "实际使用通常还需补充具体机场名称",
+      "searchKeywords": [
+        "机场",
+        "去机场",
+        "打车"
+      ],
+      "tags": [
+        "交通",
+        "打车"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_transport_001_male",
+          "type": "男性",
+          "thai": "ไปสนามบินครับ",
+          "romanization": "pai sà-nǎam-bin khráp",
+          "politenessNote": "男性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_transport_001_male_normal",
+              "path": "audio/item_transport_001/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_transport_001_male_slow",
+              "path": "audio/item_transport_001/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_transport_001_female",
+          "type": "女性",
+          "thai": "ไปสนามบินค่ะ",
+          "romanization": "pai sà-nǎam-bin khâ",
+          "politenessNote": "女性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_transport_001_female_normal",
+              "path": "audio/item_transport_001/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_transport_001_female_slow",
+              "path": "audio/item_transport_001/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ไป",
+          "romanization": "pai",
+          "chinese": "去",
+          "note": "表示移动到某个目的地。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "สนาม",
+          "romanization": "sà-nǎam",
+          "chinese": "场地、场",
+          "note": "可与其他词组合表示特定场所。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "บิน",
+          "romanization": "bin",
+          "chinese": "飞、飞行",
+          "note": "与 สนาม 组成 สนามบิน，表示机场。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性礼貌词",
+          "note": "女性说话者用于陈述句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_transport_002",
+      "lessonId": "lesson_transport_01",
+      "order": 20,
+      "chinese": "多少钱？",
+      "usageNote": "询问价格或车费",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "女性疑问礼貌词与陈述语气不同，必须审核",
+      "searchKeywords": [
+        "多少钱",
+        "价格",
+        "车费"
+      ],
+      "tags": [
+        "交通",
+        "询价"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_transport_002_male",
+          "type": "男性",
+          "thai": "ราคาเท่าไรครับ",
+          "romanization": "raa-khaa thâo-rài khráp",
+          "politenessNote": "男性疑问表达",
+          "audio": {
+            "normal": {
+              "id": "audio_transport_002_male_normal",
+              "path": "audio/item_transport_002/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_transport_002_male_slow",
+              "path": "audio/item_transport_002/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_transport_002_female",
+          "type": "女性",
+          "thai": "ราคาเท่าไรคะ",
+          "romanization": "raa-khaa thâo-rài khá",
+          "politenessNote": "女性疑问表达",
+          "audio": {
+            "normal": {
+              "id": "audio_transport_002_female_normal",
+              "path": "audio/item_transport_002/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_transport_002_female_slow",
+              "path": "audio/item_transport_002/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ราคา",
+          "romanization": "raa-khaa",
+          "chinese": "价格",
+          "note": "用于商品、服务或车费的价格。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "เท่า",
+          "romanization": "thâo",
+          "chinese": "相等、多少",
+          "note": "与 ไร 连用构成“多少”。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ไร",
+          "romanization": "rài",
+          "chinese": "什么",
+          "note": "อะไร 的口语缩略形式；เท่าไร 表示“多少”。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "คะ",
+          "romanization": "khá",
+          "chinese": "女性疑问礼貌词",
+          "note": "女性说话者用于疑问句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_night_001",
+      "lessonId": "lesson_nightlife_01",
+      "order": 10,
+      "chinese": "请给我一杯啤酒",
+      "usageNote": "酒吧点单",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "",
+      "searchKeywords": [
+        "啤酒",
+        "点酒",
+        "一杯"
+      ],
+      "tags": [
+        "酒吧与夜生活",
+        "点单"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_night_001_male",
+          "type": "男性",
+          "thai": "ขอเบียร์หนึ่งแก้วครับ",
+          "romanization": "khɔ̌ɔ bia nʉ̀ng kɛ̂ɛo khráp",
+          "politenessNote": "男性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_night_001_male_normal",
+              "path": "audio/item_night_001/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_night_001_male_slow",
+              "path": "audio/item_night_001/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_night_001_female",
+          "type": "女性",
+          "thai": "ขอเบียร์หนึ่งแก้วค่ะ",
+          "romanization": "khɔ̌ɔ bia nʉ̀ng kɛ̂ɛo khâ",
+          "politenessNote": "女性礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_night_001_female_normal",
+              "path": "audio/item_night_001/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_night_001_female_slow",
+              "path": "audio/item_night_001/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ขอ",
+          "romanization": "khɔ̌ɔ",
+          "chinese": "请给、请求",
+          "note": "用于点单或提出请求。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "เบียร์",
+          "romanization": "bia",
+          "chinese": "啤酒",
+          "note": "酒吧点单常用名词。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "หนึ่ง",
+          "romanization": "nʉ̀ng",
+          "chinese": "一",
+          "note": "表示数量一。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "แก้ว",
+          "romanization": "kɛ̂ɛo",
+          "chinese": "杯、玻璃杯",
+          "note": "饮品的量词，也可表示杯子本身。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 60,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性礼貌词",
+          "note": "女性说话者用于陈述句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_night_002",
+      "lessonId": "lesson_nightlife_01",
+      "order": 20,
+      "chinese": "这首歌叫什么？",
+      "usageNote": "询问正在播放的歌曲",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "女性疑问礼貌词需审核",
+      "searchKeywords": [
+        "歌名",
+        "什么歌",
+        "音乐"
+      ],
+      "tags": [
+        "酒吧与夜生活",
+        "社交"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_night_002_male",
+          "type": "男性",
+          "thai": "เพลงนี้ชื่ออะไรครับ",
+          "romanization": "phleeng-níi chʉ̂ʉ à-rai khráp",
+          "politenessNote": "男性疑问表达",
+          "audio": {
+            "normal": {
+              "id": "audio_night_002_male_normal",
+              "path": "audio/item_night_002/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_night_002_male_slow",
+              "path": "audio/item_night_002/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_night_002_female",
+          "type": "女性",
+          "thai": "เพลงนี้ชื่ออะไรคะ",
+          "romanization": "phleeng-níi chʉ̂ʉ à-rai khá",
+          "politenessNote": "女性疑问表达",
+          "audio": {
+            "normal": {
+              "id": "audio_night_002_female_normal",
+              "path": "audio/item_night_002/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_night_002_female_slow",
+              "path": "audio/item_night_002/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "เพลง",
+          "romanization": "phleeng",
+          "chinese": "歌曲",
+          "note": "指歌曲或音乐作品。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "นี้",
+          "romanization": "níi",
+          "chinese": "这个、这",
+          "note": "放在名词后表示“这个”。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ชื่อ",
+          "romanization": "chʉ̂ʉ",
+          "chinese": "名字、叫作",
+          "note": "既可作名词“名字”，也可表示“名叫”。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "อะไร",
+          "romanization": "à-rai",
+          "chinese": "什么",
+          "note": "疑问代词，用于询问事物。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 60,
+          "thai": "คะ",
+          "romanization": "khá",
+          "chinese": "女性疑问礼貌词",
+          "note": "女性说话者用于疑问句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_night_003",
+      "lessonId": "lesson_nightlife_01",
+      "order": 30,
+      "chinese": "可以加 LINE 吗？",
+      "usageNote": "轻度社交时请求交换联系方式",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "是否自然和礼貌需结合真实场景审核",
+      "searchKeywords": [
+        "LINE",
+        "联系方式",
+        "加好友"
+      ],
+      "tags": [
+        "酒吧与夜生活",
+        "社交"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，未审核",
+      "variants": [
+        {
+          "id": "var_night_003_male",
+          "type": "男性",
+          "thai": "ขอไลน์ได้ไหมครับ",
+          "romanization": "khɔ̌ɔ lai dâai mǎi khráp",
+          "politenessNote": "男性疑问表达",
+          "audio": {
+            "normal": {
+              "id": "audio_night_003_male_normal",
+              "path": "audio/item_night_003/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_night_003_male_slow",
+              "path": "audio/item_night_003/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_night_003_female",
+          "type": "女性",
+          "thai": "ขอไลน์ได้ไหมคะ",
+          "romanization": "khɔ̌ɔ lai dâai mǎi khá",
+          "politenessNote": "女性疑问表达",
+          "audio": {
+            "normal": {
+              "id": "audio_night_003_female_normal",
+              "path": "audio/item_night_003/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_night_003_female_slow",
+              "path": "audio/item_night_003/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ขอ",
+          "romanization": "khɔ̌ɔ",
+          "chinese": "请求、可以要",
+          "note": "用于礼貌提出请求。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "ไลน์",
+          "romanization": "lai",
+          "chinese": "LINE",
+          "note": "通讯软件 LINE 的泰语音译。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ได้",
+          "romanization": "dâai",
+          "chinese": "可以、能够",
+          "note": "放在动词后表示能够或获准。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ไหม",
+          "romanization": "mǎi",
+          "chinese": "吗",
+          "note": "放在句末构成一般疑问句。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 60,
+          "thai": "คะ",
+          "romanization": "khá",
+          "chinese": "女性疑问礼貌词",
+          "note": "女性说话者用于疑问句句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_shopping_001",
+      "lessonId": "lesson_shopping_01",
+      "order": 10,
+      "chinese": "这个多少钱？",
+      "usageNote": "购物时指着某件商品询问价格",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "泰语口语常写 เท่าไหร่；本课统一使用带声调罗马音",
+      "searchKeywords": [
+        "多少钱",
+        "价格",
+        "询价"
+      ],
+      "tags": [
+        "购物",
+        "询价"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://www.thaipod101.com/lesson/3minute-thai-10-asking-how-much-something-costs",
+      "variants": [
+        {
+          "id": "var_shopping_001_male",
+          "type": "男性",
+          "thai": "อันนี้ราคาเท่าไรครับ",
+          "romanization": "an-níi raa-khaa thâo-rài khráp",
+          "politenessNote": "男性疑问礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_shopping_001_male_normal",
+              "path": "audio/item_shopping_001/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_shopping_001_male_slow",
+              "path": "audio/item_shopping_001/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_shopping_001_female",
+          "type": "女性",
+          "thai": "อันนี้ราคาเท่าไรคะ",
+          "romanization": "an-níi raa-khaa thâo-rài khá",
+          "politenessNote": "女性疑问礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_shopping_001_female_normal",
+              "path": "audio/item_shopping_001/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_shopping_001_female_slow",
+              "path": "audio/item_shopping_001/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "อัน",
+          "romanization": "an",
+          "chinese": "件、个",
+          "note": "用于指称物品的量词。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "นี้",
+          "romanization": "níi",
+          "chinese": "这、这个",
+          "note": "放在名词或量词后指示近处事物。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ราคา",
+          "romanization": "raa-khaa",
+          "chinese": "价格",
+          "note": "指商品或服务的价格。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "เท่าไร",
+          "romanization": "thâo-rài",
+          "chinese": "多少",
+          "note": "疑问短语，用于询问价格或数量。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 60,
+          "thai": "คะ",
+          "romanization": "khá",
+          "chinese": "女性疑问礼貌词",
+          "note": "女性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_shopping_002",
+      "lessonId": "lesson_shopping_01",
+      "order": 20,
+      "chinese": "可以便宜一点吗？",
+      "usageNote": "在允许议价的市场或摊位礼貌讲价",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "不适合在明码标价且不接受议价的场所反复使用",
+      "searchKeywords": [
+        "便宜一点",
+        "讲价",
+        "打折"
+      ],
+      "tags": [
+        "购物",
+        "讲价"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://thailearn.app/guides/bargaining-at-markets-in-thai",
+      "variants": [
+        {
+          "id": "var_shopping_002_male",
+          "type": "男性",
+          "thai": "ลดหน่อยได้ไหมครับ",
+          "romanization": "lót nɔ̀i dâai mǎi khráp",
+          "politenessNote": "男性疑问礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_shopping_002_male_normal",
+              "path": "audio/item_shopping_002/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_shopping_002_male_slow",
+              "path": "audio/item_shopping_002/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_shopping_002_female",
+          "type": "女性",
+          "thai": "ลดหน่อยได้ไหมคะ",
+          "romanization": "lót nɔ̀i dâai mǎi khá",
+          "politenessNote": "女性疑问礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_shopping_002_female_normal",
+              "path": "audio/item_shopping_002/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_shopping_002_female_slow",
+              "path": "audio/item_shopping_002/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ลด",
+          "romanization": "lót",
+          "chinese": "降低、减少",
+          "note": "这里指降低价格。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "หน่อย",
+          "romanization": "nɔ̀i",
+          "chinese": "一点、一下",
+          "note": "放在请求中缓和语气。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ได้",
+          "romanization": "dâai",
+          "chinese": "可以、能够",
+          "note": "放在动作后表示能否做到。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ไหม",
+          "romanization": "mǎi",
+          "chinese": "吗",
+          "note": "放在句末构成一般疑问句。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 60,
+          "thai": "คะ",
+          "romanization": "khá",
+          "chinese": "女性疑问礼貌词",
+          "note": "女性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_shopping_003",
+      "lessonId": "lesson_shopping_01",
+      "order": 30,
+      "chinese": "我要这个",
+      "usageNote": "挑选完商品后表示要买这一件",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "เอา 在口语中表示“要、选”，不是中文的“拿走”语气",
+      "searchKeywords": [
+        "要这个",
+        "买这个",
+        "选择"
+      ],
+      "tags": [
+        "购物",
+        "选购"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://lingopolo.org/thai/word/how-much-is-this",
+      "variants": [
+        {
+          "id": "var_shopping_003_male",
+          "type": "男性",
+          "thai": "เอาอันนี้ครับ",
+          "romanization": "ao an-níi khráp",
+          "politenessNote": "男性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_shopping_003_male_normal",
+              "path": "audio/item_shopping_003/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_shopping_003_male_slow",
+              "path": "audio/item_shopping_003/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_shopping_003_female",
+          "type": "女性",
+          "thai": "เอาอันนี้ค่ะ",
+          "romanization": "ao an-níi khâ",
+          "politenessNote": "女性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_shopping_003_female_normal",
+              "path": "audio/item_shopping_003/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_shopping_003_female_slow",
+              "path": "audio/item_shopping_003/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "เอา",
+          "romanization": "ao",
+          "chinese": "要、选择",
+          "note": "购物口语中表示决定要某物。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "อัน",
+          "romanization": "an",
+          "chinese": "件、个",
+          "note": "指称物品的量词。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "นี้",
+          "romanization": "níi",
+          "chinese": "这、这个",
+          "note": "放在量词后表示近处的这一个。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性陈述礼貌词",
+          "note": "女性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_shopping_004",
+      "lessonId": "lesson_shopping_01",
+      "order": 40,
+      "chinese": "可以刷卡吗？",
+      "usageNote": "付款前询问商家是否接受银行卡",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "บัตร 是“卡”的概括说法，必要时可进一步说明卡种",
+      "searchKeywords": [
+        "刷卡",
+        "银行卡",
+        "付款"
+      ],
+      "tags": [
+        "购物",
+        "结账"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://preply.com/en/blog/how-to-order-food-in-thai/",
+      "variants": [
+        {
+          "id": "var_shopping_004_male",
+          "type": "男性",
+          "thai": "จ่ายด้วยบัตรได้ไหมครับ",
+          "romanization": "càai dûai bàt dâai mǎi khráp",
+          "politenessNote": "男性疑问礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_shopping_004_male_normal",
+              "path": "audio/item_shopping_004/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_shopping_004_male_slow",
+              "path": "audio/item_shopping_004/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_shopping_004_female",
+          "type": "女性",
+          "thai": "จ่ายด้วยบัตรได้ไหมคะ",
+          "romanization": "càai dûai bàt dâai mǎi khá",
+          "politenessNote": "女性疑问礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_shopping_004_female_normal",
+              "path": "audio/item_shopping_004/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_shopping_004_female_slow",
+              "path": "audio/item_shopping_004/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "จ่าย",
+          "romanization": "càai",
+          "chinese": "支付",
+          "note": "表示付款、付钱。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "ด้วย",
+          "romanization": "dûai",
+          "chinese": "用、以",
+          "note": "这里引出付款方式。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "บัตร",
+          "romanization": "bàt",
+          "chinese": "卡、证件",
+          "note": "在支付场景中通常指银行卡。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ได้",
+          "romanization": "dâai",
+          "chinese": "可以、能够",
+          "note": "表示能否使用某种付款方式。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ไหม",
+          "romanization": "mǎi",
+          "chinese": "吗",
+          "note": "句末疑问词。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 60,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 70,
+          "thai": "คะ",
+          "romanization": "khá",
+          "chinese": "女性疑问礼貌词",
+          "note": "女性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_stay_001",
+      "lessonId": "lesson_stay_01",
+      "order": 10,
+      "chinese": "我已经预订了",
+      "usageNote": "到达酒店前台时说明自己已预订",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "实际办理时通常还需提供预订人姓名或订单号",
+      "searchKeywords": [
+        "预订",
+        "订房",
+        "酒店"
+      ],
+      "tags": [
+        "住宿",
+        "入住"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
+      "variants": [
+        {
+          "id": "var_stay_001_male",
+          "type": "男性",
+          "thai": "จองไว้แล้วครับ",
+          "romanization": "cɔɔng wái lɛ́ɛo khráp",
+          "politenessNote": "男性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_stay_001_male_normal",
+              "path": "audio/item_stay_001/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_stay_001_male_slow",
+              "path": "audio/item_stay_001/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_stay_001_female",
+          "type": "女性",
+          "thai": "จองไว้แล้วค่ะ",
+          "romanization": "cɔɔng wái lɛ́ɛo khâ",
+          "politenessNote": "女性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_stay_001_female_normal",
+              "path": "audio/item_stay_001/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_stay_001_female_slow",
+              "path": "audio/item_stay_001/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "จอง",
+          "romanization": "cɔɔng",
+          "chinese": "预订",
+          "note": "可用于预订房间、座位或服务。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "ไว้",
+          "romanization": "wái",
+          "chinese": "预先留着",
+          "note": "放在动词后表示事先做好并保留结果。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "แล้ว",
+          "romanization": "lɛ́ɛo",
+          "chinese": "已经、了",
+          "note": "表示动作已完成或状态已发生。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性陈述礼貌词",
+          "note": "女性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_stay_002",
+      "lessonId": "lesson_stay_01",
+      "order": 20,
+      "chinese": "可以办理入住吗？",
+      "usageNote": "到达酒店前台时询问是否可以办理入住",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "เช็กอิน 是英语 check-in 的泰语常用外来词",
+      "searchKeywords": [
+        "入住",
+        "办理入住",
+        "check-in"
+      ],
+      "tags": [
+        "住宿",
+        "入住"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://faststudy.easy.co/collections/blog/products/260728",
+      "variants": [
+        {
+          "id": "var_stay_002_male",
+          "type": "男性",
+          "thai": "เช็กอินได้ไหมครับ",
+          "romanization": "chék-in dâai mǎi khráp",
+          "politenessNote": "男性疑问礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_stay_002_male_normal",
+              "path": "audio/item_stay_002/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_stay_002_male_slow",
+              "path": "audio/item_stay_002/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_stay_002_female",
+          "type": "女性",
+          "thai": "เช็กอินได้ไหมคะ",
+          "romanization": "chék-in dâai mǎi khá",
+          "politenessNote": "女性疑问礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_stay_002_female_normal",
+              "path": "audio/item_stay_002/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_stay_002_female_slow",
+              "path": "audio/item_stay_002/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "เช็กอิน",
+          "romanization": "chék-in",
+          "chinese": "办理入住",
+          "note": "来自英语 check-in，酒店和机场都常用。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "ได้",
+          "romanization": "dâai",
+          "chinese": "可以、能够",
+          "note": "表示是否可以执行前面的动作。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ไหม",
+          "romanization": "mǎi",
+          "chinese": "吗",
+          "note": "句末疑问词。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "คะ",
+          "romanization": "khá",
+          "chinese": "女性疑问礼貌词",
+          "note": "女性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_stay_003",
+      "lessonId": "lesson_stay_01",
+      "order": 30,
+      "chinese": "有 Wi-Fi 吗？",
+      "usageNote": "在酒店询问是否提供无线网络",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "如果需要密码，还应另外询问密码",
+      "searchKeywords": [
+        "Wi-Fi",
+        "无线网络",
+        "网络"
+      ],
+      "tags": [
+        "住宿",
+        "设施"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://thaicopilot.com/phrases/is-there-free-wifi",
+      "variants": [
+        {
+          "id": "var_stay_003_male",
+          "type": "男性",
+          "thai": "มีไวไฟไหมครับ",
+          "romanization": "mii wai-fai mǎi khráp",
+          "politenessNote": "男性疑问礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_stay_003_male_normal",
+              "path": "audio/item_stay_003/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_stay_003_male_slow",
+              "path": "audio/item_stay_003/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_stay_003_female",
+          "type": "女性",
+          "thai": "มีไวไฟไหมคะ",
+          "romanization": "mii wai-fai mǎi khá",
+          "politenessNote": "女性疑问礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_stay_003_female_normal",
+              "path": "audio/item_stay_003/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_stay_003_female_slow",
+              "path": "audio/item_stay_003/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "มี",
+          "romanization": "mii",
+          "chinese": "有",
+          "note": "表示存在或拥有。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "ไวไฟ",
+          "romanization": "wai-fai",
+          "chinese": "Wi-Fi",
+          "note": "无线网络的外来词。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ไหม",
+          "romanization": "mǎi",
+          "chinese": "吗",
+          "note": "句末疑问词。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "คะ",
+          "romanization": "khá",
+          "chinese": "女性疑问礼貌词",
+          "note": "女性说话者用于疑问句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_stay_004",
+      "lessonId": "lesson_stay_01",
+      "order": 40,
+      "chinese": "热水器坏了",
+      "usageNote": "酒店房间的热水器无法使用时向前台说明",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "เสีย 表示设备故障，不用 ไม่ดี 来替代",
+      "searchKeywords": [
+        "热水器",
+        "坏了",
+        "没热水"
+      ],
+      "tags": [
+        "住宿",
+        "设施故障"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：常见酒店故障沟通草稿，待专业审核",
+      "variants": [
+        {
+          "id": "var_stay_004_male",
+          "type": "男性",
+          "thai": "เครื่องทำน้ำอุ่นเสียครับ",
+          "romanization": "khrʉ̂ang-tham-náam-ùn sǐa khráp",
+          "politenessNote": "男性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_stay_004_male_normal",
+              "path": "audio/item_stay_004/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_stay_004_male_slow",
+              "path": "audio/item_stay_004/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_stay_004_female",
+          "type": "女性",
+          "thai": "เครื่องทำน้ำอุ่นเสียค่ะ",
+          "romanization": "khrʉ̂ang-tham-náam-ùn sǐa khâ",
+          "politenessNote": "女性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_stay_004_female_normal",
+              "path": "audio/item_stay_004/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_stay_004_female_slow",
+              "path": "audio/item_stay_004/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "เครื่อง",
+          "romanization": "khrʉ̂ang",
+          "chinese": "机器、设备",
+          "note": "放在其他词前可构成设备名称。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "ทำ",
+          "romanization": "tham",
+          "chinese": "做、制作",
+          "note": "在复合词中表示产生或制作。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "น้ำ",
+          "romanization": "náam",
+          "chinese": "水",
+          "note": "可独立表示水或液体。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "อุ่น",
+          "romanization": "ùn",
+          "chinese": "温的、暖的",
+          "note": "用于描述水温。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "เสีย",
+          "romanization": "sǐa",
+          "chinese": "坏了、故障",
+          "note": "用于设备或物品无法正常工作。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 60,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 70,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性陈述礼貌词",
+          "note": "女性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_emergency_001",
+      "lessonId": "lesson_emergency_01",
+      "order": 10,
+      "chinese": "救命！/ 请帮帮我",
+      "usageNote": "紧急遇险时立即呼救",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "这是紧急呼救语，不用于普通的小请求",
+      "searchKeywords": [
+        "救命",
+        "帮忙",
+        "求助"
+      ],
+      "tags": [
+        "紧急情况",
+        "求助"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://ic.rmutk.ac.th/wp-content/uploads/2026/01/T-Basic-Thai-Course-EV-22.pdf",
+      "variants": [
+        {
+          "id": "var_emergency_001_male",
+          "type": "男性",
+          "thai": "ช่วยด้วยครับ",
+          "romanization": "chûai dûai khráp",
+          "politenessNote": "男性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_emergency_001_male_normal",
+              "path": "audio/item_emergency_001/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_emergency_001_male_slow",
+              "path": "audio/item_emergency_001/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_emergency_001_female",
+          "type": "女性",
+          "thai": "ช่วยด้วยค่ะ",
+          "romanization": "chûai dûai khâ",
+          "politenessNote": "女性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_emergency_001_female_normal",
+              "path": "audio/item_emergency_001/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_emergency_001_female_slow",
+              "path": "audio/item_emergency_001/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ช่วย",
+          "romanization": "chûai",
+          "chinese": "帮助",
+          "note": "可作动词表示帮助，也常用于引出请求。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "ด้วย",
+          "romanization": "dûai",
+          "chinese": "请帮忙、一起",
+          "note": "与 ช่วย 组成固定呼救语 ช่วยด้วย。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性陈述礼貌词",
+          "note": "女性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_emergency_002",
+      "lessonId": "lesson_emergency_01",
+      "order": 20,
+      "chinese": "请帮我叫警察",
+      "usageNote": "遇到人身安全、盗抢或其他需要报警的情况",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "如已处于安全位置，还需清楚说明所在地点",
+      "searchKeywords": [
+        "警察",
+        "报警",
+        "叫警察"
+      ],
+      "tags": [
+        "紧急情况",
+        "报警"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://www.thaipod101.com/lesson/absolute-beginner-thai-for-every-day-55-10-phrases-to-help-you-in-an-emergency",
+      "variants": [
+        {
+          "id": "var_emergency_002_male",
+          "type": "男性",
+          "thai": "ช่วยเรียกตำรวจให้หน่อยครับ",
+          "romanization": "chûai rîak tam-rùat hâi nɔ̀i khráp",
+          "politenessNote": "男性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_emergency_002_male_normal",
+              "path": "audio/item_emergency_002/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_emergency_002_male_slow",
+              "path": "audio/item_emergency_002/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_emergency_002_female",
+          "type": "女性",
+          "thai": "ช่วยเรียกตำรวจให้หน่อยค่ะ",
+          "romanization": "chûai rîak tam-rùat hâi nɔ̀i khâ",
+          "politenessNote": "女性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_emergency_002_female_normal",
+              "path": "audio/item_emergency_002/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_emergency_002_female_slow",
+              "path": "audio/item_emergency_002/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ช่วย",
+          "romanization": "chûai",
+          "chinese": "请帮忙",
+          "note": "放在动词前引出请求。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "เรียก",
+          "romanization": "rîak",
+          "chinese": "叫、呼叫",
+          "note": "可表示叫某人过来或称呼。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ตำรวจ",
+          "romanization": "tam-rùat",
+          "chinese": "警察",
+          "note": "指警察人员或警方。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ให้",
+          "romanization": "hâi",
+          "chinese": "给、让",
+          "note": "在此结构中表示请对方为说话人做某事。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "หน่อย",
+          "romanization": "nɔ̀i",
+          "chinese": "一下、请",
+          "note": "放在请求中缓和语气。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 60,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 70,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性陈述礼貌词",
+          "note": "女性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_emergency_003",
+      "lessonId": "lesson_emergency_01",
+      "order": 30,
+      "chinese": "请帮我叫救护车",
+      "usageNote": "有人严重受伤或突发重病时请他人联系救护车",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "紧急情况下应同时提供地址和患者状况",
+      "searchKeywords": [
+        "救护车",
+        "急救",
+        "受伤"
+      ],
+      "tags": [
+        "紧急情况",
+        "医疗"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://www.thaipod101.com/lesson/absolute-beginner-thai-for-every-day-55-10-phrases-to-help-you-in-an-emergency",
+      "variants": [
+        {
+          "id": "var_emergency_003_male",
+          "type": "男性",
+          "thai": "ช่วยเรียกรถพยาบาลให้หน่อยครับ",
+          "romanization": "chûai rîak rót phá-yaa-baan hâi nɔ̀i khráp",
+          "politenessNote": "男性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_emergency_003_male_normal",
+              "path": "audio/item_emergency_003/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_emergency_003_male_slow",
+              "path": "audio/item_emergency_003/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_emergency_003_female",
+          "type": "女性",
+          "thai": "ช่วยเรียกรถพยาบาลให้หน่อยค่ะ",
+          "romanization": "chûai rîak rót phá-yaa-baan hâi nɔ̀i khâ",
+          "politenessNote": "女性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_emergency_003_female_normal",
+              "path": "audio/item_emergency_003/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_emergency_003_female_slow",
+              "path": "audio/item_emergency_003/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ช่วย",
+          "romanization": "chûai",
+          "chinese": "请帮忙",
+          "note": "放在动词前引出请求。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "เรียก",
+          "romanization": "rîak",
+          "chinese": "叫、呼叫",
+          "note": "这里指联系并叫车前来。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "รถ",
+          "romanization": "rót",
+          "chinese": "车",
+          "note": "指车辆，常与其他词组合构成车辆名称。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "พยาบาล",
+          "romanization": "phá-yaa-baan",
+          "chinese": "护理、护士",
+          "note": "与 รถ 组成 รถพยาบาล，意为救护车。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "ให้",
+          "romanization": "hâi",
+          "chinese": "给、让",
+          "note": "在请求结构中表示为说话人做某事。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 60,
+          "thai": "หน่อย",
+          "romanization": "nɔ̀i",
+          "chinese": "一下、请",
+          "note": "缓和请求语气。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 70,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 80,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性陈述礼貌词",
+          "note": "女性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    },
+    {
+      "id": "item_emergency_004",
+      "lessonId": "lesson_emergency_01",
+      "order": 40,
+      "chinese": "我需要去医院",
+      "usageNote": "身体不适或受伤时明确表达需要就医",
+      "pronunciationMeta": "罗马音已标注声调；当前为内部样例，待泰语专业审核",
+      "commonMistake": "男性主语用 ผม，女性主语用 ฉัน；不能只替换句末礼貌词",
+      "searchKeywords": [
+        "医院",
+        "去医院",
+        "就医"
+      ],
+      "tags": [
+        "紧急情况",
+        "医疗"
+      ],
+      "difficulty": "入门",
+      "reviewStatus": "草稿",
+      "sourceNote": "AI 辅助内部样例，待泰语专业审核；参考：https://profile.yru.ac.th/storage/services/c76e82efba9ac27ccfe4ffc548907bd4.pdf",
+      "variants": [
+        {
+          "id": "var_emergency_004_male",
+          "type": "男性",
+          "thai": "ผมต้องไปโรงพยาบาลครับ",
+          "romanization": "phǒm tɔ̂ng pai roong-phá-yaa-baan khráp",
+          "politenessNote": "男性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_emergency_004_male_normal",
+              "path": "audio/item_emergency_004/male-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_emergency_004_male_slow",
+              "path": "audio/item_emergency_004/male-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        },
+        {
+          "id": "var_emergency_004_female",
+          "type": "女性",
+          "thai": "ฉันต้องไปโรงพยาบาลค่ะ",
+          "romanization": "chǎn tɔ̂ng pai roong-phá-yaa-baan khâ",
+          "politenessNote": "女性陈述礼貌表达",
+          "audio": {
+            "normal": {
+              "id": "audio_emergency_004_female_normal",
+              "path": "audio/item_emergency_004/female-normal.mp3",
+              "available": false
+            },
+            "slow": {
+              "id": "audio_emergency_004_female_slow",
+              "path": "audio/item_emergency_004/female-slow.mp3",
+              "available": false
+            }
+          },
+          "reviewStatus": "草稿"
+        }
+      ],
+      "breakdown": [
+        {
+          "order": 10,
+          "thai": "ผม",
+          "romanization": "phǒm",
+          "chinese": "我（男性）",
+          "note": "男性说话者常用的第一人称。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 20,
+          "thai": "ฉัน",
+          "romanization": "chǎn",
+          "chinese": "我（女性）",
+          "note": "女性说话者常用的第一人称。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 30,
+          "thai": "ต้อง",
+          "romanization": "tɔ̂ng",
+          "chinese": "必须、需要",
+          "note": "放在动词前表示必要性。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 40,
+          "thai": "ไป",
+          "romanization": "pai",
+          "chinese": "去",
+          "note": "表示移动到某处。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 50,
+          "thai": "โรง",
+          "romanization": "roong",
+          "chinese": "大型场所、建筑",
+          "note": "常与其他词组成机构或场所名称。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 60,
+          "thai": "พยาบาล",
+          "romanization": "phá-yaa-baan",
+          "chinese": "护理、医疗照护",
+          "note": "与 โรง 组成 โรงพยาบาล，意为医院。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 70,
+          "thai": "ครับ",
+          "romanization": "khráp",
+          "chinese": "男性礼貌词",
+          "note": "男性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        },
+        {
+          "order": 80,
+          "thai": "ค่ะ",
+          "romanization": "khâ",
+          "chinese": "女性陈述礼貌词",
+          "note": "女性说话者用于陈述句末。",
+          "reviewStatus": "草稿"
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dialogue_basic_001",
+      "lessonId": "lesson_basic_01",
+      "title": "第一次见面",
+      "context": "两人初次打招呼",
+      "order": 10,
+      "reviewStatus": "草稿",
+      "turns": [
+        {
+          "order": 1,
+          "role": "A",
+          "itemId": "item_basic_001",
+          "variantType": "按用户设置",
+          "note": ""
+        },
+        {
+          "order": 2,
+          "role": "B",
+          "itemId": "item_basic_001",
+          "variantType": "按用户设置",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

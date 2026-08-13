@@ -63,13 +63,12 @@
 | order | 是 | 课程内排序 |
 | chinese | 是 | 中文意思 |
 | thai | 是 | 中性或基础泰文 |
-| romanization | 是 | 常见罗马转写 |
+| romanization | 是 | 带声调符号或数字调号的罗马音 |
 | pronunciationMeta | 是 | 声调、长短音等信息 |
-| chinesePronunciation | 是 | 中文近似发音 |
 | variants | 否 | 男性/女性表达覆盖 |
-| audio | 是 | 普通与慢速资源 ID |
+| audio | 是 | 普通语速音频资源 ID；慢速字段仅作旧内容兼容 |
 | usageNote | 是 | 使用场景和语气 |
-| breakdown | 否 | 关键词拆解 |
+| breakdown | 是 | 每个单词/语素的泰文、带声调罗马音、独立中文意思和独立用法 |
 | commonMistake | 否 | 常见错误 |
 | searchKeywords | 是 | 中文搜索关键词 |
 | tags | 否 | 内容标签 |
@@ -81,8 +80,8 @@
 
 ```text
 neutral: 基础表达
-male: 泰文、转写、中文辅助发音、音频覆盖
-female: 泰文、转写、中文辅助发音、音频覆盖
+male: 泰文、带声调罗马音、音频覆盖
+female: 泰文、带声调罗马音、音频覆盖
 ```
 
 如果表达无性别差异，只保存 neutral。
@@ -120,14 +119,14 @@ female: 泰文、转写、中文辅助发音、音频覆盖
 - dailyCompletionDate；
 - dailyCompletionCount。
 
-学习卡状态只使用：未学习、认识、还不熟。
+学习卡状态由学习流程自动记录为未学习或已学习；旧版“还不熟”值只用于兼容已有本地数据。
 
 ### Favorite
 
 - itemId；
 - createdAt。
 
-收藏与“还不熟”互不替代。
+收藏与学习进度互不替代。
 
 ### AudioCacheEntry
 

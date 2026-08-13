@@ -1,0 +1,153 @@
+.quiz-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.quiz-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14rpx;
+}
+
+.lesson-name {
+  font-weight: 500;
+}
+
+.progress-track {
+  height: 12rpx;
+  overflow: hidden;
+  margin-bottom: 54rpx;
+  border-radius: 20rpx;
+  background: #eadfc9;
+}
+
+.progress-value {
+  height: 100%;
+  background: #f5b800;
+}
+
+.question-title {
+  display: block;
+  margin-bottom: 24rpx;
+  color: #4a2a18;
+  font-size: 36rpx;
+  font-weight: 600;
+}
+
+.prompt-card {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  padding: 26rpx;
+  margin-bottom: 30rpx;
+  border: 2rpx solid #eadfc9;
+  border-radius: 28rpx;
+  background: #ffffff;
+}
+
+.prompt-text {
+  flex: 1;
+  font-size: 36rpx;
+}
+
+.prompt-audio {
+  width: 88rpx;
+  min-width: 88rpx;
+  height: 72rpx;
+  margin: 0;
+  padding: 0;
+  border: 2rpx solid #eadfc9;
+  border-radius: 20rpx;
+  background: #fff9ec;
+  color: #4a2a18;
+  line-height: 72rpx;
+}
+
+.prompt-audio-icon {
+  width: 38rpx;
+  height: 38rpx;
+  vertical-align: middle;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx;
+}
+
+.answer-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 230rpx;
+  margin: 0;
+  padding: 24rpx 14rpx;
+  border: 3rpx solid #eadfc9;
+  border-radius: 28rpx;
+  background: #ffffff;
+  color: #4a2a18;
+  line-height: 1.35;
+}
+
+.answer-card.selected {
+  border-color: #f5b800;
+  background: #fff7d6;
+}
+
+.answer-card.correct {
+  border-color: #2f7d4a;
+  background: #e8f4ea;
+}
+
+.answer-card.wrong {
+  border-color: #d86e63;
+  background: #fff0ed;
+}
+
+.answer-thai,
+.answer-romanization,
+.answer-result {
+  display: block;
+  width: 100%;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.answer-thai {
+  font-size: 34rpx;
+  font-weight: 500;
+}
+
+.answer-romanization {
+  margin-top: 14rpx;
+  color: #766759;
+  font-size: 24rpx;
+}
+
+.answer-result {
+  margin-top: 12rpx;
+  color: #2f7d4a;
+  font-size: 22rpx;
+}
+
+.wrong-text {
+  color: #a84e45;
+}
+
+.confirm-button {
+  width: 100%;
+  margin-top: auto;
+  border-radius: 24rpx;
+  background: #f5b800;
+  color: #3e2719;
+  font-weight: 600;
+}
+
+.confirm-button[disabled] {
+  background: #e6dfd1;
+  color: #9d9286;
+}

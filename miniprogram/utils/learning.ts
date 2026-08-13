@@ -1,4 +1,18 @@
-import type { ContentBundle, GenderPreference, ItemVariant, LearningItem, LearningState } from "../types/content";
+import type { AudioResource, ContentBundle, GenderPreference, ItemVariant, LearningItem, LearningState } from "../types/content";
+
+export interface QuizOption {
+  itemId: string;
+  thai: string;
+  romanization: string;
+}
+
+export interface QuizQuestion {
+  itemId: string;
+  prompt: string;
+  correctItemId: string;
+  audio: AudioResource;
+  options: QuizOption[];
+}
 
 export function selectVariant(item: LearningItem, gender: GenderPreference): ItemVariant {
   const wanted = gender === "male" ? "男性" : "女性";
@@ -27,4 +41,36 @@ export function todayKey(now = new Date()): string {
   const month = String(now.getMonth() + 1).padStart(2, "0");
   const day = String(now.getDate()).padStart(2, "0");
   return `${year}-${month}-${day}`;
+}
+
+function stableNumber(value: string): number {
+  return [...value].reduce((total, character) => total + character.charCodeAt(0), 0);
+}
+
+export function buildLessonQuiz(bundle: ContentBundle, lessonId: string, gender: GenderPreference): QuizQuestion[] {
+  const lesson = bundle.lessons.find((entry) => entry.id === lessonId);
+  if (!lesson) return [];
+  const allOptions = bundle.items.map((item) => {
+    const variant = selectVariant(item, gender);
+    return { itemId: item.id, thai: variant.thai, romanization: variant.romanization };
+  });
+
+  return lesson.itemIds.flatMap((itemId) => {
+    const item = bundle.items.find((entry) => entry.id === itemId);
+    if (!item) return [];
+    const variant = selectVariant(item, gender);
+    const correct = { itemId: item.id, thai: variant.thai, romanization: variant.romanization };
+    const pool = allOptions.filter((option) => option.itemId !== item.id);
+    const start = pool.length ? stableNumber(item.id) % pool.length : 0;
+    const distractors = Array.from({ length: Math.min(3, pool.length) }, (_, index) => pool[(start + index) % pool.length]);
+    const options = [...distractors];
+    options.splice(stableNumber(item.id) % (options.length + 1), 0, correct);
+    return [{
+      itemId: item.id,
+      prompt: item.chinese,
+      correctItemId: item.id,
+      audio: variant.audio.normal,
+      options,
+    }];
+  });
 }

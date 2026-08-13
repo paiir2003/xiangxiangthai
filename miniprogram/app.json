@@ -4,7 +4,8 @@
     "pages/learn/index",
     "pages/profile/index",
     "pages/onboarding/index",
-    "pages/lesson/index"
+    "pages/lesson/index",
+    "pages/quiz/index"
   ],
   "window": {
     "navigationBarTitleText": "象象泰语",

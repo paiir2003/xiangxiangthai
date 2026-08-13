@@ -13,11 +13,9 @@ export interface ItemVariant {
   type: VariantType;
   thai: string;
   romanization: string;
-  chinesePronunciation: string;
   politenessNote: string;
   audio: {
     normal: AudioResource;
-    slow: AudioResource;
   };
   reviewStatus: string;
 }

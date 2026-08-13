@@ -6,7 +6,6 @@ Page({
   data: {
     gender: "male" as GenderPreference,
     favoriteCount: 0,
-    reviewCount: 0,
     studiedCount: 0,
     contentVersion: "",
   },
@@ -16,7 +15,6 @@ Page({
     this.setData({
       gender: storageService.getGender(),
       favoriteCount: progress.favorites.length,
-      reviewCount: Object.values(progress.itemStates).filter((state) => state === "review").length,
       studiedCount: Object.keys(progress.itemStates).length,
       contentVersion: contentService.getBundle().meta.contentVersion,
     });
