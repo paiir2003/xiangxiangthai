@@ -20,7 +20,7 @@ test("sample content validates and builds", () => {
   assert.ok(bundle.items.every((item) => item.variants.length >= 1));
   assert.ok(bundle.items.every((item) => item.breakdown.length >= 1));
   assert.ok(bundle.items.every((item) => item.variants.every((variant) => !("chinesePronunciation" in variant))));
-  assert.equal(bundle.meta.containsUnreviewedContent, true);
+  assert.equal(bundle.meta.containsUnreviewedContent, false);
 });
 
 test("duplicate item IDs are rejected", () => {

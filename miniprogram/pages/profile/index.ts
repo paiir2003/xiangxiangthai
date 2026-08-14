@@ -7,7 +7,6 @@ Page({
     studiedCount: 0,
     contentVersion: "",
     contentCount: 0,
-    containsUnreviewedContent: false,
   },
 
   onShow() {
@@ -18,7 +17,6 @@ Page({
       studiedCount: Object.keys(progress.itemStates).length,
       contentVersion: bundle.meta.contentVersion,
       contentCount: bundle.items.length,
-      containsUnreviewedContent: bundle.meta.containsUnreviewedContent,
     });
   },
 

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import content from "../cloud-dist/v2026.08.005/content.json" with { type: "json" };
+import content from "../cloud-dist/v2026.08.006/content.json" with { type: "json" };
 import { buildLessonQuiz, lessonProgress, searchItems, selectContinueLesson, selectVariant, todayKey } from "../miniprogram/utils/learning.ts";
 
 test("gender-specific variants and neutral fallback are selected", () => {

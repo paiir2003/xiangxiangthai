@@ -11,7 +11,6 @@
     <text class="card-title">内容说明</text>
     <text class="secondary-text info-line">课程版本：{{contentVersion}}</text>
     <text class="secondary-text info-line">学习表达：{{contentCount}} 条</text>
-    <text wx:if="{{containsUnreviewedContent}}" class="review-warning">当前课程尚未完成泰语专业复核，仅供内部体验测试。</text>
   </view>
 
   <view class="card">

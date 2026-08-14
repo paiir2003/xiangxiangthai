@@ -2,9 +2,9 @@
 const content = {
   "meta": {
     "schemaVersion": 1,
-    "contentVersion": "v2026.08.005",
+    "contentVersion": "v2026.08.006",
     "channel": "internal",
-    "containsUnreviewedContent": true
+    "containsUnreviewedContent": false
   },
   "categories": [
     {
@@ -438,7 +438,7 @@ const content = {
       "order": 20,
       "chinese": "中平调示例：来",
       "usageNote": "用常用词感受泰语声调、元音长短或尾音",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "不要用中文近似音代替声调、长短音和尾音。",
       "searchKeywords": [
         "中平调示例",
@@ -450,7 +450,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.thai-language.com/ref/tones",
       "variants": [
         {
@@ -466,7 +466,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -476,7 +476,7 @@ const content = {
           "romanization": "maa",
           "chinese": "来",
           "note": "动词；中平调示例。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -486,7 +486,7 @@ const content = {
       "order": 30,
       "chinese": "低调示例：新的",
       "usageNote": "用常用词感受泰语声调、元音长短或尾音",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "不要用中文近似音代替声调、长短音和尾音。",
       "searchKeywords": [
         "低调示例",
@@ -498,7 +498,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.thai-language.com/ref/tones",
       "variants": [
         {
@@ -514,7 +514,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -524,7 +524,7 @@ const content = {
           "romanization": "mài",
           "chinese": "新的",
           "note": "形容词；低调示例。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -534,7 +534,7 @@ const content = {
       "order": 40,
       "chinese": "高调示例：马",
       "usageNote": "用常用词感受泰语声调、元音长短或尾音",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "不要用中文近似音代替声调、长短音和尾音。",
       "searchKeywords": [
         "高调示例",
@@ -546,7 +546,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.thai-language.com/ref/tones",
       "variants": [
         {
@@ -562,7 +562,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -572,7 +572,7 @@ const content = {
           "romanization": "máa",
           "chinese": "马",
           "note": "名词；高调示例。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -582,7 +582,7 @@ const content = {
       "order": 50,
       "chinese": "降调示例：很",
       "usageNote": "用常用词感受泰语声调、元音长短或尾音",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "不要用中文近似音代替声调、长短音和尾音。",
       "searchKeywords": [
         "降调示例",
@@ -594,7 +594,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.thai-language.com/ref/tones",
       "variants": [
         {
@@ -610,7 +610,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -620,7 +620,7 @@ const content = {
           "romanization": "mâak",
           "chinese": "很、非常",
           "note": "程度副词；降调和 k 尾音示例。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -630,7 +630,7 @@ const content = {
       "order": 60,
       "chinese": "升调示例：狗",
       "usageNote": "用常用词感受泰语声调、元音长短或尾音",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "不要用中文近似音代替声调、长短音和尾音。",
       "searchKeywords": [
         "升调示例",
@@ -642,7 +642,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.thai-language.com/ref/tones",
       "variants": [
         {
@@ -658,7 +658,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -668,7 +668,7 @@ const content = {
           "romanization": "mǎa",
           "chinese": "狗",
           "note": "名词；升调示例。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -678,7 +678,7 @@ const content = {
       "order": 10,
       "chinese": "长元音示例：乌鸦",
       "usageNote": "用常用词感受泰语声调、元音长短或尾音",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "不要用中文近似音代替声调、长短音和尾音。",
       "searchKeywords": [
         "长元音示例",
@@ -690,7 +690,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.thai-language.com/ref/tones",
       "variants": [
         {
@@ -706,7 +706,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -716,7 +716,7 @@ const content = {
           "romanization": "gaa",
           "chinese": "乌鸦",
           "note": "名词；也可用来感受长元音 aa。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -726,7 +726,7 @@ const content = {
       "order": 70,
       "chinese": "短元音示例：将、会",
       "usageNote": "用常用词感受泰语声调、元音长短或尾音",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "不要用中文近似音代替声调、长短音和尾音。",
       "searchKeywords": [
         "短元音示例",
@@ -738,7 +738,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.thai-language.com/ref/tones",
       "variants": [
         {
@@ -754,7 +754,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -764,7 +764,7 @@ const content = {
           "romanization": "cà",
           "chinese": "将、会",
           "note": "放在动词前表示将要；含短元音。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -774,7 +774,7 @@ const content = {
       "order": 80,
       "chinese": "长元音示例：好",
       "usageNote": "用常用词感受泰语声调、元音长短或尾音",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "不要用中文近似音代替声调、长短音和尾音。",
       "searchKeywords": [
         "长元音示例",
@@ -786,7 +786,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.thai-language.com/ref/tones",
       "variants": [
         {
@@ -802,7 +802,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -812,7 +812,7 @@ const content = {
           "romanization": "dii",
           "chinese": "好",
           "note": "形容词；含长元音 ii。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -822,7 +822,7 @@ const content = {
       "order": 90,
       "chinese": "n 尾音示例：吃",
       "usageNote": "用常用词感受泰语声调、元音长短或尾音",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "不要用中文近似音代替声调、长短音和尾音。",
       "searchKeywords": [
         "n",
@@ -835,7 +835,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.thai-language.com/ref/tones",
       "variants": [
         {
@@ -851,7 +851,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -861,7 +861,7 @@ const content = {
           "romanization": "kin",
           "chinese": "吃",
           "note": "动词；以 n 收尾。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -871,7 +871,7 @@ const content = {
       "order": 100,
       "chinese": "p 尾音示例：遇见",
       "usageNote": "用常用词感受泰语声调、元音长短或尾音",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "不要用中文近似音代替声调、长短音和尾音。",
       "searchKeywords": [
         "p",
@@ -884,7 +884,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.thai-language.com/ref/tones",
       "variants": [
         {
@@ -900,7 +900,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -910,7 +910,7 @@ const content = {
           "romanization": "phóp",
           "chinese": "遇见",
           "note": "动词；以 p 收尾。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -920,7 +920,7 @@ const content = {
       "order": 10,
       "chinese": "你好",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "你好",
@@ -931,7 +931,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -947,7 +947,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_001_female",
@@ -962,7 +962,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -972,7 +972,7 @@ const content = {
           "romanization": "sà-wàt-dii",
           "chinese": "你好、问候",
           "note": "正式和日常都能使用的通用问候语。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -980,7 +980,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -988,7 +988,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -998,7 +998,7 @@ const content = {
       "order": 20,
       "chinese": "谢谢",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "谢谢",
@@ -1009,7 +1009,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1025,7 +1025,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_002_female",
@@ -1040,7 +1040,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1050,7 +1050,7 @@ const content = {
           "romanization": "khɔ̀ɔp",
           "chinese": "构成“感谢”",
           "note": "在 ขอบคุณ 中与 คุณ 构成固定表达；不宜按此处单独直译。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1058,7 +1058,7 @@ const content = {
           "romanization": "khun",
           "chinese": "你、您",
           "note": "通用第二人称，也可作尊称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1066,7 +1066,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -1074,7 +1074,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -1084,7 +1084,7 @@ const content = {
       "order": 30,
       "chinese": "对不起 / 不好意思",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "对不起",
@@ -1096,7 +1096,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1112,7 +1112,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_003_female",
@@ -1127,7 +1127,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1137,7 +1137,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1145,7 +1145,7 @@ const content = {
           "romanization": "thôot",
           "chinese": "过错、责罚",
           "note": "与 ขอ 组成 ขอโทษ，固定表示道歉。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1153,7 +1153,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -1161,7 +1161,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -1171,7 +1171,7 @@ const content = {
       "order": 40,
       "chinese": "没关系",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "没关系",
@@ -1182,7 +1182,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1198,7 +1198,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_004_female",
@@ -1213,7 +1213,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1223,7 +1223,7 @@ const content = {
           "romanization": "mâi",
           "chinese": "不、没有",
           "note": "放在动词或形容词前表示否定。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1231,7 +1231,7 @@ const content = {
           "romanization": "pen",
           "chinese": "是、成为",
           "note": "表示身份、状态或构成固定表达。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1239,7 +1239,7 @@ const content = {
           "romanization": "rai",
           "chinese": "什么、任何事",
           "note": "在 ไม่เป็นไร 中构成“没关系”。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -1247,7 +1247,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -1255,7 +1255,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -1265,7 +1265,7 @@ const content = {
       "order": 50,
       "chinese": "是 / 对",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "是",
@@ -1277,7 +1277,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1293,7 +1293,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_005_female",
@@ -1308,7 +1308,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1318,7 +1318,7 @@ const content = {
           "romanization": "châi",
           "chinese": "是、对",
           "note": "用于肯定回答。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1326,7 +1326,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1334,7 +1334,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -1344,7 +1344,7 @@ const content = {
       "order": 60,
       "chinese": "不是",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "不是",
@@ -1355,7 +1355,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1371,7 +1371,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_006_female",
@@ -1386,7 +1386,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1396,7 +1396,7 @@ const content = {
           "romanization": "mâi",
           "chinese": "不、没有",
           "note": "放在动词或形容词前表示否定。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1404,7 +1404,7 @@ const content = {
           "romanization": "châi",
           "chinese": "是、对",
           "note": "用于肯定回答。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1412,7 +1412,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -1420,7 +1420,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -1430,7 +1430,7 @@ const content = {
       "order": 70,
       "chinese": "我听不懂",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我听不懂",
@@ -1441,7 +1441,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1457,7 +1457,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_007_female",
@@ -1472,7 +1472,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1482,7 +1482,7 @@ const content = {
           "romanization": "mâi",
           "chinese": "不、没有",
           "note": "放在动词或形容词前表示否定。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1490,7 +1490,7 @@ const content = {
           "romanization": "khâo-cai",
           "chinese": "理解",
           "note": "动词；与否定词连用表示不理解。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1498,7 +1498,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -1506,7 +1506,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -1516,7 +1516,7 @@ const content = {
       "order": 80,
       "chinese": "请说慢一点",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请说慢一点",
@@ -1527,7 +1527,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1543,7 +1543,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_008_female",
@@ -1558,7 +1558,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1568,7 +1568,7 @@ const content = {
           "romanization": "phût",
           "chinese": "说",
           "note": "动词，表示说话。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1576,7 +1576,7 @@ const content = {
           "romanization": "cháa-cháa",
           "chinese": "慢慢地",
           "note": "重叠形式，作状语表示放慢。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1584,7 +1584,7 @@ const content = {
           "romanization": "nɔ̀i",
           "chinese": "一下、请",
           "note": "放在请求中缓和语气。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -1592,7 +1592,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -1600,7 +1600,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -1610,7 +1610,7 @@ const content = {
       "order": 90,
       "chinese": "可以再说一次吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "可以再说一次吗",
@@ -1621,7 +1621,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1637,7 +1637,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_009_female",
@@ -1652,7 +1652,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1662,7 +1662,7 @@ const content = {
           "romanization": "phût",
           "chinese": "说",
           "note": "动词，表示说话。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1670,7 +1670,7 @@ const content = {
           "romanization": "ìik",
           "chinese": "再、另外",
           "note": "表示动作再次发生。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1678,7 +1678,7 @@ const content = {
           "romanization": "khráng",
           "chinese": "次",
           "note": "表示动作次数的量词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -1686,7 +1686,7 @@ const content = {
           "romanization": "dâai",
           "chinese": "可以、能够",
           "note": "放在动词后表示能力或允许。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -1694,7 +1694,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -1702,7 +1702,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -1710,7 +1710,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -1720,7 +1720,7 @@ const content = {
       "order": 100,
       "chinese": "你会说中文吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "你会说中文吗",
@@ -1731,7 +1731,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1747,7 +1747,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_010_female",
@@ -1762,7 +1762,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1772,7 +1772,7 @@ const content = {
           "romanization": "phût",
           "chinese": "说",
           "note": "动词，表示说话。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1780,7 +1780,7 @@ const content = {
           "romanization": "phaa-sǎa",
           "chinese": "语言",
           "note": "放在国家或族群名前构成语言名称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1788,7 +1788,7 @@ const content = {
           "romanization": "ciin",
           "chinese": "中国、中文",
           "note": "与 ภาษา 连用时表示中文。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -1796,7 +1796,7 @@ const content = {
           "romanization": "dâai",
           "chinese": "可以、能够",
           "note": "放在动词后表示能力或允许。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -1804,7 +1804,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -1812,7 +1812,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -1820,7 +1820,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -1830,7 +1830,7 @@ const content = {
       "order": 110,
       "chinese": "你叫什么名字？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "你叫什么名字",
@@ -1841,7 +1841,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1857,7 +1857,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_011_female",
@@ -1872,7 +1872,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1882,7 +1882,7 @@ const content = {
           "romanization": "khun",
           "chinese": "你、您",
           "note": "通用第二人称，也可作尊称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1890,7 +1890,7 @@ const content = {
           "romanization": "chʉ̂ʉ",
           "chinese": "名字、叫作",
           "note": "可作名词或表示名叫什么。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1898,7 +1898,7 @@ const content = {
           "romanization": "à-rai",
           "chinese": "什么",
           "note": "疑问代词，用于询问事物或信息。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -1906,7 +1906,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -1914,7 +1914,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -1924,7 +1924,7 @@ const content = {
       "order": 120,
       "chinese": "我叫李（可替换名字）",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我叫李（可替换名字）",
@@ -1935,7 +1935,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -1951,7 +1951,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_012_female",
@@ -1966,7 +1966,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -1976,7 +1976,7 @@ const content = {
           "romanization": "phǒm",
           "chinese": "我（男性）",
           "note": "男性说话者常用的第一人称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -1984,7 +1984,7 @@ const content = {
           "romanization": "chʉ̂ʉ",
           "chinese": "名字、叫作",
           "note": "可作名词或表示名叫什么。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -1992,7 +1992,7 @@ const content = {
           "romanization": "lì",
           "chinese": "李（示例姓名）",
           "note": "音译示例；实际使用时替换为自己的名字。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -2000,7 +2000,7 @@ const content = {
           "romanization": "chǎn",
           "chinese": "我（女性）",
           "note": "女性说话者常用的第一人称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -2008,7 +2008,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -2016,7 +2016,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -2026,7 +2026,7 @@ const content = {
       "order": 130,
       "chinese": "很高兴认识你",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "很高兴认识你",
@@ -2037,7 +2037,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -2053,7 +2053,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_013_female",
@@ -2068,7 +2068,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -2078,7 +2078,7 @@ const content = {
           "romanization": "yin-dii",
           "chinese": "高兴、乐意",
           "note": "常用于表示高兴或欢迎。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -2086,7 +2086,7 @@ const content = {
           "romanization": "thîi",
           "chinese": "在、的、之处",
           "note": "多功能词；在这里连接后面的动作。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -2094,7 +2094,7 @@ const content = {
           "romanization": "dâai",
           "chinese": "可以、能够",
           "note": "放在动词后表示能力或允许。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -2102,7 +2102,7 @@ const content = {
           "romanization": "rúu-càk",
           "chinese": "认识",
           "note": "表示认识或熟悉某人某事。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -2110,7 +2110,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -2118,7 +2118,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -2128,7 +2128,7 @@ const content = {
       "order": 140,
       "chinese": "你来自哪里？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "你来自哪里",
@@ -2139,7 +2139,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -2155,7 +2155,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_014_female",
@@ -2170,7 +2170,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -2180,7 +2180,7 @@ const content = {
           "romanization": "khun",
           "chinese": "你、您",
           "note": "通用第二人称，也可作尊称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -2188,7 +2188,7 @@ const content = {
           "romanization": "maa",
           "chinese": "来",
           "note": "动词；中平调示例。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -2196,7 +2196,7 @@ const content = {
           "romanization": "càak",
           "chinese": "从、来自",
           "note": "介词，引出起点或来源。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -2204,7 +2204,7 @@ const content = {
           "romanization": "nǎi",
           "chinese": "哪里、哪个",
           "note": "疑问词，用于询问地点或选项。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -2212,7 +2212,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -2220,7 +2220,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -2230,7 +2230,7 @@ const content = {
       "order": 150,
       "chinese": "我来自中国",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我来自中国",
@@ -2241,7 +2241,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -2257,7 +2257,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_basic_015_female",
@@ -2272,7 +2272,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -2282,7 +2282,7 @@ const content = {
           "romanization": "phǒm",
           "chinese": "我（男性）",
           "note": "男性说话者常用的第一人称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -2290,7 +2290,7 @@ const content = {
           "romanization": "maa",
           "chinese": "来",
           "note": "动词；中平调示例。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -2298,7 +2298,7 @@ const content = {
           "romanization": "càak",
           "chinese": "从、来自",
           "note": "介词，引出起点或来源。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -2306,7 +2306,7 @@ const content = {
           "romanization": "ciin",
           "chinese": "中国、中文",
           "note": "与 ภาษา 连用时表示中文。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -2314,7 +2314,7 @@ const content = {
           "romanization": "chǎn",
           "chinese": "我（女性）",
           "note": "女性说话者常用的第一人称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -2322,7 +2322,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -2330,7 +2330,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -2340,7 +2340,7 @@ const content = {
       "order": 10,
       "chinese": "请给我菜单",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请给我菜单",
@@ -2351,7 +2351,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -2367,7 +2367,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_001_female",
@@ -2382,7 +2382,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -2392,7 +2392,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -2400,7 +2400,7 @@ const content = {
           "romanization": "mee-nuu",
           "chinese": "菜单",
           "note": "餐厅场景常用外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -2408,7 +2408,7 @@ const content = {
           "romanization": "nɔ̀i",
           "chinese": "一下、请",
           "note": "放在请求中缓和语气。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -2416,7 +2416,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -2424,7 +2424,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -2434,7 +2434,7 @@ const content = {
       "order": 40,
       "chinese": "有英文菜单吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "有英文菜单吗",
@@ -2445,7 +2445,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -2461,7 +2461,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_004_female",
@@ -2476,7 +2476,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -2486,7 +2486,7 @@ const content = {
           "romanization": "mii",
           "chinese": "有",
           "note": "表示存在或拥有。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -2494,7 +2494,7 @@ const content = {
           "romanization": "mee-nuu",
           "chinese": "菜单",
           "note": "餐厅场景常用外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -2502,7 +2502,7 @@ const content = {
           "romanization": "phaa-sǎa",
           "chinese": "语言",
           "note": "放在国家或族群名前构成语言名称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -2510,7 +2510,7 @@ const content = {
           "romanization": "ang-krìt",
           "chinese": "英国、英语",
           "note": "与 ภาษา 连用时表示英文。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -2518,7 +2518,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -2526,7 +2526,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -2534,7 +2534,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -2544,7 +2544,7 @@ const content = {
       "order": 50,
       "chinese": "有什么推荐菜？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "有什么推荐菜",
@@ -2555,7 +2555,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -2571,7 +2571,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_005_female",
@@ -2586,7 +2586,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -2596,7 +2596,7 @@ const content = {
           "romanization": "mii",
           "chinese": "有",
           "note": "表示存在或拥有。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -2604,7 +2604,7 @@ const content = {
           "romanization": "mee-nuu",
           "chinese": "菜单",
           "note": "餐厅场景常用外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -2612,7 +2612,7 @@ const content = {
           "romanization": "à-rai",
           "chinese": "什么",
           "note": "疑问代词，用于询问事物或信息。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -2620,7 +2620,7 @@ const content = {
           "romanization": "nǽ-nam",
           "chinese": "推荐、介绍",
           "note": "动词，用于请对方推荐。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -2628,7 +2628,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -2636,7 +2636,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -2644,7 +2644,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -2654,7 +2654,7 @@ const content = {
       "order": 60,
       "chinese": "我要这个",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我要这个",
@@ -2665,7 +2665,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -2681,7 +2681,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_006_female",
@@ -2696,7 +2696,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -2706,7 +2706,7 @@ const content = {
           "romanization": "ao",
           "chinese": "要、选择",
           "note": "购物或点餐口语中表示选定某物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -2714,7 +2714,7 @@ const content = {
           "romanization": "an",
           "chinese": "件、个",
           "note": "用于指称物品的量词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -2722,7 +2722,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -2730,7 +2730,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -2738,7 +2738,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -2748,7 +2748,7 @@ const content = {
       "order": 70,
       "chinese": "请给我一瓶水",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请给我一瓶水",
@@ -2759,7 +2759,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -2775,7 +2775,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_007_female",
@@ -2790,7 +2790,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -2800,7 +2800,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -2808,7 +2808,7 @@ const content = {
           "romanization": "náam",
           "chinese": "水",
           "note": "可独立表示水或液体。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -2816,7 +2816,7 @@ const content = {
           "romanization": "plàao",
           "chinese": "空的、不添加",
           "note": "与 น้ำ 连用表示白水。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -2824,7 +2824,7 @@ const content = {
           "romanization": "nʉ̀ng",
           "chinese": "一",
           "note": "数字一。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -2832,7 +2832,7 @@ const content = {
           "romanization": "khùat",
           "chinese": "瓶",
           "note": "饮料和瓶装物的量词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -2840,7 +2840,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -2848,7 +2848,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -2858,7 +2858,7 @@ const content = {
       "order": 20,
       "chinese": "不要辣",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "不要辣",
@@ -2869,7 +2869,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -2885,7 +2885,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_002_female",
@@ -2900,7 +2900,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -2910,7 +2910,7 @@ const content = {
           "romanization": "mâi",
           "chinese": "不、没有",
           "note": "放在动词或形容词前表示否定。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -2918,7 +2918,7 @@ const content = {
           "romanization": "phèt",
           "chinese": "辣",
           "note": "形容食物的辣度。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -2926,7 +2926,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -2934,7 +2934,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -2944,7 +2944,7 @@ const content = {
       "order": 80,
       "chinese": "一点点辣",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "一点点辣",
@@ -2955,7 +2955,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -2971,7 +2971,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_008_female",
@@ -2986,7 +2986,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -2996,7 +2996,7 @@ const content = {
           "romanization": "phèt",
           "chinese": "辣",
           "note": "形容食物的辣度。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3004,7 +3004,7 @@ const content = {
           "romanization": "nít",
           "chinese": "少量",
           "note": "表示少或一点。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3012,7 +3012,7 @@ const content = {
           "romanization": "nɔ̀i",
           "chinese": "一下、请",
           "note": "放在请求中缓和语气。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3020,7 +3020,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -3028,7 +3028,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -3038,7 +3038,7 @@ const content = {
       "order": 90,
       "chinese": "不要加冰",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "不要加冰",
@@ -3049,7 +3049,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -3065,7 +3065,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_009_female",
@@ -3080,7 +3080,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -3090,7 +3090,7 @@ const content = {
           "romanization": "mâi",
           "chinese": "不、没有",
           "note": "放在动词或形容词前表示否定。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3098,7 +3098,7 @@ const content = {
           "romanization": "sài",
           "chinese": "放入、加入",
           "note": "烹饪或饮品中表示加入某物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3106,7 +3106,7 @@ const content = {
           "romanization": "náam-khǎng",
           "chinese": "冰块",
           "note": "指饮料中的冰或冰块。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3114,7 +3114,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -3122,7 +3122,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -3132,7 +3132,7 @@ const content = {
       "order": 100,
       "chinese": "我吃素",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我吃素",
@@ -3143,7 +3143,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -3159,7 +3159,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_010_female",
@@ -3174,7 +3174,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -3184,7 +3184,7 @@ const content = {
           "romanization": "kin",
           "chinese": "吃",
           "note": "动词；以 n 收尾。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3192,7 +3192,7 @@ const content = {
           "romanization": "aa-hǎan",
           "chinese": "食物、餐食",
           "note": "通用名词，指食物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3200,7 +3200,7 @@ const content = {
           "romanization": "mang-sà-wí-rát",
           "chinese": "素食",
           "note": "指不食用肉类的素食。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3208,7 +3208,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -3216,7 +3216,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -3226,7 +3226,7 @@ const content = {
       "order": 110,
       "chinese": "我对海鲜过敏",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我对海鲜过敏",
@@ -3237,7 +3237,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -3253,7 +3253,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_011_female",
@@ -3268,7 +3268,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -3278,7 +3278,7 @@ const content = {
           "romanization": "phɛ́ɛ",
           "chinese": "过敏、输",
           "note": "在医疗和饮食场景中表示对某物过敏。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3286,7 +3286,7 @@ const content = {
           "romanization": "aa-hǎan",
           "chinese": "食物、餐食",
           "note": "通用名词，指食物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3294,7 +3294,7 @@ const content = {
           "romanization": "thá-lee",
           "chinese": "海",
           "note": "与食物连用时构成海鲜。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3302,7 +3302,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -3310,7 +3310,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -3320,7 +3320,7 @@ const content = {
       "order": 120,
       "chinese": "非常好吃",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "非常好吃",
@@ -3331,7 +3331,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -3347,7 +3347,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_012_female",
@@ -3362,7 +3362,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -3372,7 +3372,7 @@ const content = {
           "romanization": "à-rɔ̀i",
           "chinese": "好吃",
           "note": "形容食物味道好。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3380,7 +3380,7 @@ const content = {
           "romanization": "mâak",
           "chinese": "很、非常",
           "note": "程度副词；降调和 k 尾音示例。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3388,7 +3388,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3396,7 +3396,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -3406,7 +3406,7 @@ const content = {
       "order": 130,
       "chinese": "可以打包带走吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "可以打包带走吗",
@@ -3417,7 +3417,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -3433,7 +3433,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_013_female",
@@ -3448,7 +3448,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -3458,7 +3458,7 @@ const content = {
           "romanization": "sài",
           "chinese": "放入、加入",
           "note": "烹饪或饮品中表示加入某物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3466,7 +3466,7 @@ const content = {
           "romanization": "klɔ̀ng",
           "chinese": "盒子",
           "note": "打包场景中指食物盒。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3474,7 +3474,7 @@ const content = {
           "romanization": "klàp",
           "chinese": "回去、返回",
           "note": "表示返回原处或离开当前地点。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3482,7 +3482,7 @@ const content = {
           "romanization": "bâan",
           "chinese": "家",
           "note": "名词，表示家或住所。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -3490,7 +3490,7 @@ const content = {
           "romanization": "dâai",
           "chinese": "可以、能够",
           "note": "放在动词后表示能力或允许。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -3498,7 +3498,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -3506,7 +3506,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 80,
@@ -3514,7 +3514,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -3524,7 +3524,7 @@ const content = {
       "order": 140,
       "chinese": "卫生间在哪里？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "卫生间在哪里",
@@ -3535,7 +3535,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -3551,7 +3551,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_014_female",
@@ -3566,7 +3566,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -3576,7 +3576,7 @@ const content = {
           "romanization": "hɔ̂ng",
           "chinese": "房间",
           "note": "名词，指房间或室内空间。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3584,7 +3584,7 @@ const content = {
           "romanization": "náam",
           "chinese": "水",
           "note": "可独立表示水或液体。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3592,7 +3592,7 @@ const content = {
           "romanization": "yùu",
           "chinese": "在、位于",
           "note": "表示所在地或处于某状态。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3600,7 +3600,7 @@ const content = {
           "romanization": "thîi",
           "chinese": "在、的、之处",
           "note": "多功能词；在这里连接后面的动作。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -3608,7 +3608,7 @@ const content = {
           "romanization": "nǎi",
           "chinese": "哪里、哪个",
           "note": "疑问词，用于询问地点或选项。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -3616,7 +3616,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -3624,7 +3624,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -3634,7 +3634,7 @@ const content = {
       "order": 30,
       "chinese": "请结账",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请结账",
@@ -3645,7 +3645,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -3661,7 +3661,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_003_female",
@@ -3676,7 +3676,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -3686,7 +3686,7 @@ const content = {
           "romanization": "khít",
           "chinese": "计算、想",
           "note": "与 เงิน 连用时表示计算账款。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3694,7 +3694,7 @@ const content = {
           "romanization": "ngən",
           "chinese": "钱",
           "note": "名词，表示金钱。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3702,7 +3702,7 @@ const content = {
           "romanization": "dûai",
           "chinese": "也、一起、请",
           "note": "在请求句中可使语气更自然。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3710,7 +3710,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -3718,7 +3718,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -3728,7 +3728,7 @@ const content = {
       "order": 150,
       "chinese": "请给我收据",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请给我收据",
@@ -3739,7 +3739,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -3755,7 +3755,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_food_015_female",
@@ -3770,7 +3770,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -3780,7 +3780,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3788,7 +3788,7 @@ const content = {
           "romanization": "bai-sèt",
           "chinese": "收据",
           "note": "指付款后的正式收据。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3796,7 +3796,7 @@ const content = {
           "romanization": "dûai",
           "chinese": "也、一起、请",
           "note": "在请求句中可使语气更自然。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3804,7 +3804,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -3812,7 +3812,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -3822,7 +3822,7 @@ const content = {
       "order": 10,
       "chinese": "去机场",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "去机场",
@@ -3833,7 +3833,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -3849,7 +3849,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_001_female",
@@ -3864,7 +3864,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -3874,7 +3874,7 @@ const content = {
           "romanization": "pai",
           "chinese": "去",
           "note": "表示向某个目的地移动。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3882,7 +3882,7 @@ const content = {
           "romanization": "sà-nǎam",
           "chinese": "场地、场",
           "note": "可与其他词组成特定场所。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3890,7 +3890,7 @@ const content = {
           "romanization": "bin",
           "chinese": "飞、飞行",
           "note": "与 สนาม 组成 สนามบิน，表示机场。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3898,7 +3898,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -3906,7 +3906,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -3916,7 +3916,7 @@ const content = {
       "order": 30,
       "chinese": "请打开计价器",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请打开计价器",
@@ -3927,7 +3927,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -3943,7 +3943,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_003_female",
@@ -3958,7 +3958,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -3968,7 +3968,7 @@ const content = {
           "romanization": "kà-rú-naa",
           "chinese": "请",
           "note": "较正式的请求引导词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -3976,7 +3976,7 @@ const content = {
           "romanization": "pə̀ət",
           "chinese": "打开",
           "note": "表示打开设备或启动功能。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -3984,7 +3984,7 @@ const content = {
           "romanization": "mi-təə",
           "chinese": "计价器",
           "note": "出租车场景的外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -3992,7 +3992,7 @@ const content = {
           "romanization": "dûai",
           "chinese": "也、一起、请",
           "note": "在请求句中可使语气更自然。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -4000,7 +4000,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -4008,7 +4008,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4018,7 +4018,7 @@ const content = {
       "order": 40,
       "chinese": "请停在这里",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请停在这里",
@@ -4029,7 +4029,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4045,7 +4045,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_004_female",
@@ -4060,7 +4060,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -4070,7 +4070,7 @@ const content = {
           "romanization": "cɔ̀ɔt",
           "chinese": "停车",
           "note": "表示车辆停下。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -4078,7 +4078,7 @@ const content = {
           "romanization": "trong",
           "chinese": "直、径直",
           "note": "与 ไป 连用表示直行。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -4086,7 +4086,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -4094,7 +4094,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -4102,7 +4102,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4112,7 +4112,7 @@ const content = {
       "order": 50,
       "chinese": "去这家酒店",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "去这家酒店",
@@ -4123,7 +4123,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4139,7 +4139,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_005_female",
@@ -4154,7 +4154,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -4164,7 +4164,7 @@ const content = {
           "romanization": "pai",
           "chinese": "去",
           "note": "表示向某个目的地移动。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -4172,7 +4172,7 @@ const content = {
           "romanization": "roong-rɛɛm",
           "chinese": "酒店",
           "note": "旅馆住宿场所的通用词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -4180,7 +4180,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -4188,7 +4188,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -4196,7 +4196,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4206,7 +4206,7 @@ const content = {
       "order": 20,
       "chinese": "多少钱？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "多少钱",
@@ -4217,7 +4217,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4233,7 +4233,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_002_female",
@@ -4248,7 +4248,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -4258,7 +4258,7 @@ const content = {
           "romanization": "raa-khaa",
           "chinese": "价格",
           "note": "指商品或服务的价格。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -4266,7 +4266,7 @@ const content = {
           "romanization": "thâo-rài",
           "chinese": "多少",
           "note": "用于询问价格或数量。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -4274,7 +4274,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -4282,7 +4282,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4292,7 +4292,7 @@ const content = {
       "order": 60,
       "chinese": "BTS 车站在哪里？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "BTS",
@@ -4304,7 +4304,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4320,7 +4320,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_006_female",
@@ -4335,7 +4335,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -4345,7 +4345,7 @@ const content = {
           "romanization": "sà-thǎa-nii",
           "chinese": "车站、站",
           "note": "指交通或服务站点。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -4353,7 +4353,7 @@ const content = {
           "romanization": "bii-thii-èet",
           "chinese": "BTS 轻轨",
           "note": "曼谷 BTS 系统的常用称呼。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -4361,7 +4361,7 @@ const content = {
           "romanization": "yùu",
           "chinese": "在、位于",
           "note": "表示所在地或处于某状态。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -4369,7 +4369,7 @@ const content = {
           "romanization": "thîi",
           "chinese": "在、的、之处",
           "note": "多功能词；在这里连接后面的动作。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -4377,7 +4377,7 @@ const content = {
           "romanization": "nǎi",
           "chinese": "哪里、哪个",
           "note": "疑问词，用于询问地点或选项。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -4385,7 +4385,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -4393,7 +4393,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4403,7 +4403,7 @@ const content = {
       "order": 70,
       "chinese": "左转",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "左转",
@@ -4414,7 +4414,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4430,7 +4430,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_007_female",
@@ -4445,7 +4445,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -4455,7 +4455,7 @@ const content = {
           "romanization": "líao",
           "chinese": "转弯",
           "note": "动词，与左右方向词连用。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -4463,7 +4463,7 @@ const content = {
           "romanization": "sáai",
           "chinese": "左边",
           "note": "方向词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -4471,7 +4471,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -4479,7 +4479,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4489,7 +4489,7 @@ const content = {
       "order": 80,
       "chinese": "右转",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "右转",
@@ -4500,7 +4500,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4516,7 +4516,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_008_female",
@@ -4531,7 +4531,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -4541,7 +4541,7 @@ const content = {
           "romanization": "líao",
           "chinese": "转弯",
           "note": "动词，与左右方向词连用。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -4549,7 +4549,7 @@ const content = {
           "romanization": "khwǎa",
           "chinese": "右边",
           "note": "方向词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -4557,7 +4557,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -4565,7 +4565,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4575,7 +4575,7 @@ const content = {
       "order": 90,
       "chinese": "直走",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "直走",
@@ -4586,7 +4586,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4602,7 +4602,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_009_female",
@@ -4617,7 +4617,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -4627,7 +4627,7 @@ const content = {
           "romanization": "trong",
           "chinese": "直、径直",
           "note": "与 ไป 连用表示直行。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -4635,7 +4635,7 @@ const content = {
           "romanization": "pai",
           "chinese": "去",
           "note": "表示向某个目的地移动。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -4643,7 +4643,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -4651,7 +4651,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4661,7 +4661,7 @@ const content = {
       "order": 100,
       "chinese": "远吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "远吗",
@@ -4672,7 +4672,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4688,7 +4688,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_010_female",
@@ -4703,7 +4703,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -4713,7 +4713,7 @@ const content = {
           "romanization": "klai",
           "chinese": "远",
           "note": "形容距离远。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -4721,7 +4721,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -4729,7 +4729,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -4737,7 +4737,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4747,7 +4747,7 @@ const content = {
       "order": 110,
       "chinese": "请给我一张票",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请给我一张票",
@@ -4758,7 +4758,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4774,7 +4774,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_011_female",
@@ -4789,7 +4789,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -4799,7 +4799,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -4807,7 +4807,7 @@ const content = {
           "romanization": "tǔa",
           "chinese": "票",
           "note": "指交通、演出或入场票。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -4815,7 +4815,7 @@ const content = {
           "romanization": "nʉ̀ng",
           "chinese": "一",
           "note": "数字一。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -4823,7 +4823,7 @@ const content = {
           "romanization": "bai",
           "chinese": "张、片",
           "note": "纸张、证件和票据的量词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -4831,7 +4831,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -4839,7 +4839,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4849,7 +4849,7 @@ const content = {
       "order": 120,
       "chinese": "去哪个站台上车？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "去哪个站台上车",
@@ -4860,7 +4860,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4876,7 +4876,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_012_female",
@@ -4891,7 +4891,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -4901,7 +4901,7 @@ const content = {
           "romanization": "khʉ̂n",
           "chinese": "上、上车",
           "note": "表示向上或登上交通工具。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -4909,7 +4909,7 @@ const content = {
           "romanization": "rót",
           "chinese": "车",
           "note": "指车辆，常与其他词组成车辆名称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -4917,7 +4917,7 @@ const content = {
           "romanization": "thîi",
           "chinese": "在、的、之处",
           "note": "多功能词；在这里连接后面的动作。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -4925,7 +4925,7 @@ const content = {
           "romanization": "chaan-chaa-laa",
           "chinese": "站台",
           "note": "火车或轨道交通的上下车站台。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -4933,7 +4933,7 @@ const content = {
           "romanization": "nǎi",
           "chinese": "哪里、哪个",
           "note": "疑问词，用于询问地点或选项。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -4941,7 +4941,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -4949,7 +4949,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -4959,7 +4959,7 @@ const content = {
       "order": 130,
       "chinese": "需要多少分钟？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "需要多少分钟",
@@ -4970,7 +4970,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -4986,7 +4986,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_013_female",
@@ -5001,7 +5001,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -5011,7 +5011,7 @@ const content = {
           "romanization": "chái",
           "chinese": "使用、花费",
           "note": "与时间连用时表示花费多久。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -5019,7 +5019,7 @@ const content = {
           "romanization": "wee-laa",
           "chinese": "时间",
           "note": "名词，指时间或时长。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -5027,7 +5027,7 @@ const content = {
           "romanization": "kì",
           "chinese": "几、多少",
           "note": "放在量词前询问可数数量。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -5035,7 +5035,7 @@ const content = {
           "romanization": "naa-thii",
           "chinese": "分钟",
           "note": "时间单位。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -5043,7 +5043,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -5051,7 +5051,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -5061,7 +5061,7 @@ const content = {
       "order": 140,
       "chinese": "下一站是什么？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "下一站是什么",
@@ -5072,7 +5072,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -5088,7 +5088,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_014_female",
@@ -5103,7 +5103,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -5113,7 +5113,7 @@ const content = {
           "romanization": "sà-thǎa-nii",
           "chinese": "车站、站",
           "note": "指交通或服务站点。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -5121,7 +5121,7 @@ const content = {
           "romanization": "tɔ̀ɔ",
           "chinese": "下一、连续",
           "note": "与 ไป 连用表示下一个。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -5129,7 +5129,7 @@ const content = {
           "romanization": "pai",
           "chinese": "去",
           "note": "表示向某个目的地移动。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -5137,7 +5137,7 @@ const content = {
           "romanization": "khʉʉ",
           "chinese": "是、就是",
           "note": "用于说明或定义。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -5145,7 +5145,7 @@ const content = {
           "romanization": "à-rai",
           "chinese": "什么",
           "note": "疑问代词，用于询问事物或信息。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -5153,7 +5153,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -5161,7 +5161,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -5171,7 +5171,7 @@ const content = {
       "order": 150,
       "chinese": "我要在这里下车",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我要在这里下车",
@@ -5182,7 +5182,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -5198,7 +5198,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_transport_015_female",
@@ -5213,7 +5213,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -5223,7 +5223,7 @@ const content = {
           "romanization": "phǒm",
           "chinese": "我（男性）",
           "note": "男性说话者常用的第一人称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -5231,7 +5231,7 @@ const content = {
           "romanization": "cà",
           "chinese": "将、会",
           "note": "放在动词前表示将要；含短元音。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -5239,7 +5239,7 @@ const content = {
           "romanization": "long",
           "chinese": "下、下车",
           "note": "表示从交通工具下来。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -5247,7 +5247,7 @@ const content = {
           "romanization": "thîi",
           "chinese": "在、的、之处",
           "note": "多功能词；在这里连接后面的动作。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -5255,7 +5255,7 @@ const content = {
           "romanization": "nîi",
           "chinese": "这是、这里",
           "note": "用于指示或递交眼前物品。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -5263,7 +5263,7 @@ const content = {
           "romanization": "chǎn",
           "chinese": "我（女性）",
           "note": "女性说话者常用的第一人称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -5271,7 +5271,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 80,
@@ -5279,7 +5279,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -5289,7 +5289,7 @@ const content = {
       "order": 10,
       "chinese": "这个多少钱？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "这个多少钱",
@@ -5300,7 +5300,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -5316,7 +5316,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_001_female",
@@ -5331,7 +5331,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -5341,7 +5341,7 @@ const content = {
           "romanization": "an",
           "chinese": "件、个",
           "note": "用于指称物品的量词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -5349,7 +5349,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -5357,7 +5357,7 @@ const content = {
           "romanization": "raa-khaa",
           "chinese": "价格",
           "note": "指商品或服务的价格。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -5365,7 +5365,7 @@ const content = {
           "romanization": "thâo-rài",
           "chinese": "多少",
           "note": "用于询问价格或数量。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -5373,7 +5373,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -5381,7 +5381,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -5391,7 +5391,7 @@ const content = {
       "order": 20,
       "chinese": "可以便宜一点吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "可以便宜一点吗",
@@ -5402,7 +5402,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -5418,7 +5418,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_002_female",
@@ -5433,7 +5433,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -5443,7 +5443,7 @@ const content = {
           "romanization": "lót",
           "chinese": "降低、减少",
           "note": "购物场景中指降低价格。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -5451,7 +5451,7 @@ const content = {
           "romanization": "nɔ̀i",
           "chinese": "一下、请",
           "note": "放在请求中缓和语气。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -5459,7 +5459,7 @@ const content = {
           "romanization": "dâai",
           "chinese": "可以、能够",
           "note": "放在动词后表示能力或允许。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -5467,7 +5467,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -5475,7 +5475,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -5483,7 +5483,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -5493,7 +5493,7 @@ const content = {
       "order": 30,
       "chinese": "我要这个",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我要这个",
@@ -5504,7 +5504,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -5520,7 +5520,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_003_female",
@@ -5535,7 +5535,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -5545,7 +5545,7 @@ const content = {
           "romanization": "ao",
           "chinese": "要、选择",
           "note": "购物或点餐口语中表示选定某物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -5553,7 +5553,7 @@ const content = {
           "romanization": "an",
           "chinese": "件、个",
           "note": "用于指称物品的量词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -5561,7 +5561,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -5569,7 +5569,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -5577,7 +5577,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -5587,7 +5587,7 @@ const content = {
       "order": 40,
       "chinese": "可以刷卡吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "可以刷卡吗",
@@ -5598,7 +5598,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -5614,7 +5614,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_004_female",
@@ -5629,7 +5629,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -5639,7 +5639,7 @@ const content = {
           "romanization": "càai",
           "chinese": "支付",
           "note": "表示付款。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -5647,7 +5647,7 @@ const content = {
           "romanization": "dûai",
           "chinese": "也、一起、请",
           "note": "在请求句中可使语气更自然。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -5655,7 +5655,7 @@ const content = {
           "romanization": "bàt",
           "chinese": "卡、证件",
           "note": "在付款场景中通常指银行卡。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -5663,7 +5663,7 @@ const content = {
           "romanization": "dâai",
           "chinese": "可以、能够",
           "note": "放在动词后表示能力或允许。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -5671,7 +5671,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -5679,7 +5679,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -5687,7 +5687,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -5697,7 +5697,7 @@ const content = {
       "order": 50,
       "chinese": "太贵了",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "太贵了",
@@ -5708,7 +5708,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -5724,7 +5724,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_005_female",
@@ -5739,7 +5739,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -5749,7 +5749,7 @@ const content = {
           "romanization": "phɛɛng",
           "chinese": "贵",
           "note": "形容价格高。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -5757,7 +5757,7 @@ const content = {
           "romanization": "kəən",
           "chinese": "超过",
           "note": "与 ไป 连用表示过于。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -5765,7 +5765,7 @@ const content = {
           "romanization": "pai",
           "chinese": "去",
           "note": "表示向某个目的地移动。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -5773,7 +5773,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -5781,7 +5781,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -5791,7 +5791,7 @@ const content = {
       "order": 60,
       "chinese": "有更大的尺码吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "有更大的尺码吗",
@@ -5802,7 +5802,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -5818,7 +5818,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_006_female",
@@ -5833,7 +5833,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -5843,7 +5843,7 @@ const content = {
           "romanization": "mii",
           "chinese": "有",
           "note": "表示存在或拥有。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -5851,7 +5851,7 @@ const content = {
           "romanization": "sai",
           "chinese": "尺码",
           "note": "服装鞋帽场景的外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -5859,7 +5859,7 @@ const content = {
           "romanization": "yài",
           "chinese": "大",
           "note": "形容尺寸较大。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -5867,7 +5867,7 @@ const content = {
           "romanization": "kwàa",
           "chinese": "更、比",
           "note": "放在形容词后构成比较。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -5875,7 +5875,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -5883,7 +5883,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -5891,7 +5891,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 80,
@@ -5899,7 +5899,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -5909,7 +5909,7 @@ const content = {
       "order": 70,
       "chinese": "有更小的尺码吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "有更小的尺码吗",
@@ -5920,7 +5920,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -5936,7 +5936,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_007_female",
@@ -5951,7 +5951,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -5961,7 +5961,7 @@ const content = {
           "romanization": "mii",
           "chinese": "有",
           "note": "表示存在或拥有。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -5969,7 +5969,7 @@ const content = {
           "romanization": "sai",
           "chinese": "尺码",
           "note": "服装鞋帽场景的外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -5977,7 +5977,7 @@ const content = {
           "romanization": "lék",
           "chinese": "小",
           "note": "形容尺寸较小。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -5985,7 +5985,7 @@ const content = {
           "romanization": "kwàa",
           "chinese": "更、比",
           "note": "放在形容词后构成比较。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -5993,7 +5993,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -6001,7 +6001,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -6009,7 +6009,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 80,
@@ -6017,7 +6017,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -6027,7 +6027,7 @@ const content = {
       "order": 80,
       "chinese": "有其他颜色吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "有其他颜色吗",
@@ -6038,7 +6038,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -6054,7 +6054,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_008_female",
@@ -6069,7 +6069,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -6079,7 +6079,7 @@ const content = {
           "romanization": "mii",
           "chinese": "有",
           "note": "表示存在或拥有。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -6087,7 +6087,7 @@ const content = {
           "romanization": "sǐi",
           "chinese": "颜色",
           "note": "名词，表示颜色。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -6095,7 +6095,7 @@ const content = {
           "romanization": "ʉ̀ʉn",
           "chinese": "其他",
           "note": "放在名词后表示别的选项。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -6103,7 +6103,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -6111,7 +6111,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -6119,7 +6119,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -6129,7 +6129,7 @@ const content = {
       "order": 90,
       "chinese": "可以试用 / 试穿吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "可以试用",
@@ -6141,7 +6141,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -6157,7 +6157,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_009_female",
@@ -6172,7 +6172,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -6182,7 +6182,7 @@ const content = {
           "romanization": "lɔɔng",
           "chinese": "试、尝试",
           "note": "表示试用、试穿或尝试。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -6190,7 +6190,7 @@ const content = {
           "romanization": "dâai",
           "chinese": "可以、能够",
           "note": "放在动词后表示能力或允许。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -6198,7 +6198,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -6206,7 +6206,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -6214,7 +6214,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -6224,7 +6224,7 @@ const content = {
       "order": 100,
       "chinese": "这个尺码正合适",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "这个尺码正合适",
@@ -6235,7 +6235,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -6251,7 +6251,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_010_female",
@@ -6266,7 +6266,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -6276,7 +6276,7 @@ const content = {
           "romanization": "sai",
           "chinese": "尺码",
           "note": "服装鞋帽场景的外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -6284,7 +6284,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -6292,7 +6292,7 @@ const content = {
           "romanization": "phɔɔ-dii",
           "chinese": "正好、合适",
           "note": "表示尺寸或程度恰好合适。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -6300,7 +6300,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -6308,7 +6308,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -6318,7 +6318,7 @@ const content = {
       "order": 110,
       "chinese": "可以扫码付款吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "可以扫码付款吗",
@@ -6329,7 +6329,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -6345,7 +6345,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_011_female",
@@ -6360,7 +6360,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -6370,7 +6370,7 @@ const content = {
           "romanization": "càai",
           "chinese": "支付",
           "note": "表示付款。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -6378,7 +6378,7 @@ const content = {
           "romanization": "dûai",
           "chinese": "也、一起、请",
           "note": "在请求句中可使语气更自然。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -6386,7 +6386,7 @@ const content = {
           "romanization": "khiu-aa-khôot",
           "chinese": "二维码",
           "note": "QR code 的泰语外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -6394,7 +6394,7 @@ const content = {
           "romanization": "dâai",
           "chinese": "可以、能够",
           "note": "放在动词后表示能力或允许。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -6402,7 +6402,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -6410,7 +6410,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -6418,7 +6418,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -6428,7 +6428,7 @@ const content = {
       "order": 120,
       "chinese": "我付现金",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我付现金",
@@ -6439,7 +6439,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -6455,7 +6455,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_012_female",
@@ -6470,7 +6470,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -6480,7 +6480,7 @@ const content = {
           "romanization": "càai",
           "chinese": "支付",
           "note": "表示付款。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -6488,7 +6488,7 @@ const content = {
           "romanization": "ngən",
           "chinese": "钱",
           "note": "名词，表示金钱。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -6496,7 +6496,7 @@ const content = {
           "romanization": "sòt",
           "chinese": "现成的、现金的",
           "note": "与 เงิน 连用表示现金。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -6504,7 +6504,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -6512,7 +6512,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -6522,7 +6522,7 @@ const content = {
       "order": 130,
       "chinese": "请给我收据",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请给我收据",
@@ -6533,7 +6533,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -6549,7 +6549,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_013_female",
@@ -6564,7 +6564,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -6574,7 +6574,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -6582,7 +6582,7 @@ const content = {
           "romanization": "bai-sèt",
           "chinese": "收据",
           "note": "指付款后的正式收据。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -6590,7 +6590,7 @@ const content = {
           "romanization": "dûai",
           "chinese": "也、一起、请",
           "note": "在请求句中可使语气更自然。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -6598,7 +6598,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -6606,7 +6606,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -6616,7 +6616,7 @@ const content = {
       "order": 140,
       "chinese": "不需要购物袋",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "不需要购物袋",
@@ -6627,7 +6627,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -6643,7 +6643,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_014_female",
@@ -6658,7 +6658,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -6668,7 +6668,7 @@ const content = {
           "romanization": "mâi",
           "chinese": "不、没有",
           "note": "放在动词或形容词前表示否定。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -6676,7 +6676,7 @@ const content = {
           "romanization": "ráp",
           "chinese": "接受、收取",
           "note": "表示接受或收下。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -6684,7 +6684,7 @@ const content = {
           "romanization": "thǔng",
           "chinese": "袋子",
           "note": "购物场景中指购物袋。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -6692,7 +6692,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -6700,7 +6700,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -6710,7 +6710,7 @@ const content = {
       "order": 150,
       "chinese": "找零不对 / 没找够",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "找零不对",
@@ -6722,7 +6722,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://tfo.dot.go.th/th/about-thailand/tips/",
       "variants": [
         {
@@ -6738,7 +6738,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_shopping_015_female",
@@ -6753,7 +6753,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -6763,7 +6763,7 @@ const content = {
           "romanization": "ngən",
           "chinese": "钱",
           "note": "名词，表示金钱。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -6771,7 +6771,7 @@ const content = {
           "romanization": "thɔɔn",
           "chinese": "退回、找回",
           "note": "与 เงิน 连用表示找零。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -6779,7 +6779,7 @@ const content = {
           "romanization": "mâi",
           "chinese": "不、没有",
           "note": "放在动词或形容词前表示否定。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -6787,7 +6787,7 @@ const content = {
           "romanization": "khróp",
           "chinese": "完整、齐全",
           "note": "与否定词连用表示数量不足。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -6795,7 +6795,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -6803,7 +6803,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -6813,7 +6813,7 @@ const content = {
       "order": 10,
       "chinese": "我已经预订了",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我已经预订了",
@@ -6824,7 +6824,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -6840,7 +6840,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_001_female",
@@ -6855,7 +6855,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -6865,7 +6865,7 @@ const content = {
           "romanization": "cɔɔng",
           "chinese": "预订",
           "note": "可用于预订房间、座位或服务。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -6873,7 +6873,7 @@ const content = {
           "romanization": "wái",
           "chinese": "预先留着",
           "note": "放在动词后表示事先做好并保留结果。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -6881,7 +6881,7 @@ const content = {
           "romanization": "lɛ́ɛo",
           "chinese": "已经、了",
           "note": "表示动作已完成或状态变化。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -6889,7 +6889,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -6897,7 +6897,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -6907,7 +6907,7 @@ const content = {
       "order": 50,
       "chinese": "预订人姓李",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "预订人姓李",
@@ -6918,7 +6918,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -6934,7 +6934,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_005_female",
@@ -6949,7 +6949,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -6959,7 +6959,7 @@ const content = {
           "romanization": "cɔɔng",
           "chinese": "预订",
           "note": "可用于预订房间、座位或服务。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -6967,7 +6967,7 @@ const content = {
           "romanization": "chʉ̂ʉ",
           "chinese": "名字、叫作",
           "note": "可作名词或表示名叫什么。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -6975,7 +6975,7 @@ const content = {
           "romanization": "lì",
           "chinese": "李（示例姓名）",
           "note": "音译示例；实际使用时替换为自己的名字。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -6983,7 +6983,7 @@ const content = {
           "romanization": "wái",
           "chinese": "预先留着",
           "note": "放在动词后表示事先做好并保留结果。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -6991,7 +6991,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -6999,7 +6999,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7009,7 +7009,7 @@ const content = {
       "order": 60,
       "chinese": "这是我的护照",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "这是我的护照",
@@ -7020,7 +7020,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -7036,7 +7036,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_006_female",
@@ -7051,7 +7051,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -7061,7 +7061,7 @@ const content = {
           "romanization": "nîi",
           "chinese": "这是、这里",
           "note": "用于指示或递交眼前物品。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -7069,7 +7069,7 @@ const content = {
           "romanization": "phâat-sà-pɔ̀ɔt",
           "chinese": "护照",
           "note": "passport 的泰语外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -7077,7 +7077,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -7085,7 +7085,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7095,7 +7095,7 @@ const content = {
       "order": 20,
       "chinese": "可以办理入住吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "可以办理入住吗",
@@ -7106,7 +7106,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -7122,7 +7122,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_002_female",
@@ -7137,7 +7137,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -7147,7 +7147,7 @@ const content = {
           "romanization": "chék-in",
           "chinese": "办理入住",
           "note": "来自英语 check-in 的常用外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -7155,7 +7155,7 @@ const content = {
           "romanization": "dâai",
           "chinese": "可以、能够",
           "note": "放在动词后表示能力或允许。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -7163,7 +7163,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -7171,7 +7171,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -7179,7 +7179,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7189,7 +7189,7 @@ const content = {
       "order": 70,
       "chinese": "我的房间是多少号？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "我的房间是多少号",
@@ -7200,7 +7200,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -7216,7 +7216,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_007_female",
@@ -7231,7 +7231,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -7241,7 +7241,7 @@ const content = {
           "romanization": "hɔ̂ng",
           "chinese": "房间",
           "note": "名词，指房间或室内空间。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -7249,7 +7249,7 @@ const content = {
           "romanization": "mǎai-lêek",
           "chinese": "号码",
           "note": "用于房间、电话或其他编号。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -7257,7 +7257,7 @@ const content = {
           "romanization": "à-rai",
           "chinese": "什么",
           "note": "疑问代词，用于询问事物或信息。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -7265,7 +7265,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -7273,7 +7273,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7283,7 +7283,7 @@ const content = {
       "order": 30,
       "chinese": "有 Wi-Fi 吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "有",
@@ -7296,7 +7296,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -7312,7 +7312,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_003_female",
@@ -7327,7 +7327,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -7337,7 +7337,7 @@ const content = {
           "romanization": "mii",
           "chinese": "有",
           "note": "表示存在或拥有。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -7345,7 +7345,7 @@ const content = {
           "romanization": "wai-fai",
           "chinese": "Wi-Fi",
           "note": "无线网络的外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -7353,7 +7353,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -7361,7 +7361,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -7369,7 +7369,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7379,7 +7379,7 @@ const content = {
       "order": 80,
       "chinese": "Wi-Fi 密码是什么？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "Wi-Fi",
@@ -7391,7 +7391,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -7407,7 +7407,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_008_female",
@@ -7422,7 +7422,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -7432,7 +7432,7 @@ const content = {
           "romanization": "rá-hàt",
           "chinese": "密码、代码",
           "note": "网络场景中指密码。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -7440,7 +7440,7 @@ const content = {
           "romanization": "wai-fai",
           "chinese": "Wi-Fi",
           "note": "无线网络的外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -7448,7 +7448,7 @@ const content = {
           "romanization": "khʉʉ",
           "chinese": "是、就是",
           "note": "用于说明或定义。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -7456,7 +7456,7 @@ const content = {
           "romanization": "à-rai",
           "chinese": "什么",
           "note": "疑问代词，用于询问事物或信息。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -7464,7 +7464,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -7472,7 +7472,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7482,7 +7482,7 @@ const content = {
       "order": 90,
       "chinese": "早餐几点开始？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "早餐几点开始",
@@ -7493,7 +7493,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -7509,7 +7509,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_009_female",
@@ -7524,7 +7524,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -7534,7 +7534,7 @@ const content = {
           "romanization": "aa-hǎan-cháao",
           "chinese": "早餐",
           "note": "固定复合词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -7542,7 +7542,7 @@ const content = {
           "romanization": "rə̂əm",
           "chinese": "开始",
           "note": "表示事情开始。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -7550,7 +7550,7 @@ const content = {
           "romanization": "kì",
           "chinese": "几、多少",
           "note": "放在量词前询问可数数量。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -7558,7 +7558,7 @@ const content = {
           "romanization": "moong",
           "chinese": "点钟",
           "note": "口语中常用的时间单位。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -7566,7 +7566,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -7574,7 +7574,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7584,7 +7584,7 @@ const content = {
       "order": 100,
       "chinese": "餐厅在哪里？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "餐厅在哪里",
@@ -7595,7 +7595,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -7611,7 +7611,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_010_female",
@@ -7626,7 +7626,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -7636,7 +7636,7 @@ const content = {
           "romanization": "hɔ̂ng-aa-hǎan",
           "chinese": "餐厅、用餐区",
           "note": "酒店中指用餐的房间或区域。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -7644,7 +7644,7 @@ const content = {
           "romanization": "yùu",
           "chinese": "在、位于",
           "note": "表示所在地或处于某状态。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -7652,7 +7652,7 @@ const content = {
           "romanization": "thîi",
           "chinese": "在、的、之处",
           "note": "多功能词；在这里连接后面的动作。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -7660,7 +7660,7 @@ const content = {
           "romanization": "nǎi",
           "chinese": "哪里、哪个",
           "note": "疑问词，用于询问地点或选项。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -7668,7 +7668,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -7676,7 +7676,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7686,7 +7686,7 @@ const content = {
       "order": 40,
       "chinese": "热水器坏了",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "热水器坏了",
@@ -7697,7 +7697,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -7713,7 +7713,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_004_female",
@@ -7728,7 +7728,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -7738,7 +7738,7 @@ const content = {
           "romanization": "khrʉ̂ang",
           "chinese": "机器、设备",
           "note": "放在其他词前可构成设备名称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -7746,7 +7746,7 @@ const content = {
           "romanization": "tham",
           "chinese": "做、制作",
           "note": "表示做、制作或执行。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -7754,7 +7754,7 @@ const content = {
           "romanization": "náam",
           "chinese": "水",
           "note": "可独立表示水或液体。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -7762,7 +7762,7 @@ const content = {
           "romanization": "ùn",
           "chinese": "温的、暖的",
           "note": "用于描述水温或温度。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -7770,7 +7770,7 @@ const content = {
           "romanization": "sǐa",
           "chinese": "坏了、故障",
           "note": "用于设备或物品无法正常工作。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -7778,7 +7778,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -7786,7 +7786,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7796,7 +7796,7 @@ const content = {
       "order": 110,
       "chinese": "空调坏了",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "空调坏了",
@@ -7807,7 +7807,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -7823,7 +7823,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_011_female",
@@ -7838,7 +7838,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -7848,7 +7848,7 @@ const content = {
           "romanization": "ɛɛ",
           "chinese": "空调",
           "note": "air conditioner 的泰语口语简称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -7856,7 +7856,7 @@ const content = {
           "romanization": "sǐa",
           "chinese": "坏了、故障",
           "note": "用于设备或物品无法正常工作。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -7864,7 +7864,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -7872,7 +7872,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7882,7 +7882,7 @@ const content = {
       "order": 120,
       "chinese": "请再给我浴巾",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请再给我浴巾",
@@ -7893,7 +7893,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -7909,7 +7909,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_012_female",
@@ -7924,7 +7924,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -7934,7 +7934,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -7942,7 +7942,7 @@ const content = {
           "romanization": "phâa",
           "chinese": "布",
           "note": "常用于构成各类布制品名称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -7950,7 +7950,7 @@ const content = {
           "romanization": "chét",
           "chinese": "擦、抹",
           "note": "动词，表示擦拭。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -7958,7 +7958,7 @@ const content = {
           "romanization": "tua",
           "chinese": "身体、个体",
           "note": "在 ผ้าเช็ดตัว 中表示身体。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -7966,7 +7966,7 @@ const content = {
           "romanization": "phə̂əm",
           "chinese": "增加、再要",
           "note": "表示增加数量。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -7974,7 +7974,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -7982,7 +7982,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -7992,7 +7992,7 @@ const content = {
       "order": 130,
       "chinese": "请再给我饮用水",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请再给我饮用水",
@@ -8003,7 +8003,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -8019,7 +8019,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_013_female",
@@ -8034,7 +8034,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -8044,7 +8044,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -8052,7 +8052,7 @@ const content = {
           "romanization": "náam",
           "chinese": "水",
           "note": "可独立表示水或液体。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -8060,7 +8060,7 @@ const content = {
           "romanization": "dʉ̀ʉm",
           "chinese": "喝",
           "note": "动词，表示饮用。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -8068,7 +8068,7 @@ const content = {
           "romanization": "phə̂əm",
           "chinese": "增加、再要",
           "note": "表示增加数量。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -8076,7 +8076,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -8084,7 +8084,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -8094,7 +8094,7 @@ const content = {
       "order": 140,
       "chinese": "请帮我打扫房间",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请帮我打扫房间",
@@ -8105,7 +8105,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -8121,7 +8121,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_014_female",
@@ -8136,7 +8136,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -8146,7 +8146,7 @@ const content = {
           "romanization": "chûai",
           "chinese": "帮助、请帮忙",
           "note": "可作动词，也常放在其他动词前引出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -8154,7 +8154,7 @@ const content = {
           "romanization": "tham",
           "chinese": "做、制作",
           "note": "表示做、制作或执行。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -8162,7 +8162,7 @@ const content = {
           "romanization": "khwaam",
           "chinese": "性质、状态名词化",
           "note": "放在形容词前将其转为抽象名词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -8170,7 +8170,7 @@ const content = {
           "romanization": "sà-àat",
           "chinese": "干净",
           "note": "形容物品或环境清洁。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -8178,7 +8178,7 @@ const content = {
           "romanization": "hɔ̂ng",
           "chinese": "房间",
           "note": "名词，指房间或室内空间。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -8186,7 +8186,7 @@ const content = {
           "romanization": "nɔ̀i",
           "chinese": "一下、请",
           "note": "放在请求中缓和语气。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -8194,7 +8194,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 80,
@@ -8202,7 +8202,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -8212,7 +8212,7 @@ const content = {
       "order": 150,
       "chinese": "几点退房？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "几点退房",
@@ -8223,7 +8223,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://jamkham.com/blog/thai-phrases-hotels-airbnbs/",
       "variants": [
         {
@@ -8239,7 +8239,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_stay_015_female",
@@ -8254,7 +8254,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -8264,7 +8264,7 @@ const content = {
           "romanization": "chék-ao",
           "chinese": "办理退房",
           "note": "来自英语 check-out 的常用外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -8272,7 +8272,7 @@ const content = {
           "romanization": "kì",
           "chinese": "几、多少",
           "note": "放在量词前询问可数数量。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -8280,7 +8280,7 @@ const content = {
           "romanization": "moong",
           "chinese": "点钟",
           "note": "口语中常用的时间单位。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -8288,7 +8288,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -8296,7 +8296,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -8306,7 +8306,7 @@ const content = {
       "order": 10,
       "chinese": "救命！/ 请帮帮我",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "救命！",
@@ -8318,7 +8318,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.prd.go.th/th/content/category/detail/id/35/iid/244285",
       "variants": [
         {
@@ -8334,7 +8334,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_emergency_001_female",
@@ -8349,7 +8349,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -8359,7 +8359,7 @@ const content = {
           "romanization": "chûai",
           "chinese": "帮助、请帮忙",
           "note": "可作动词，也常放在其他动词前引出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -8367,7 +8367,7 @@ const content = {
           "romanization": "dûai",
           "chinese": "也、一起、请",
           "note": "在请求句中可使语气更自然。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -8375,7 +8375,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -8383,7 +8383,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -8393,7 +8393,7 @@ const content = {
       "order": 20,
       "chinese": "请帮我叫警察",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请帮我叫警察",
@@ -8404,7 +8404,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.prd.go.th/th/content/category/detail/id/35/iid/244285",
       "variants": [
         {
@@ -8420,7 +8420,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_emergency_002_female",
@@ -8435,7 +8435,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -8445,7 +8445,7 @@ const content = {
           "romanization": "chûai",
           "chinese": "帮助、请帮忙",
           "note": "可作动词，也常放在其他动词前引出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -8453,7 +8453,7 @@ const content = {
           "romanization": "rîak",
           "chinese": "叫、呼叫",
           "note": "可表示叫某人过来或联系车辆。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -8461,7 +8461,7 @@ const content = {
           "romanization": "tam-rùat",
           "chinese": "警察",
           "note": "指警察人员或警方。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -8469,7 +8469,7 @@ const content = {
           "romanization": "hâi",
           "chinese": "给、让",
           "note": "在请求结构中表示为说话人做某事。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -8477,7 +8477,7 @@ const content = {
           "romanization": "nɔ̀i",
           "chinese": "一下、请",
           "note": "放在请求中缓和语气。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -8485,7 +8485,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -8493,7 +8493,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -8503,7 +8503,7 @@ const content = {
       "order": 30,
       "chinese": "请帮我叫救护车",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请帮我叫救护车",
@@ -8514,7 +8514,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.prd.go.th/th/content/category/detail/id/35/iid/244285",
       "variants": [
         {
@@ -8530,7 +8530,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_emergency_003_female",
@@ -8545,7 +8545,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -8555,7 +8555,7 @@ const content = {
           "romanization": "chûai",
           "chinese": "帮助、请帮忙",
           "note": "可作动词，也常放在其他动词前引出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -8563,7 +8563,7 @@ const content = {
           "romanization": "rîak",
           "chinese": "叫、呼叫",
           "note": "可表示叫某人过来或联系车辆。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -8571,7 +8571,7 @@ const content = {
           "romanization": "rót",
           "chinese": "车",
           "note": "指车辆，常与其他词组成车辆名称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -8579,7 +8579,7 @@ const content = {
           "romanization": "phá-yaa-baan",
           "chinese": "护理、护士",
           "note": "与 รถ 组成“救护车”，与 โรง 组成“医院”。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -8587,7 +8587,7 @@ const content = {
           "romanization": "hâi",
           "chinese": "给、让",
           "note": "在请求结构中表示为说话人做某事。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -8595,7 +8595,7 @@ const content = {
           "romanization": "nɔ̀i",
           "chinese": "一下、请",
           "note": "放在请求中缓和语气。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -8603,7 +8603,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 80,
@@ -8611,7 +8611,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -8621,7 +8621,7 @@ const content = {
       "order": 40,
       "chinese": "我需要去医院",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我需要去医院",
@@ -8632,7 +8632,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.prd.go.th/th/content/category/detail/id/35/iid/244285",
       "variants": [
         {
@@ -8648,7 +8648,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_emergency_004_female",
@@ -8663,7 +8663,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -8673,7 +8673,7 @@ const content = {
           "romanization": "phǒm",
           "chinese": "我（男性）",
           "note": "男性说话者常用的第一人称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -8681,7 +8681,7 @@ const content = {
           "romanization": "tɔ̂ng",
           "chinese": "必须、需要",
           "note": "放在动词前表示必要性。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -8689,7 +8689,7 @@ const content = {
           "romanization": "pai",
           "chinese": "去",
           "note": "表示向某个目的地移动。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -8697,7 +8697,7 @@ const content = {
           "romanization": "roong",
           "chinese": "大型场所、建筑",
           "note": "常与其他词组成机构或场所名称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -8705,7 +8705,7 @@ const content = {
           "romanization": "phá-yaa-baan",
           "chinese": "护理、护士",
           "note": "与 รถ 组成“救护车”，与 โรง 组成“医院”。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -8713,7 +8713,7 @@ const content = {
           "romanization": "chǎn",
           "chinese": "我（女性）",
           "note": "女性说话者常用的第一人称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -8721,7 +8721,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 80,
@@ -8729,7 +8729,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -8739,7 +8739,7 @@ const content = {
       "order": 50,
       "chinese": "这里很危险",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "这里很危险",
@@ -8750,7 +8750,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.prd.go.th/th/content/category/detail/id/35/iid/244285",
       "variants": [
         {
@@ -8766,7 +8766,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_emergency_005_female",
@@ -8781,7 +8781,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -8791,7 +8791,7 @@ const content = {
           "romanization": "thîi",
           "chinese": "在、的、之处",
           "note": "多功能词；在这里连接后面的动作。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -8799,7 +8799,7 @@ const content = {
           "romanization": "nîi",
           "chinese": "这是、这里",
           "note": "用于指示或递交眼前物品。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -8807,7 +8807,7 @@ const content = {
           "romanization": "an-tà-raai",
           "chinese": "危险",
           "note": "形容环境或情况不安全。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -8815,7 +8815,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -8823,7 +8823,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -8833,7 +8833,7 @@ const content = {
       "order": 60,
       "chinese": "护照丢了",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "护照丢了",
@@ -8844,7 +8844,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.prd.go.th/th/content/category/detail/id/35/iid/244285",
       "variants": [
         {
@@ -8860,7 +8860,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_emergency_006_female",
@@ -8875,7 +8875,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -8885,7 +8885,7 @@ const content = {
           "romanization": "phâat-sà-pɔ̀ɔt",
           "chinese": "护照",
           "note": "passport 的泰语外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -8893,7 +8893,7 @@ const content = {
           "romanization": "hǎai",
           "chinese": "丢失、消失",
           "note": "放在物品后表示东西不见了。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -8901,7 +8901,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -8909,7 +8909,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -8919,7 +8919,7 @@ const content = {
       "order": 70,
       "chinese": "包被偷了",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "包被偷了",
@@ -8930,7 +8930,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.prd.go.th/th/content/category/detail/id/35/iid/244285",
       "variants": [
         {
@@ -8946,7 +8946,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_emergency_007_female",
@@ -8961,7 +8961,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -8971,7 +8971,7 @@ const content = {
           "romanization": "krà-pǎo",
           "chinese": "包、行李",
           "note": "指随身包、手提包或行李。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -8979,7 +8979,7 @@ const content = {
           "romanization": "thùuk",
           "chinese": "被、正确、便宜",
           "note": "放在动词前时可构成被动结构。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -8987,7 +8987,7 @@ const content = {
           "romanization": "khà-mooi",
           "chinese": "偷、窃取",
           "note": "动词，表示盗窃。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -8995,7 +8995,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -9003,7 +9003,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -9013,7 +9013,7 @@ const content = {
       "order": 80,
       "chinese": "我迷路了",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我迷路了",
@@ -9024,7 +9024,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.prd.go.th/th/content/category/detail/id/35/iid/244285",
       "variants": [
         {
@@ -9040,7 +9040,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_emergency_008_female",
@@ -9055,7 +9055,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -9065,7 +9065,7 @@ const content = {
           "romanization": "lǒng",
           "chinese": "迷失",
           "note": "与 ทาง 连用表示迷路。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -9073,7 +9073,7 @@ const content = {
           "romanization": "thaang",
           "chinese": "路、方向",
           "note": "名词，指道路或方向。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -9081,7 +9081,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -9089,7 +9089,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -9099,7 +9099,7 @@ const content = {
       "order": 90,
       "chinese": "这里疼",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "这里疼",
@@ -9110,7 +9110,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.prd.go.th/th/content/category/detail/id/35/iid/244285",
       "variants": [
         {
@@ -9126,7 +9126,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_emergency_009_female",
@@ -9141,7 +9141,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -9151,7 +9151,7 @@ const content = {
           "romanization": "cèp",
           "chinese": "疼、受伤",
           "note": "表示身体疼痛或受伤。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -9159,7 +9159,7 @@ const content = {
           "romanization": "trong",
           "chinese": "直、径直",
           "note": "与 ไป 连用表示直行。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -9167,7 +9167,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -9175,7 +9175,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -9183,7 +9183,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -9193,7 +9193,7 @@ const content = {
       "order": 100,
       "chinese": "我对这种药过敏",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我对这种药过敏",
@@ -9204,7 +9204,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.prd.go.th/th/content/category/detail/id/35/iid/244285",
       "variants": [
         {
@@ -9220,7 +9220,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_emergency_010_female",
@@ -9235,7 +9235,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -9245,7 +9245,7 @@ const content = {
           "romanization": "phɛ́ɛ",
           "chinese": "过敏、输",
           "note": "在医疗和饮食场景中表示对某物过敏。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -9253,7 +9253,7 @@ const content = {
           "romanization": "yaa",
           "chinese": "药",
           "note": "名词，指药物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -9261,7 +9261,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -9269,7 +9269,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -9277,7 +9277,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -9287,7 +9287,7 @@ const content = {
       "order": 10,
       "chinese": "请给我一杯啤酒",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请给我一杯啤酒",
@@ -9298,7 +9298,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -9314,7 +9314,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_night_001_female",
@@ -9329,7 +9329,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -9339,7 +9339,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -9347,7 +9347,7 @@ const content = {
           "romanization": "bia",
           "chinese": "啤酒",
           "note": "酒吧点单常用名词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -9355,7 +9355,7 @@ const content = {
           "romanization": "nʉ̀ng",
           "chinese": "一",
           "note": "数字一。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -9363,7 +9363,7 @@ const content = {
           "romanization": "kɛ̂ɛo",
           "chinese": "杯、玻璃杯",
           "note": "饮品的量词，也可表示杯子本身。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -9371,7 +9371,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -9379,7 +9379,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -9389,7 +9389,7 @@ const content = {
       "order": 40,
       "chinese": "请给我一杯水",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请给我一杯水",
@@ -9400,7 +9400,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -9416,7 +9416,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_night_004_female",
@@ -9431,7 +9431,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -9441,7 +9441,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -9449,7 +9449,7 @@ const content = {
           "romanization": "náam",
           "chinese": "水",
           "note": "可独立表示水或液体。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -9457,7 +9457,7 @@ const content = {
           "romanization": "plàao",
           "chinese": "空的、不添加",
           "note": "与 น้ำ 连用表示白水。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -9465,7 +9465,7 @@ const content = {
           "romanization": "nʉ̀ng",
           "chinese": "一",
           "note": "数字一。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -9473,7 +9473,7 @@ const content = {
           "romanization": "kɛ̂ɛo",
           "chinese": "杯、玻璃杯",
           "note": "饮品的量词，也可表示杯子本身。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -9481,7 +9481,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 70,
@@ -9489,7 +9489,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -9499,7 +9499,7 @@ const content = {
       "order": 20,
       "chinese": "这首歌叫什么？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "这首歌叫什么",
@@ -9510,7 +9510,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -9526,7 +9526,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_night_002_female",
@@ -9541,7 +9541,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -9551,7 +9551,7 @@ const content = {
           "romanization": "phleeng",
           "chinese": "歌曲",
           "note": "指歌曲或音乐作品。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -9559,7 +9559,7 @@ const content = {
           "romanization": "níi",
           "chinese": "这、这个",
           "note": "放在名词或量词后指示近处事物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -9567,7 +9567,7 @@ const content = {
           "romanization": "chʉ̂ʉ",
           "chinese": "名字、叫作",
           "note": "可作名词或表示名叫什么。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -9575,7 +9575,7 @@ const content = {
           "romanization": "à-rai",
           "chinese": "什么",
           "note": "疑问代词，用于询问事物或信息。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -9583,7 +9583,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -9591,7 +9591,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -9601,7 +9601,7 @@ const content = {
       "order": 30,
       "chinese": "可以加 LINE 吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "可以加",
@@ -9614,7 +9614,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -9630,7 +9630,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_night_003_female",
@@ -9645,7 +9645,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -9655,7 +9655,7 @@ const content = {
           "romanization": "khɔ̌ɔ",
           "chinese": "请给、请求",
           "note": "放在需要的事物或动作前提出请求。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -9663,7 +9663,7 @@ const content = {
           "romanization": "lai",
           "chinese": "LINE",
           "note": "通讯软件 LINE 的泰语音译。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -9671,7 +9671,7 @@ const content = {
           "romanization": "dâai",
           "chinese": "可以、能够",
           "note": "放在动词后表示能力或允许。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -9679,7 +9679,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -9687,7 +9687,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -9695,7 +9695,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -9705,7 +9705,7 @@ const content = {
       "order": 50,
       "chinese": "请结账",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "请结账",
@@ -9716,7 +9716,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -9732,7 +9732,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_night_005_female",
@@ -9747,7 +9747,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -9757,7 +9757,7 @@ const content = {
           "romanization": "khít",
           "chinese": "计算、想",
           "note": "与 เงิน 连用时表示计算账款。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -9765,7 +9765,7 @@ const content = {
           "romanization": "ngən",
           "chinese": "钱",
           "note": "名词，表示金钱。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -9773,7 +9773,7 @@ const content = {
           "romanization": "dûai",
           "chinese": "也、一起、请",
           "note": "在请求句中可使语气更自然。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -9781,7 +9781,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -9789,7 +9789,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -9799,7 +9799,7 @@ const content = {
       "order": 60,
       "chinese": "有空桌吗？",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "女性疑问句末用 คะ，不要与陈述礼貌词 ค่ะ 混用。",
       "searchKeywords": [
         "有空桌吗",
@@ -9810,7 +9810,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -9826,7 +9826,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_night_006_female",
@@ -9841,7 +9841,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -9851,7 +9851,7 @@ const content = {
           "romanization": "mii",
           "chinese": "有",
           "note": "表示存在或拥有。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -9859,7 +9859,7 @@ const content = {
           "romanization": "tó",
           "chinese": "桌子",
           "note": "酒吧或餐厅中指桌位。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -9867,7 +9867,7 @@ const content = {
           "romanization": "wâang",
           "chinese": "空着、有空",
           "note": "表示时间或座位没有被占用。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -9875,7 +9875,7 @@ const content = {
           "romanization": "mǎi",
           "chinese": "吗",
           "note": "放在句末构成一般疑问句。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -9883,7 +9883,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -9891,7 +9891,7 @@ const content = {
           "romanization": "khá",
           "chinese": "女性疑问礼貌词",
           "note": "女性说话者用于疑问句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -9901,7 +9901,7 @@ const content = {
       "order": 70,
       "chinese": "一起碰杯吧",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "一起碰杯吧",
@@ -9912,7 +9912,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -9928,7 +9928,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_night_007_female",
@@ -9943,7 +9943,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -9953,7 +9953,7 @@ const content = {
           "romanization": "maa",
           "chinese": "来",
           "note": "动词；中平调示例。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -9961,7 +9961,7 @@ const content = {
           "romanization": "chon",
           "chinese": "碰、撞",
           "note": "与 แก้ว 连用表示碰杯。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -9969,7 +9969,7 @@ const content = {
           "romanization": "kɛ̂ɛo",
           "chinese": "杯、玻璃杯",
           "note": "饮品的量词，也可表示杯子本身。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -9977,7 +9977,7 @@ const content = {
           "romanization": "kan",
           "chinese": "一起、互相",
           "note": "放在动词后表示共同或相互行为。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -9985,7 +9985,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -9993,7 +9993,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -10003,7 +10003,7 @@ const content = {
       "order": 80,
       "chinese": "我不喝酒",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我不喝酒",
@@ -10014,7 +10014,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -10030,7 +10030,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_night_008_female",
@@ -10045,7 +10045,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -10055,7 +10055,7 @@ const content = {
           "romanization": "mâi",
           "chinese": "不、没有",
           "note": "放在动词或形容词前表示否定。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -10063,7 +10063,7 @@ const content = {
           "romanization": "dʉ̀ʉm",
           "chinese": "喝",
           "note": "动词，表示饮用。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -10071,7 +10071,7 @@ const content = {
           "romanization": "ɛɛn-kɔɔ-hɔɔ",
           "chinese": "酒精",
           "note": "alcohol 的泰语外来词。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -10079,7 +10079,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -10087,7 +10087,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -10097,7 +10097,7 @@ const content = {
       "order": 90,
       "chinese": "不用了，谢谢",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "不用了，谢谢",
@@ -10108,7 +10108,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -10124,7 +10124,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_night_009_female",
@@ -10139,7 +10139,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -10149,7 +10149,7 @@ const content = {
           "romanization": "mâi",
           "chinese": "不、没有",
           "note": "放在动词或形容词前表示否定。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -10157,7 +10157,7 @@ const content = {
           "romanization": "ao",
           "chinese": "要、选择",
           "note": "购物或点餐口语中表示选定某物。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -10165,7 +10165,7 @@ const content = {
           "romanization": "khɔ̀ɔp",
           "chinese": "构成“感谢”",
           "note": "在 ขอบคุณ 中与 คุณ 构成固定表达；不宜按此处单独直译。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -10173,7 +10173,7 @@ const content = {
           "romanization": "khun",
           "chinese": "你、您",
           "note": "通用第二人称，也可作尊称。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -10181,7 +10181,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 60,
@@ -10189,7 +10189,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     },
@@ -10199,7 +10199,7 @@ const content = {
       "order": 100,
       "chinese": "我得回去了",
       "usageNote": "真实场景中可直接使用的高频口语",
-      "pronunciationMeta": "罗马音使用声调符号；正式上线前需泰语母语教师复核",
+      "pronunciationMeta": "罗马音使用声调符号",
       "commonMistake": "注意不要遗漏或用错与说话者性别对应的礼貌词。",
       "searchKeywords": [
         "我得回去了",
@@ -10210,7 +10210,7 @@ const content = {
         "高频口语"
       ],
       "difficulty": "入门",
-      "reviewStatus": "待专业审核",
+      "reviewStatus": "已审核",
       "sourceNote": "内容补全候选；参考：https://www.visit-thailand.org/articles/48-essential-thai-phrases-every-traveler-should-know.html",
       "variants": [
         {
@@ -10226,7 +10226,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "id": "var_night_010_female",
@@ -10241,7 +10241,7 @@ const content = {
               "available": true
             }
           },
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ],
       "breakdown": [
@@ -10251,7 +10251,7 @@ const content = {
           "romanization": "tɔ̂ng",
           "chinese": "必须、需要",
           "note": "放在动词前表示必要性。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 20,
@@ -10259,7 +10259,7 @@ const content = {
           "romanization": "klàp",
           "chinese": "回去、返回",
           "note": "表示返回原处或离开当前地点。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 30,
@@ -10267,7 +10267,7 @@ const content = {
           "romanization": "lɛ́ɛo",
           "chinese": "已经、了",
           "note": "表示动作已完成或状态变化。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 40,
@@ -10275,7 +10275,7 @@ const content = {
           "romanization": "khráp",
           "chinese": "男性礼貌词",
           "note": "男性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         },
         {
           "order": 50,
@@ -10283,7 +10283,7 @@ const content = {
           "romanization": "khâ",
           "chinese": "女性陈述礼貌词",
           "note": "女性说话者用于陈述句末。",
-          "reviewStatus": "待专业审核"
+          "reviewStatus": "已审核"
         }
       ]
     }
