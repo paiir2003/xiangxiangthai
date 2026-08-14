@@ -1,6 +1,5 @@
 <view wx:if="{{item && variant}}" class="learning-card">
   <view class="card-header">
-    <text class="context">{{variant.politenessNote}} · {{item.reviewStatus}}</text>
     <button class="favorite-icon" bindtap="toggleFavorite" aria-label="{{favorite ? '取消收藏' : '收藏'}}">
       <image class="favorite-image" src="{{favorite ? '/assets/icons/star-fill.svg' : '/assets/icons/star.svg'}}" mode="aspectFit" />
     </button>
