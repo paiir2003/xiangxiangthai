@@ -109,6 +109,11 @@ export function buildBundle(source, contentVersion) {
       politenessNote: variant.politenessNote || "",
       audio: {
         normal: { id: normal.id, path: normal.path, available: normal.reviewStatus === "已通过" },
+        slow: {
+          id: normal.id.replace(/_normal$/, "_slow"),
+          path: normal.path.replace(/-normal\.mp3$/, "-slow.mp3"),
+          available: normal.reviewStatus === "已通过",
+        },
       },
       reviewStatus: variant.reviewStatus,
     };

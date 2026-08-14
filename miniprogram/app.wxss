@@ -27,8 +27,8 @@ page {
 }
 
 .secondary-text {
-  color: #766759;
-  font-size: 26rpx;
+  color: #6f5e50;
+  font-size: 28rpx;
 }
 
 .section-title {

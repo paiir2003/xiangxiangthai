@@ -1,0 +1,30 @@
+<view class="page result-page">
+  <view class="result-card">
+    <view class="result-mark">✓</view>
+    <text class="result-title">本课完成</text>
+    <text class="result-subtitle">{{lessonTitle}}</text>
+
+    <view class="score-block">
+      <text class="score-number">{{score}}</text>
+      <text class="score-total">/ {{total}} 题</text>
+    </view>
+    <text class="score-percent">正确率 {{percent}}%</text>
+
+    <view class="result-stats">
+      <view class="stat-item">
+        <text class="stat-value">{{score}}</text>
+        <text class="stat-label">答对</text>
+      </view>
+      <view class="stat-divider"></view>
+      <view class="stat-item">
+        <text class="stat-value wrong-value">{{wrongCount}}</text>
+        <text class="stat-label">错题</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="result-actions">
+    <button class="primary-button action-button" bindtap="practiceAgain">重新练习</button>
+    <button class="home-button action-button" bindtap="returnHome">返回首页</button>
+  </view>
+</view>

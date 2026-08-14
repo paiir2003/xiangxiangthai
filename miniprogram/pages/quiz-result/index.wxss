@@ -1,0 +1,130 @@
+.result-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  padding-bottom: calc(48rpx + constant(safe-area-inset-bottom));
+  padding-bottom: calc(48rpx + env(safe-area-inset-bottom));
+}
+
+.result-card {
+  padding: 52rpx 34rpx 42rpx;
+  border: 2rpx solid #eadfc9;
+  border-radius: 36rpx;
+  background: #ffffff;
+  text-align: center;
+}
+
+.result-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96rpx;
+  height: 96rpx;
+  margin: 0 auto 24rpx;
+  border-radius: 50%;
+  background: #fff1b3;
+  color: #684715;
+  font-size: 54rpx;
+  font-weight: 700;
+}
+
+.result-title,
+.result-subtitle,
+.score-number,
+.score-total,
+.score-percent,
+.stat-value,
+.stat-label {
+  display: block;
+}
+
+.result-title {
+  font-size: 44rpx;
+  font-weight: 650;
+}
+
+.result-subtitle {
+  margin-top: 10rpx;
+  color: #6f5e50;
+  font-size: 28rpx;
+}
+
+.score-block {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  margin-top: 40rpx;
+}
+
+.score-number {
+  color: #4a2a18;
+  font-size: 92rpx;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.score-total {
+  margin-left: 12rpx;
+  color: #6f5e50;
+  font-size: 30rpx;
+}
+
+.score-percent {
+  margin-top: 14rpx;
+  color: #6f5e50;
+  font-size: 28rpx;
+}
+
+.result-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 38rpx;
+  padding: 26rpx 0;
+  border-radius: 24rpx;
+  background: #fff9ec;
+}
+
+.stat-item {
+  width: 42%;
+}
+
+.stat-value {
+  font-size: 42rpx;
+  font-weight: 650;
+}
+
+.wrong-value {
+  color: #9c493f;
+}
+
+.stat-label {
+  margin-top: 4rpx;
+  color: #6f5e50;
+  font-size: 28rpx;
+}
+
+.stat-divider {
+  width: 2rpx;
+  height: 62rpx;
+  background: #dfd2bd;
+}
+
+.result-actions {
+  margin-top: 32rpx;
+}
+
+.action-button {
+  width: 100%;
+  margin: 18rpx 0 0;
+  font-size: 30rpx;
+}
+
+.home-button {
+  border: 2rpx solid #d8c9b1;
+  border-radius: 24rpx;
+  background: #ffffff;
+  color: #4a2a18;
+  font-weight: 500;
+}

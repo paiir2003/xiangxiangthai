@@ -16,7 +16,7 @@ test("sample content validates and builds", () => {
   assert.equal(bundle.lessons.length, 21);
   assert.ok(bundle.lessons.every((lesson) => lesson.itemIds.length === 5));
   assert.equal(bundle.items.reduce((count, item) => count + item.variants.length, 0), 200);
-  assert.ok(bundle.items.every((item) => item.variants.every((variant) => !("slow" in variant.audio))));
+  assert.ok(bundle.items.every((item) => item.variants.every((variant) => variant.audio.slow.path.endsWith("-slow.mp3"))));
   assert.ok(bundle.items.every((item) => item.variants.length >= 1));
   assert.ok(bundle.items.every((item) => item.breakdown.length >= 1));
   assert.ok(bundle.items.every((item) => item.variants.every((variant) => !("chinesePronunciation" in variant))));

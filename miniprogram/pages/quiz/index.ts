@@ -99,18 +99,8 @@ Page({
   finishQuiz() {
     const lesson = contentService.getBundle().lessons.find((entry) => entry.id === this.data.lessonId);
     for (const itemId of lesson?.itemIds || []) storageService.markItem(itemId, this.data.lessonId, "known");
-    wx.showModal({
-      title: "本课完成",
-      content: `答对 ${this.data.score} / ${this.data.total} 题`,
-      confirmText: "完成",
-      cancelText: "再测一次",
-      success: (result) => {
-        if (result.confirm) wx.navigateBack({ delta: 2 });
-        else {
-          this.setData({ score: 0 });
-          this.showQuestion(0);
-        }
-      },
+    wx.redirectTo({
+      url: `/pages/quiz-result/index?lessonId=${this.data.lessonId}&score=${this.data.score}&total=${this.data.total}`,
     });
   },
 });

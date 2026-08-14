@@ -8,7 +8,6 @@
 
 .thai,
 .romanization,
-.pronunciation-meta,
 .meaning-label,
 .meaning-title,
 .usage-note,
@@ -21,29 +20,21 @@
   display: block;
 }
 
-.card-header {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-}
-
-.pronunciation-meta,
 .usage-note,
 .warning {
-  color: #766759;
-  font-size: 25rpx;
+  color: #6f5e50;
+  font-size: 28rpx;
 }
 
 .thai {
   font-size: 58rpx;
   line-height: 1.5;
   text-align: center;
-  margin: 30rpx 0 12rpx;
+  margin: 14rpx 0 12rpx;
   word-break: break-word;
 }
 
-.romanization,
-.pronunciation-meta {
+.romanization {
   text-align: center;
 }
 
@@ -51,28 +42,6 @@
   font-size: 34rpx;
   color: #4a2a18;
   margin-bottom: 12rpx;
-}
-
-.favorite-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 72rpx;
-  height: 72rpx;
-  min-width: 72rpx;
-  margin: -14rpx -12rpx 0 0;
-  padding: 0;
-  border: 0;
-  background: transparent;
-}
-
-.favorite-icon::after {
-  border: 0;
-}
-
-.favorite-image {
-  width: 42rpx;
-  height: 42rpx;
 }
 
 .meaning {
@@ -84,14 +53,20 @@
 }
 
 .meaning-label {
-  color: #8b7968;
-  font-size: 23rpx;
+  color: #6f5e50;
+  font-size: 28rpx;
   margin-bottom: 6rpx;
 }
 
 .meaning-title {
   font-size: 38rpx;
   font-weight: 500;
+}
+
+.audio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16rpx;
 }
 
 .audio-button {
@@ -101,7 +76,7 @@
   background: #ffffff;
   border: 2rpx solid #eadfc9;
   border-radius: 22rpx;
-  font-size: 27rpx;
+  font-size: 28rpx;
   color: #4a2a18;
 }
 
@@ -144,8 +119,8 @@
 
 .breakdown-romanization,
 .breakdown-note {
-  color: #766759;
-  font-size: 23rpx;
+  color: #6f5e50;
+  font-size: 28rpx;
   line-height: 1.45;
   margin-top: 4rpx;
 }
@@ -156,7 +131,7 @@
 }
 
 .breakdown-chinese {
-  font-size: 27rpx;
+  font-size: 28rpx;
   line-height: 1.4;
 }
 

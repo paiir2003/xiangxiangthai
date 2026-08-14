@@ -6,7 +6,7 @@ export default {
   "channel": "internal",
   "containsUnreviewedContent": false,
   "contentFile": "v2026.08.006/content.json",
-  "contentBytes": 329640,
+  "contentBytes": 366120,
   "counts": {
     "categories": 8,
     "lessons": 21,

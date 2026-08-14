@@ -44,7 +44,11 @@ for (const file of files.filter((entry) => entry.endsWith(".ts"))) {
 }
 
 const appConfig = JSON.parse(await fs.readFile(path.join(miniRoot, "app.json"), "utf8"));
-for (const page of appConfig.pages) {
+const configuredPages = [
+  ...appConfig.pages,
+  ...(appConfig.subpackages || []).flatMap((subpackage) => subpackage.pages.map((page) => `${subpackage.root}/${page}`)),
+];
+for (const page of configuredPages) {
   for (const extension of [".ts", ".json", ".wxml", ".wxss"]) {
     const file = path.join(miniRoot, `${page}${extension}`);
     try {
@@ -83,17 +87,25 @@ for (const file of files.filter((entry) => entry.endsWith(".ts") || entry.endsWi
 
 const manifest = JSON.parse(await fs.readFile(path.join(projectRoot, "cloud-dist", "current.json"), "utf8"));
 const bundle = JSON.parse(await fs.readFile(path.join(projectRoot, "cloud-dist", manifest.contentFile), "utf8"));
+const packageByLessonPrefix = {
+  pron: "foundation", basic: "foundation", food: "dining", nightlife: "dining",
+  transport: "travel", emergency: "travel", shopping: "essentials", stay: "essentials",
+};
 if (manifest.contentVersion !== bundle.meta.contentVersion) errors.push("current.json 与内容版本不一致");
 if (manifest.counts.items !== bundle.items.length) errors.push("current.json 学习卡数量不一致");
 if (manifest.counts.lessons !== bundle.lessons.length) errors.push("current.json 课程数量不一致");
 for (const item of bundle.items) {
   for (const variant of item.variants) {
-    const audio = variant.audio?.normal;
-    if (!audio?.available || /^https:\/\//.test(audio.path)) continue;
-    try {
-      await fs.access(path.join(miniRoot, audio.path.replace(/^\//, "")));
-    } catch {
-      errors.push(`LearningItem ${item.id} 标记音频可用，但文件不存在：${audio.path}`);
+    for (const audio of Object.values(variant.audio || {})) {
+      if (!audio?.available || /^https:\/\//.test(audio.path)) continue;
+      const lessonPrefix = item.lessonId.split("_")[1] || "";
+      const packageName = packageByLessonPrefix[lessonPrefix];
+      const packagedPath = packageName ? path.join("packages", packageName, audio.path) : audio.path;
+      try {
+        await fs.access(path.join(miniRoot, packagedPath.replace(/^\//, "")));
+      } catch {
+        errors.push(`LearningItem ${item.id} 标记音频可用，但文件不存在：${packagedPath}`);
+      }
     }
   }
 }
@@ -103,4 +115,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`项目校验通过：${appConfig.pages.length} 个页面，${bundle.items.length} 条学习卡，内容版本 ${manifest.contentVersion}。`);
+console.log(`项目校验通过：${configuredPages.length} 个页面，${bundle.items.length} 条学习卡，内容版本 ${manifest.contentVersion}。`);

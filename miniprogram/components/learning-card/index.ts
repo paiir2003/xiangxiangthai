@@ -3,17 +3,13 @@ Component({
     item: { type: Object, value: null },
     variant: { type: Object, value: null },
     breakdown: { type: Array, value: [] },
-    favorite: { type: Boolean, value: false },
     audioState: { type: String, value: "idle" },
+    audioSpeed: { type: String, value: "" },
   },
 
   methods: {
-    play() {
-      this.triggerEvent("play");
-    },
-
-    toggleFavorite() {
-      this.triggerEvent("favorite");
+    play(event: { currentTarget: { dataset: { speed: "normal" | "slow" } } }) {
+      this.triggerEvent("play", { speed: event.currentTarget.dataset.speed });
     },
   },
 });

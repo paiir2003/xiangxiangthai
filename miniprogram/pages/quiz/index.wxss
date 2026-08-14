@@ -129,14 +129,14 @@
 
 .answer-romanization {
   margin-top: 14rpx;
-  color: #766759;
-  font-size: 24rpx;
+  color: #6f5e50;
+  font-size: 28rpx;
 }
 
 .answer-result {
   margin-top: 12rpx;
   color: #2f7d4a;
-  font-size: 22rpx;
+  font-size: 28rpx;
 }
 
 .wrong-text {

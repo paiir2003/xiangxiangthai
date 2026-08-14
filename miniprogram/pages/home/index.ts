@@ -1,6 +1,7 @@
 import { contentService } from "../../services/content-service";
 import { storageService } from "../../services/storage-service";
 import { lessonProgress, searchItems, selectContinueLesson, selectVariant } from "../../utils/learning";
+import { getLessonRoute } from "../../utils/package-routing";
 import { CATEGORY_COVERS } from "../../utils/scenes";
 
 interface SceneCard {
@@ -90,12 +91,11 @@ Page({
 
   continueLearning() {
     if (!this.data.continueLessonId) return;
-    const itemQuery = this.data.continueItemId ? `&itemId=${this.data.continueItemId}` : "";
-    wx.navigateTo({ url: `/pages/lesson/index?lessonId=${this.data.continueLessonId}${itemQuery}` });
+    wx.navigateTo({ url: getLessonRoute(this.data.continueLessonId, this.data.continueItemId) });
   },
 
   openCategory(event: { currentTarget: { dataset: { lessonId: string } } }) {
-    if (event.currentTarget.dataset.lessonId) wx.navigateTo({ url: `/pages/lesson/index?lessonId=${event.currentTarget.dataset.lessonId}` });
+    if (event.currentTarget.dataset.lessonId) wx.navigateTo({ url: getLessonRoute(event.currentTarget.dataset.lessonId) });
   },
 
   toggleMenu() {
@@ -118,7 +118,7 @@ Page({
   },
 
   openSearchResult(event: { currentTarget: { dataset: { lessonId: string; itemId: string } } }) {
-    wx.navigateTo({ url: `/pages/lesson/index?lessonId=${event.currentTarget.dataset.lessonId}&itemId=${event.currentTarget.dataset.itemId}` });
+    wx.navigateTo({ url: getLessonRoute(event.currentTarget.dataset.lessonId, event.currentTarget.dataset.itemId) });
   },
 
   openFavorites() {

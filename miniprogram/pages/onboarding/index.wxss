@@ -23,7 +23,7 @@
 
 .welcome-copy,
 .notice {
-  color: #766759;
+  color: #6f5e50;
   text-align: center;
   line-height: 1.65;
 }
@@ -40,6 +40,6 @@
 }
 
 .notice {
-  font-size: 24rpx;
+  font-size: 28rpx;
   margin-top: 28rpx;
 }

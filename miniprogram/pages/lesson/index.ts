@@ -2,7 +2,7 @@ import { audioService } from "../../services/audio-service";
 import { contentService } from "../../services/content-service";
 import { storageService } from "../../services/storage-service";
 import type { BreakdownPart, GenderPreference, ItemVariant, LearningItem } from "../../types/content";
-import { selectVariant } from "../../utils/learning";
+import { hasGenderExpressionDifference, selectVariant } from "../../utils/learning";
 
 Page({
   data: {
@@ -17,12 +17,14 @@ Page({
     variant: null as ItemVariant | null,
     breakdown: [] as BreakdownPart[],
     gender: "male" as GenderPreference,
+    showGenderSwitch: false,
     favorite: false,
     audioState: "idle" as "idle" | "loading" | "playing",
+    audioSpeed: "" as "" | "normal" | "slow",
     nextButtonText: "下一句",
   },
 
-  onLoad(query: { lessonId?: string; itemId?: string }) {
+  onLoad(query: { lessonId?: string; itemId?: string; restart?: string }) {
     const bundle = contentService.getBundle();
     const lesson = bundle.lessons.find((entry) => entry.id === query.lessonId) || bundle.lessons[0];
     if (!lesson) {
@@ -30,7 +32,7 @@ Page({
       return;
     }
     const savedItemId = storageService.getLessonPosition(lesson.id);
-    const initialItemId = query.itemId || savedItemId;
+    const initialItemId = query.restart === "1" ? "" : (query.itemId || savedItemId);
     const initialIndex = initialItemId ? Math.max(lesson.itemIds.indexOf(initialItemId), 0) : 0;
     this.setData({ lessonId: lesson.id, lessonTitle: lesson.title, itemIds: lesson.itemIds, total: lesson.itemIds.length, gender: storageService.getGender() });
     this.showItem(initialIndex);
@@ -56,23 +58,26 @@ Page({
       item,
       variant,
       breakdown: item.breakdown.filter((part) => variant.thai.includes(part.thai)),
+      showGenderSwitch: hasGenderExpressionDifference(item),
       favorite: progress.favorites.includes(item.id),
       audioState: "idle",
+      audioSpeed: "",
       nextButtonText: index + 1 >= this.data.itemIds.length ? "开始测试" : "下一句",
     });
   },
 
-  onPlay() {
+  onPlay(event: { detail: { speed: "normal" | "slow" } }) {
     if (!this.data.variant) return;
-    if (this.data.audioState === "playing") {
+    const speed = event.detail.speed;
+    if (this.data.audioState === "playing" && this.data.audioSpeed === speed) {
       audioService.stop();
       return;
     }
-    audioService.play(this.data.variant.audio.normal, {
-      onLoading: () => this.setData({ audioState: "loading" }),
+    audioService.play(this.data.variant.audio[speed], {
+      onLoading: () => this.setData({ audioState: "loading", audioSpeed: speed }),
       onPlaying: () => this.setData({ audioState: "playing" }),
-      onIdle: () => this.setData({ audioState: "idle" }),
-      onError: () => this.setData({ audioState: "idle" }),
+      onIdle: () => this.setData({ audioState: "idle", audioSpeed: "" }),
+      onError: () => this.setData({ audioState: "idle", audioSpeed: "" }),
     });
   },
 

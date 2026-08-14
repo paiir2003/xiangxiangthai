@@ -1,10 +1,15 @@
 <view class="page lesson-page">
   <view class="lesson-header">
-    <text>{{lessonTitle}}</text>
-    <text class="secondary-text">{{currentNumber}} / {{total}}</text>
+    <text class="lesson-title">{{lessonTitle}}</text>
+    <view class="lesson-header-actions">
+      <text class="secondary-text">{{currentNumber}} / {{total}}</text>
+      <button class="favorite-icon" bindtap="onFavorite" aria-label="{{favorite ? '取消收藏' : '收藏'}}">
+        <image class="favorite-image" src="{{favorite ? '/assets/icons/star-fill.svg' : '/assets/icons/star.svg'}}" mode="aspectFit" />
+      </button>
+    </view>
   </view>
   <view class="progress-track"><view class="progress-value" style="width: {{percent}}%"></view></view>
-  <view class="expression-switch">
+  <view wx:if="{{showGenderSwitch}}" class="expression-switch">
     <view class="expression-options">
       <button class="expression-button {{gender === 'male' ? 'selected' : ''}}" data-gender="male" bindtap="chooseGender">男性表达</button>
       <button class="expression-button {{gender === 'female' ? 'selected' : ''}}" data-gender="female" bindtap="chooseGender">女性表达</button>
@@ -14,10 +19,11 @@
     item="{{item}}"
     variant="{{variant}}"
     breakdown="{{breakdown}}"
-    favorite="{{favorite}}"
     audioState="{{audioState}}"
+    audioSpeed="{{audioSpeed}}"
     bindplay="onPlay"
-    bindfavorite="onFavorite"
   />
-  <button class="primary-button next-button" bindtap="nextItem">{{nextButtonText}}</button>
+  <view class="lesson-bottom-action">
+    <button class="primary-button next-button" bindtap="nextItem">{{nextButtonText}}</button>
+  </view>
 </view>

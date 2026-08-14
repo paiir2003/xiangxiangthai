@@ -1,6 +1,7 @@
 import { contentService } from "../../services/content-service";
 import { storageService } from "../../services/storage-service";
 import { selectVariant } from "../../utils/learning";
+import { getLessonRoute } from "../../utils/package-routing";
 import { CATEGORY_COVERS } from "../../utils/scenes";
 
 interface FavoriteCard {
@@ -45,6 +46,6 @@ Page({
 
   openItem(event: { currentTarget: { dataset: { lessonId: string; itemId: string } } }) {
     const { lessonId, itemId } = event.currentTarget.dataset;
-    wx.navigateTo({ url: `/pages/lesson/index?lessonId=${lessonId}&itemId=${itemId}` });
+    wx.navigateTo({ url: getLessonRoute(lessonId, itemId) });
   },
 });

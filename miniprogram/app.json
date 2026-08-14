@@ -4,8 +4,29 @@
     "pages/profile/index",
     "pages/favorites/index",
     "pages/onboarding/index",
-    "pages/lesson/index",
-    "pages/quiz/index"
+    "pages/quiz-result/index"
+  ],
+  "subpackages": [
+    {
+      "root": "packages/foundation",
+      "name": "foundation",
+      "pages": ["pages/lesson/index", "pages/quiz/index"]
+    },
+    {
+      "root": "packages/dining",
+      "name": "dining",
+      "pages": ["pages/lesson/index", "pages/quiz/index"]
+    },
+    {
+      "root": "packages/travel",
+      "name": "travel",
+      "pages": ["pages/lesson/index", "pages/quiz/index"]
+    },
+    {
+      "root": "packages/essentials",
+      "name": "essentials",
+      "pages": ["pages/lesson/index", "pages/quiz/index"]
+    }
   ],
   "window": {
     "navigationBarTitleText": "象象泰语",

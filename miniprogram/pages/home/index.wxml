@@ -1,9 +1,11 @@
 <view class="page home-page">
   <view class="brand-row">
-    <image class="brand-avatar" src="/assets/brand/avatar.jpg" mode="aspectFill" />
-    <view class="brand-copy">
-      <text class="brand-name">象象泰语</text>
-      <text class="secondary-text brand-subtitle">今天想学什么？</text>
+    <view class="brand-main">
+      <image class="brand-avatar" src="/assets/brand/avatar.jpg" mode="aspectFill" />
+      <view class="brand-copy">
+        <text class="brand-name">象象泰语</text>
+        <text class="secondary-text brand-subtitle">今天想学什么？</text>
+      </view>
     </view>
     <view class="header-actions">
       <button class="header-button" aria-label="搜索" bindtap="toggleSearch"><icon type="search" size="18" color="#4a2a18" /></button>

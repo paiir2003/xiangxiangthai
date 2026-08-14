@@ -6,7 +6,7 @@
 .expression-cover { width: 94rpx; min-width: 94rpx; height: 94rpx; border-radius: 22rpx; background: #f6ead1; }
 .expression-copy { flex: 1; min-width: 0; margin-left: 18rpx; }
 .expression-context, .expression-chinese, .expression-thai, .expression-romanization { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.expression-context, .expression-romanization { color: #8b7968; font-size: 22rpx; }
+.expression-context, .expression-romanization { color: #6f5e50; font-size: 28rpx; }
 .expression-chinese { margin-top: 4rpx; font-size: 29rpx; font-weight: 600; }
 .expression-thai { margin-top: 3rpx; font-size: 30rpx; }
 .expression-arrow { margin-left: 12rpx; color: #8b735f; font-size: 42rpx; }

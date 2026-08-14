@@ -16,6 +16,7 @@ export interface ItemVariant {
   politenessNote: string;
   audio: {
     normal: AudioResource;
+    slow: AudioResource;
   };
   reviewStatus: string;
 }
