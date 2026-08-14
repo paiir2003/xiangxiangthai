@@ -2,55 +2,59 @@
 
 ## Evidence
 
-- Source visual truth: `outputs/ui-concepts/home-checkin-reminder-option-2.png`
-- Implementation screenshot: `outputs/ui-concepts/home-checkin-reminder-implemented.png`
-- Combined comparison: `outputs/ui-concepts/home-checkin-reminder-comparison.png`
-- Source pixels: 853 × 1844 px, normalized to 425 × 920 px.
-- Implementation pixels: 442 × 920 px, cropped from the iPhone 12/13 simulator app viewport.
+- Source visual truth: `C:/Users/Windows11/.codex/generated_images/019fe531-74f3-73c1-a0ef-a1702665adfb/exec-38a1b4ad-239d-4b2e-8f51-576bfe30b683.png`
+- Implementation screenshot: `.tmp/qa-achievements-implementation-final.jpg`
+- Combined comparison: `.tmp/qa-achievements-comparison-final.jpg`
+- Source pixels: 852 × 2048 px; normalized to 487 px wide and cropped to the same top viewport.
+- Implementation pixels: 487 × 1047 px, cropped from the WeChat DevTools iPhone 12/13 simulator.
 - CSS viewport: WeChat DevTools iPhone 12/13 preset, approximately 390 px wide; screenshot density is controlled by DevTools.
-- State: Saturday, today checked in, reminder time displayed as 20:30, existing course progress present.
+- State: existing local user data with 2 of 9 achievements earned, all-achievements filter selected, top of page.
 
 ## Full-view comparison
 
-The combined image was inspected as a single comparison input. The implemented page preserves the selected option's hierarchy: brand header, weekly check-in calendar, reminder entry, continue-learning card, and scene list. It intentionally keeps the existing compact WeChat-native header and live course data instead of copying the concept's sample text and sample counts.
+The normalized source and implementation were inspected together in `.tmp/qa-achievements-comparison-final.jpg`. The implementation preserves the approved hierarchy: native back/title bar, avatar and earned count, progress, three filters, and a two-column achievement grid. Counts and progress intentionally use the current user's local learning data instead of the concept's sample values.
 
 ## Fidelity surfaces
 
-- Fonts and typography: existing system Chinese and Thai fallbacks are retained; heading, metric, secondary, and scene-list hierarchy remain clear without clipping or unintended wrapping.
-- Spacing and layout rhythm: cards align to the same horizontal grid, gaps are consistent, and the reminder row now occupies the full content width. The real app is denser than the concept so more learning content stays above the fold.
-- Colors and visual tokens: cream background, warm yellow primary actions, brown text, pale borders, and neutral completed states match the selected direction and existing brand tokens.
-- Image quality and asset fidelity: the existing brand avatar and scene cover assets are reused without placeholders, CSS drawings, or emoji substitutions.
-- Copy and content: search is absent; check-in, weekly totals, streak, reminder time, continue learning, and scene progress are all represented with real app data.
+- Fonts and typography: the project system-font stack is retained. Titles, metrics, descriptions, and progress labels remain readable without clipping or unintended wrapping.
+- Spacing and layout rhythm: the avatar summary, segmented filters, two-column cards, border radii, and vertical gaps follow the reference structure and fit the iPhone 12/13 viewport without horizontal overflow.
+- Colors and visual tokens: cream background, warm yellow progress, brown text, pale borders, and muted locked states use the established brand palette and match the reference direction.
+- Image quality and asset fidelity: the existing reviewed brand avatar and scene-cover assets are reused at native resolution. No emoji, placeholders, CSS drawings, handcrafted SVGs, or stretched screenshots are used. The concept's illustrative medal artwork is treated as future P3 polish rather than adding unreviewed raster assets to the release build.
+- Copy and content: the implementation uses real product terminology and live values. Achievement dates are omitted because the existing local data did not previously record unlock timestamps; no dates are invented.
 
 ## Focused-region comparison
 
-A separate focused crop was not needed because the normalized combined image keeps the complete check-in, reminder, and continue-learning controls legible at one view.
+No separate focused crop was needed: the combined comparison keeps the summary, filter controls, badge imagery, titles, descriptions, and progress states legible at one view.
 
 ## Findings
 
 - No actionable P0, P1, or P2 visual differences remain.
-- P3: the concept uses an on/off switch, while the implementation uses a truthful “设置/说明” entry because the WeChat API can add a phone-calendar event but does not provide a matching removal API. This avoids creating duplicate reminders or implying that the mini program can delete a system event.
+- P3: purpose-built medal artwork would bring the badge imagery closer to the concept. Existing scene imagery is intentionally reused for this release to keep the package lightweight and avoid introducing unreviewed art.
 
 ## Interaction checks
 
-- Today check-in: passed; records the date, changes the button to “今日已打卡”, updates weekly count and streak, and marks today in the calendar.
-- Reminder entry: passed in DevTools through time selection. Writing the repeating event to the phone calendar requires iOS and Android real-device verification.
-- Existing continue-learning and scene entries remain visible and unchanged.
-- WeChat DevTools compilation completed without application compile errors. No new runtime error appeared during the checked interactions.
+- Home avatar entry: passed; opens the personal center.
+- Personal center: passed; reads the current streak, learned sentences, completed lessons, favorites, reminder setting, and derived achievements from local data.
+- “查看全部”: passed; opens `pages/achievements/index`.
+- Achievement page: passed; all nine achievements render with earned, in-progress, and locked states and no horizontal overflow.
+- Reminder entry: passed through opening the time-selection action sheet in DevTools. Writing the repeating event still requires iOS and Android real-device verification.
+- DevTools reported 0 project problems and no application compile error during the checked flow.
 
 ## Comparison history
 
-1. Initial implementation: the reminder row inherited native button sizing and rendered at half width (P2).
-2. Fix: replaced the native button wrapper with a full-width accessible view control and recompiled.
-3. Post-fix evidence: `outputs/ui-concepts/home-checkin-reminder-implemented.png`; the reminder row now aligns with the check-in and continue-learning cards.
+1. Initial homepage implementation: the native button wrapper stretched the avatar image into a wide oval (P2).
+2. Fix: replaced the wrapper with a fixed-size accessible view control and recompiled; the header avatar returned to a circular 76rpx target.
+3. Initial achievement summary: compact text-only card drifted from the reference hierarchy (P2).
+4. Fix: added the real brand avatar, emphasized earned count, and aligned progress/copy in a single summary row.
+5. Post-fix evidence: `.tmp/qa-achievements-implementation-final.jpg`; the final combined comparison has no remaining P0/P1/P2 finding.
 
 ## Implementation checklist
 
-- [x] Remove the low-value fixed-content search entry.
-- [x] Add weekly calendar, completion-gated check-in, and persistent streak data.
-- [x] Add user-selected daily reminder times through the phone calendar interface.
-- [x] Preserve existing course continuation and scene navigation.
-- [x] Add pure-logic tests and update durable project documentation.
-- [ ] Verify calendar authorization and event creation on one iPhone and one Android device.
+- [x] Replace the homepage overflow menu with a user-avatar personal-center entry.
+- [x] Add personal stats, three-achievement preview, favorites, reminder, and return-home rows.
+- [x] Add the complete nine-achievement page and functional filters.
+- [x] Derive achievement status from existing local progress rather than storing duplicate state.
+- [x] Add pure-logic tests and update durable project instructions.
+- [ ] Verify phone-calendar authorization on one iPhone and one Android device.
 
 final result: passed

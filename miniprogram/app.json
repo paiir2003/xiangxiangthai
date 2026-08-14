@@ -2,6 +2,7 @@
   "pages": [
     "pages/home/index",
     "pages/profile/index",
+    "pages/achievements/index",
     "pages/favorites/index",
     "pages/onboarding/index",
     "pages/quiz-result/index"

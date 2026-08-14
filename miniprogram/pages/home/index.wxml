@@ -7,8 +7,8 @@
         <text class="secondary-text brand-subtitle">今天想学什么？</text>
       </view>
     </view>
-    <view class="header-actions">
-      <button class="header-button more-button" aria-label="更多功能" bindtap="toggleMenu">···</button>
+    <view class="profile-button" role="button" aria-label="打开个人中心" bindtap="openProfile">
+      <image class="profile-avatar" src="/assets/brand/avatar.jpg" mode="aspectFill" />
     </view>
   </view>
 
@@ -64,17 +64,4 @@
     </view>
   </view>
 
-  <view wx:if="{{menuOpen}}" class="more-sheet-mask" bindtap="closeMenu"></view>
-  <view wx:if="{{menuOpen}}" class="more-sheet" role="dialog" aria-label="更多功能" catchtap="stopMenuTap">
-    <view class="more-sheet-heading">
-      <text class="more-sheet-title">更多功能</text>
-      <view class="more-sheet-close" role="button" aria-label="关闭更多功能" bindtap="closeMenu"><icon type="clear" size="20" color="#6f5e50" /></view>
-    </view>
-    <button class="more-sheet-item" bindtap="openFavorites">
-      <text>收藏</text>
-      <text class="more-sheet-meta">{{favoriteCount}} 条</text>
-    </button>
-    <button class="more-sheet-item" open-type="feedback">意见反馈</button>
-    <button class="more-sheet-item" bindtap="openAbout">关于与数据</button>
-  </view>
 </view>

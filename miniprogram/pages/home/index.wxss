@@ -37,13 +37,6 @@
 .brand-copy { flex: 1; min-width: 0; margin-left: 14rpx; }
 .brand-name, .brand-subtitle { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
-.header-actions {
-  display: flex;
-  flex: none;
-  flex-shrink: 0;
-  gap: 8rpx;
-}
-
 .brand-name,
 .brand-subtitle,
 .category-title {
@@ -55,53 +48,24 @@
   font-weight: 650;
 }
 
-.header-button {
-  width: 68rpx;
-  min-width: 68rpx;
-  height: 68rpx;
-  margin: 0;
-  padding: 0;
-  border-radius: 50%;
-  background: transparent;
-  line-height: 68rpx;
-}
-
-.more-button { font-size: 34rpx; letter-spacing: 2rpx; }
-
-.more-sheet-mask {
-  position: fixed;
-  z-index: 40;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  background: rgba(49, 35, 25, 0.28);
-}
-
-.more-sheet {
-  position: fixed;
-  z-index: 41;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  padding: 22rpx 28rpx calc(24rpx + env(safe-area-inset-bottom));
-  border-radius: 36rpx 36rpx 0 0;
-  background: #fffdf7;
-  box-shadow: 0 -18rpx 52rpx rgba(74, 42, 24, 0.16);
-}
-
-.more-sheet-heading,
-.more-sheet-item {
+.profile-button {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
+  flex: none;
+  box-sizing: border-box;
+  width: 76rpx;
+  min-width: 76rpx;
+  height: 76rpx;
+  margin: 0;
+  padding: 5rpx;
+  border: 2rpx solid #efbf31;
+  border-radius: 50%;
+  background: #fffdf7;
+  box-shadow: 0 6rpx 16rpx rgba(124, 84, 35, 0.12);
 }
 
-.more-sheet-heading { padding: 2rpx 4rpx 14rpx; }
-.more-sheet-title { font-size: 31rpx; font-weight: 650; }
-.more-sheet-close { display: flex; flex: none; align-items: center; justify-content: center; box-sizing: border-box; width: 64rpx; min-width: 64rpx; height: 64rpx; margin: 0; padding: 0; border-radius: 50%; background: #f7efe1; }
-.more-sheet-item { width: 100%; min-height: 92rpx; margin: 0; padding: 0 6rpx; border-top: 2rpx solid #f0e7d7; border-radius: 0; background: transparent; color: #4a2a18; font-size: 29rpx; text-align: left; }
-.more-sheet-meta { color: #8b735f; font-size: 27rpx; }
+.profile-avatar { display: block; width: 100%; height: 100%; border-radius: 50%; }
 
 .habit-card {
   margin-bottom: 20rpx;

@@ -1,0 +1,26 @@
+<view class="page achievements-page">
+  <view class="summary-card">
+    <image class="summary-avatar" src="/assets/brand/avatar.jpg" mode="aspectFill" />
+    <view class="summary-copy">
+      <text class="summary-value">已获得 <text class="summary-number">{{earnedCount}}</text> / {{totalCount}}</text>
+      <view class="summary-track"><view class="summary-progress" style="width: {{earnedPercent}}%"></view></view>
+      <text class="summary-note">学习与打卡数据会自动更新成就</text>
+    </view>
+  </view>
+
+  <view class="filter-tabs" aria-label="筛选成就">
+    <view class="filter-tab {{activeFilter === 'all' ? 'active' : ''}}" role="button" data-filter="all" bindtap="changeFilter">全部</view>
+    <view class="filter-tab {{activeFilter === 'earned' ? 'active' : ''}}" role="button" data-filter="earned" bindtap="changeFilter">已获得</view>
+    <view class="filter-tab {{activeFilter === 'inProgress' ? 'active' : ''}}" role="button" data-filter="inProgress" bindtap="changeFilter">进行中</view>
+  </view>
+
+  <view class="achievement-grid">
+    <view class="achievement-item {{item.status}}" wx:for="{{visibleAchievements}}" wx:key="id">
+      <view class="badge-wrap"><image class="badge-image" src="{{item.iconPath}}" mode="aspectFill" /></view>
+      <text class="achievement-title">{{item.title}}</text>
+      <text class="achievement-description">{{item.description}}</text>
+      <view wx:if="{{item.status !== 'earned'}}" class="item-progress-track"><view class="item-progress" style="width: {{item.progressPercent}}%"></view></view>
+      <text class="achievement-state">{{item.statusText}}</text>
+    </view>
+  </view>
+</view>

@@ -24,8 +24,6 @@ Page({
     continueLessonId: "",
     continueItemId: "",
     categories: [] as SceneCard[],
-    favoriteCount: 0,
-    menuOpen: false,
     weekDays: [] as WeekDayStatus[],
     weekCheckInCount: 0,
     streakDays: 0,
@@ -84,7 +82,6 @@ Page({
       continueLessonId: lesson?.id || "",
       continueItemId: lesson ? progress.lessonPositions[lesson.id] || "" : "",
       categories,
-      favoriteCount: progress.favorites.length,
       weekDays,
       weekCheckInCount: weekDays.filter((day) => day.checked).length,
       streakDays: countCurrentStreak(checkInDates),
@@ -102,16 +99,6 @@ Page({
   openCategory(event: { currentTarget: { dataset: { lessonId: string } } }) {
     if (event.currentTarget.dataset.lessonId) wx.navigateTo({ url: getLessonRoute(event.currentTarget.dataset.lessonId) });
   },
-
-  toggleMenu() {
-    this.setData({ menuOpen: !this.data.menuOpen });
-  },
-
-  closeMenu() {
-    this.setData({ menuOpen: false });
-  },
-
-  stopMenuTap() {},
 
   checkInToday() {
     if (this.data.checkedInToday) {
@@ -170,13 +157,7 @@ Page({
     });
   },
 
-  openFavorites() {
-    this.setData({ menuOpen: false });
-    wx.navigateTo({ url: "/pages/favorites/index" });
-  },
-
-  openAbout() {
-    this.setData({ menuOpen: false });
+  openProfile() {
     wx.navigateTo({ url: "/pages/profile/index" });
   },
 });

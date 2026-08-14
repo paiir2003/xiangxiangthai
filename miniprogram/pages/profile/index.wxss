@@ -1,29 +1,32 @@
-.page-title { display: block; margin: 8rpx 0 10rpx; font-size: 40rpx; font-weight: 650; }
-.intro { display: block; margin-bottom: 26rpx; line-height: 1.7; }
-.stats-card {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16rpx;
-  text-align: center;
-}
-
-.stat-value,
-.info-line,
-.review-warning {
-  display: block;
-}
-
-.stat-value {
-  font-size: 42rpx;
-  font-weight: 500;
-}
-
-.card-title { display: block; margin-bottom: 12rpx; font-size: 31rpx; font-weight: 600; }
-.info-line { margin-top: 8rpx; line-height: 1.6; }
-.review-warning { margin-top: 16rpx; padding: 16rpx; border-radius: 16rpx; background: #fff1c3; color: #684715; font-size: 28rpx; line-height: 1.6; }
-.clear-button {
-  border-radius: 22rpx;
-  background: #ffffff;
-  border: 2rpx solid #eadfc9;
-}
-.clear-button { color: #a34237; }
+.profile-page { padding-top: 36rpx; }
+.profile-hero { display: flex; align-items: center; padding: 8rpx 8rpx 28rpx; }
+.hero-avatar { width: 116rpx; height: 116rpx; border: 4rpx solid #f5c43f; border-radius: 50%; box-shadow: 0 10rpx 24rpx rgba(111, 77, 35, 0.14); }
+.hero-copy { margin-left: 24rpx; }
+.hero-name, .hero-subtitle, .stat-value, .stat-label, .section-name, .section-meta, .preview-title, .preview-state, .menu-title, .menu-subtitle { display: block; }
+.hero-name { font-size: 38rpx; font-weight: 650; }
+.hero-subtitle { margin-top: 8rpx; color: #6f5e50; font-size: 28rpx; }
+.stats-card, .achievement-card, .menu-card { border: 2rpx solid #eadfc9; border-radius: 30rpx; background: rgba(255, 255, 255, 0.72); }
+.stats-card { display: grid; grid-template-columns: 1fr 2rpx 1fr 2rpx 1fr; align-items: center; padding: 28rpx 12rpx; }
+.stat-item { text-align: center; }
+.stat-value { color: #d89600; font-size: 40rpx; font-weight: 650; }
+.stat-label { margin-top: 4rpx; color: #6f5e50; font-size: 26rpx; }
+.stat-divider { width: 2rpx; height: 54rpx; background: #eadfc9; }
+.achievement-card { margin-top: 24rpx; padding: 26rpx 22rpx 24rpx; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; }
+.section-name { font-size: 32rpx; font-weight: 650; }
+.section-meta { margin-top: 4rpx; color: #6f5e50; font-size: 26rpx; }
+.view-all { min-height: 64rpx; padding: 0 4rpx 0 24rpx; color: #8a5c0a; font-size: 28rpx; line-height: 64rpx; }
+.achievement-preview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18rpx; margin-top: 24rpx; }
+.achievement-preview-item { min-width: 0; text-align: center; }
+.preview-badge { width: 104rpx; height: 104rpx; margin: 0 auto; padding: 6rpx; box-sizing: border-box; border: 4rpx solid #f5b800; border-radius: 50%; background: #fff4c9; }
+.preview-badge image { display: block; width: 100%; height: 100%; border-radius: 50%; }
+.preview-badge.inProgress { border-color: #e7bf62; opacity: 0.86; }
+.preview-badge.locked { border-color: #d8cdbd; filter: grayscale(1); opacity: 0.55; }
+.preview-title { margin-top: 12rpx; overflow: hidden; font-size: 27rpx; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.preview-state { margin-top: 4rpx; color: #6f5e50; font-size: 25rpx; }
+.menu-card { margin-top: 24rpx; overflow: hidden; }
+.menu-row { display: flex; align-items: center; justify-content: space-between; min-height: 116rpx; padding: 0 24rpx; border-bottom: 2rpx solid #eee4d4; }
+.menu-row:last-child { border-bottom: 0; }
+.menu-title { font-size: 30rpx; font-weight: 600; }
+.menu-subtitle { margin-top: 5rpx; color: #6f5e50; font-size: 26rpx; }
+.menu-arrow { margin-left: 20rpx; color: #8b735f; font-size: 42rpx; }

@@ -1,0 +1,24 @@
+.achievements-page { padding-top: 24rpx; }
+.summary-card { display: flex; align-items: center; padding: 24rpx 26rpx; border: 2rpx solid #efd584; border-radius: 30rpx; background: linear-gradient(135deg, #fff4c7, #fffdf7); }
+.summary-avatar { flex: none; width: 110rpx; height: 110rpx; border: 4rpx solid #f5b800; border-radius: 50%; }
+.summary-copy { flex: 1; min-width: 0; margin-left: 24rpx; }
+.summary-value { display: block; color: #4a2a18; font-size: 30rpx; font-weight: 600; }
+.summary-number { color: #d89600; font-size: 48rpx; font-weight: 700; }
+.summary-track, .item-progress-track { overflow: hidden; border-radius: 20rpx; background: #eadfc9; }
+.summary-track { height: 14rpx; margin-top: 12rpx; }
+.summary-progress, .item-progress { height: 100%; background: #f5b800; }
+.summary-note { display: block; margin-top: 10rpx; color: #6f5e50; font-size: 25rpx; }
+.filter-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10rpx; margin: 24rpx 0; padding: 8rpx; border-radius: 24rpx; background: #f2eadc; }
+.filter-tab { min-height: 66rpx; border-radius: 18rpx; color: #6f5e50; font-size: 28rpx; line-height: 66rpx; text-align: center; }
+.filter-tab.active { background: #ffffff; color: #4a2a18; font-weight: 650; box-shadow: 0 4rpx 12rpx rgba(83, 54, 31, 0.08); }
+.achievement-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20rpx; padding-bottom: calc(36rpx + env(safe-area-inset-bottom)); }
+.achievement-item { display: flex; align-items: center; flex-direction: column; min-height: 304rpx; padding: 24rpx 18rpx 20rpx; box-sizing: border-box; border: 2rpx solid #eadfc9; border-radius: 28rpx; background: rgba(255, 255, 255, 0.75); text-align: center; }
+.badge-wrap { width: 106rpx; height: 106rpx; padding: 6rpx; box-sizing: border-box; border: 4rpx solid #f5b800; border-radius: 50%; background: #fff3bd; }
+.badge-image { display: block; width: 100%; height: 100%; border-radius: 50%; }
+.achievement-item.inProgress .badge-wrap { border-color: #ddb85b; }
+.achievement-item.locked .badge-wrap { border-color: #cec4b6; filter: grayscale(1); opacity: 0.5; }
+.achievement-title { margin-top: 14rpx; font-size: 29rpx; font-weight: 650; }
+.achievement-description { min-height: 76rpx; margin-top: 6rpx; color: #6f5e50; font-size: 26rpx; line-height: 1.45; }
+.item-progress-track { width: 100%; height: 10rpx; margin-top: 12rpx; }
+.achievement-state { margin-top: 10rpx; color: #8a5c0a; font-size: 26rpx; }
+.achievement-item.locked .achievement-state { color: #75685d; }

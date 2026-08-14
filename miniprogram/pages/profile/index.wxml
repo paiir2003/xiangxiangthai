@@ -1,23 +1,43 @@
-<view class="page">
-  <text class="page-title">关于象象泰语</text>
-  <text class="secondary-text intro">为中文零基础用户准备的实用泰语学习小程序。每天 5 句，从真实生活场景开始。</text>
-
-  <view class="card stats-card">
-    <view><text class="stat-value">{{studiedCount}}</text><text class="secondary-text">已学习</text></view>
-    <view><text class="stat-value">{{favoriteCount}}</text><text class="secondary-text">收藏</text></view>
+<view class="page profile-page">
+  <view class="profile-hero">
+    <image class="hero-avatar" src="/assets/brand/avatar.jpg" mode="aspectFill" />
+    <view class="hero-copy">
+      <text class="hero-name">泰语学习者</text>
+      <text class="hero-subtitle">每天学一点，泰语更自然</text>
+    </view>
   </view>
 
-  <view class="card">
-    <text class="card-title">内容说明</text>
-    <text class="secondary-text info-line">课程版本：{{contentVersion}}</text>
-    <text class="secondary-text info-line">学习表达：{{contentCount}} 条</text>
+  <view class="stats-card">
+    <view class="stat-item"><text class="stat-value">{{streakDays}}</text><text class="stat-label">连续打卡</text></view>
+    <view class="stat-divider"></view>
+    <view class="stat-item"><text class="stat-value">{{studiedCount}}</text><text class="stat-label">累计学句</text></view>
+    <view class="stat-divider"></view>
+    <view class="stat-item"><text class="stat-value">{{completedLessonCount}}</text><text class="stat-label">完成课程</text></view>
   </view>
 
-  <view class="card">
-    <text class="card-title">数据与隐私</text>
-    <text class="secondary-text info-line">无需微信登录，不收集昵称、头像或手机号。</text>
-    <text class="secondary-text info-line">课程进度、收藏和表达身份选择仅保存在本机。</text>
+  <view class="achievement-card">
+    <view class="section-heading">
+      <view><text class="section-name">我的成就</text><text class="section-meta">已获得 {{earnedAchievementCount}} / {{achievementCount}}</text></view>
+      <view class="view-all" role="button" aria-label="查看全部成就" bindtap="openAchievements">查看全部 ›</view>
+    </view>
+    <view class="achievement-preview">
+      <view class="achievement-preview-item" wx:for="{{achievements}}" wx:key="id">
+        <view class="preview-badge {{item.status}}"><image src="{{item.iconPath}}" mode="aspectFill" /></view>
+        <text class="preview-title">{{item.title}}</text>
+        <text class="preview-state">{{item.statusText}}</text>
+      </view>
+    </view>
   </view>
 
-  <button class="clear-button" bindtap="clearData">清除本地学习数据</button>
+  <view class="menu-card">
+    <view class="menu-row" role="button" aria-label="打开我的收藏" bindtap="openFavorites">
+      <view><text class="menu-title">我的收藏</text><text class="menu-subtitle">已收藏 {{favoriteCount}} 句表达</text></view><text class="menu-arrow">›</text>
+    </view>
+    <view class="menu-row" role="button" aria-label="设置学习提醒" bindtap="configureReminder">
+      <view><text class="menu-title">学习提醒</text><text class="menu-subtitle">{{reminderEnabled ? '每天 ' + reminderTime : '点击设置每日提醒'}}</text></view><text class="menu-arrow">›</text>
+    </view>
+    <view class="menu-row" role="button" aria-label="返回首页" bindtap="backHome">
+      <view><text class="menu-title">返回首页</text><text class="menu-subtitle">继续今天的泰语学习</text></view><text class="menu-arrow">›</text>
+    </view>
+  </view>
 </view>
