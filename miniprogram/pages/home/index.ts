@@ -1,6 +1,7 @@
 import { contentService } from "../../services/content-service";
 import { storageService } from "../../services/storage-service";
-import { lessonProgress, searchItems, selectContinueLesson, selectVariant } from "../../utils/learning";
+import { lessonProgress, selectContinueLesson } from "../../utils/learning";
+import { buildWeekDays, countCurrentStreak, localDateKey, nextReminderTimestamp, type WeekDayStatus } from "../../utils/habit";
 import { getLessonRoute } from "../../utils/package-routing";
 import { CATEGORY_COVERS } from "../../utils/scenes";
 
@@ -14,14 +15,6 @@ interface SceneCard {
   studiedLessonCount: number;
 }
 
-interface SearchResult {
-  id: string;
-  lessonId: string;
-  chinese: string;
-  thai: string;
-  romanization: string;
-}
-
 Page({
   data: {
     dailyCount: 0,
@@ -33,9 +26,12 @@ Page({
     categories: [] as SceneCard[],
     favoriteCount: 0,
     menuOpen: false,
-    searchOpen: false,
-    searchKeyword: "",
-    searchResults: [] as SearchResult[],
+    weekDays: [] as WeekDayStatus[],
+    weekCheckInCount: 0,
+    streakDays: 0,
+    checkedInToday: false,
+    reminderEnabled: false,
+    reminderTime: "20:30",
     updateNotice: "",
   },
 
@@ -77,6 +73,9 @@ Page({
         studiedLessonCount,
       };
     });
+    const checkInDates = storageService.getCheckInDates();
+    const weekDays = buildWeekDays(checkInDates);
+    const reminder = storageService.getReminder();
     this.setData({
       dailyCount: Math.min(progress.daily.completedItemIds.length, 5),
       dailyPercent: Math.min(progress.daily.completedItemIds.length / 5 * 100, 100),
@@ -86,6 +85,12 @@ Page({
       continueItemId: lesson ? progress.lessonPositions[lesson.id] || "" : "",
       categories,
       favoriteCount: progress.favorites.length,
+      weekDays,
+      weekCheckInCount: weekDays.filter((day) => day.checked).length,
+      streakDays: countCurrentStreak(checkInDates),
+      checkedInToday: checkInDates.includes(localDateKey()),
+      reminderEnabled: reminder.enabled,
+      reminderTime: reminder.time,
     });
   },
 
@@ -102,23 +107,61 @@ Page({
     this.setData({ menuOpen: !this.data.menuOpen });
   },
 
-  toggleSearch() {
-    this.setData({ searchOpen: !this.data.searchOpen, menuOpen: false, searchKeyword: "", searchResults: [] });
+  checkInToday() {
+    if (this.data.checkedInToday) {
+      wx.showToast({ title: "今天已经打卡", icon: "success" });
+      return;
+    }
+    if (this.data.dailyCount < 5) {
+      wx.showModal({
+        title: "完成今日 5 句后打卡",
+        content: `今天已学习 ${this.data.dailyCount} 句，还差 ${5 - this.data.dailyCount} 句。`,
+        confirmText: "继续学习",
+        success: (result) => { if (result.confirm) this.continueLearning(); },
+      });
+      return;
+    }
+    storageService.addCheckIn(localDateKey());
+    this.refresh();
+    wx.showToast({ title: "打卡成功", icon: "success" });
   },
 
-  onSearchInput(event: { detail: { value: string } }) {
-    const searchKeyword = event.detail.value;
-    const bundle = contentService.getBundle();
-    const gender = storageService.getGender();
-    const searchResults = searchItems(bundle, searchKeyword).slice(0, 30).map((item) => {
-      const variant = selectVariant(item, gender);
-      return { id: item.id, lessonId: item.lessonId, chinese: item.chinese, thai: variant.thai, romanization: variant.romanization };
+  configureReminder() {
+    if (this.data.reminderEnabled) {
+      wx.showModal({
+        title: "提醒已加入手机日历",
+        content: `当前设置为每天 ${this.data.reminderTime}。如需修改或删除，请在手机系统日历中管理“象象泰语 · 每日学习”。`,
+        showCancel: false,
+      });
+      return;
+    }
+    const choices = ["20:00", "20:30", "21:00", "21:30"];
+    wx.showActionSheet({
+      alertText: "选择每天的学习提醒时间",
+      itemList: choices.map((time) => `每天 ${time}`),
+      success: ({ tapIndex }) => this.addCalendarReminder(choices[tapIndex]),
     });
-    this.setData({ searchKeyword, searchResults });
   },
 
-  openSearchResult(event: { currentTarget: { dataset: { lessonId: string; itemId: string } } }) {
-    wx.navigateTo({ url: getLessonRoute(event.currentTarget.dataset.lessonId, event.currentTarget.dataset.itemId) });
+  addCalendarReminder(time: string) {
+    if (!wx.canIUse("addPhoneRepeatCalendar")) {
+      wx.showModal({ title: "当前微信版本不支持", content: "请更新微信后再设置学习提醒。", showCancel: false });
+      return;
+    }
+    wx.addPhoneRepeatCalendar({
+      title: "象象泰语 · 每日学习",
+      description: "打开象象泰语，完成今天的 5 句学习。",
+      startTime: nextReminderTimestamp(time),
+      alarm: true,
+      alarmOffset: 0,
+      repeatInterval: "day",
+      success: () => {
+        storageService.setReminder({ enabled: true, time });
+        this.setData({ reminderEnabled: true, reminderTime: time });
+        wx.showToast({ title: "提醒已加入日历", icon: "success" });
+      },
+      fail: () => wx.showToast({ title: "未能添加提醒", icon: "none" }),
+    });
   },
 
   openFavorites() {

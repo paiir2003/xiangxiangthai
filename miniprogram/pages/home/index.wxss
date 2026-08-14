@@ -91,22 +91,53 @@
   text-align: left;
 }
 
-.search-panel {
-  margin-bottom: 22rpx;
-  padding: 18rpx;
+.habit-card {
+  margin-bottom: 20rpx;
+  padding: 24rpx 24rpx 22rpx;
   border: 2rpx solid #eadfc9;
-  border-radius: 28rpx;
-  background: #ffffff;
+  border-radius: 30rpx;
+  background: rgba(255, 255, 255, 0.62);
 }
 
-.search-input { padding: 16rpx 18rpx; border-radius: 18rpx; background: #f7efe1; }
-.search-results { max-height: 520rpx; margin-top: 14rpx; overflow-y: auto; }
-.search-result { width: 100%; margin: 0; padding: 18rpx 10rpx; border-bottom: 2rpx solid #f0e7d7; background: #ffffff; text-align: left; }
-.result-chinese, .result-thai, .result-romanization { display: block; }
-.result-chinese { font-weight: 600; }
-.result-thai { margin-top: 6rpx; font-size: 30rpx; }
-.result-romanization { color: #6f5e50; font-size: 28rpx; }
-.empty-copy { display: block; padding: 36rpx 8rpx; color: #6f5e50; text-align: center; }
+.habit-heading-row,
+.habit-heading,
+.habit-stats,
+.reminder-row,
+.reminder-copy {
+  display: flex;
+  align-items: center;
+}
+
+.habit-heading-row { justify-content: space-between; gap: 18rpx; }
+.habit-heading { gap: 10rpx; font-size: 31rpx; font-weight: 650; }
+.check-in-button { min-width: 184rpx; margin: 0; padding: 14rpx 20rpx; border-radius: 22rpx; background: #f5b800; color: #3e2719; font-size: 28rpx; font-weight: 600; }
+.check-in-button.is-complete { background: #f3ead9; color: #6f5e50; }
+.habit-stats { gap: 18rpx; margin-top: 16rpx; color: #6f5e50; font-size: 28rpx; }
+.habit-number { color: #d89600; font-size: 34rpx; font-weight: 650; }
+.habit-divider { width: 2rpx; height: 28rpx; background: #eadfc9; }
+.week-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8rpx; margin-top: 22rpx; }
+.week-day { text-align: center; }
+.week-label { display: block; color: #6f5e50; font-size: 26rpx; }
+.week-status { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 46rpx; height: 46rpx; margin: 10rpx auto 0; border-radius: 50%; background: #f3ead9; }
+.week-status.is-checked { background: #f5b800; }
+.week-status.is-today { border: 4rpx solid #f5b800; box-shadow: inset 0 0 0 4rpx #fff9ec; }
+
+.reminder-row {
+  justify-content: space-between;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 0 20rpx;
+  padding: 20rpx 24rpx;
+  border: 2rpx solid #eadfc9;
+  border-radius: 26rpx;
+  background: rgba(255, 255, 255, 0.62);
+  color: #4a2a18;
+  text-align: left;
+}
+.reminder-copy { align-items: flex-start; flex-direction: column; min-width: 0; }
+.reminder-title { font-size: 29rpx; font-weight: 600; }
+.reminder-status { margin-top: 4rpx; color: #6f5e50; font-size: 26rpx; }
+.reminder-action { flex: none; margin-left: 18rpx; color: #8b735f; font-size: 27rpx; }
 
 .continue-strip {
   padding: 20rpx 22rpx;

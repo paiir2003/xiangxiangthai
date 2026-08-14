@@ -12,7 +12,7 @@
     "content:build": "node scripts/build-content.mjs",
     "tts:prepare": "node scripts/prepare-tts-files.mjs",
     "tts:prepare:slow": "node scripts/prepare-tts-files.mjs --slow",
-    "test": "node --test scripts/*.test.mjs tests/*.test.mjs",
+    "test": "node --test scripts/build-content.test.mjs tests/habit.test.mjs tests/learning.test.mjs tests/storage.test.mjs",
     "validate": "node scripts/validate-project.mjs"
   }
 }

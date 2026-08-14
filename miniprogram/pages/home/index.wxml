@@ -8,7 +8,6 @@
       </view>
     </view>
     <view class="header-actions">
-      <button class="header-button" aria-label="搜索" bindtap="toggleSearch"><icon type="search" size="18" color="#4a2a18" /></button>
       <button class="header-button more-button" aria-label="更多功能" bindtap="toggleMenu">···</button>
     </view>
   </view>
@@ -19,16 +18,32 @@
     <button class="quick-menu-item" bindtap="openAbout">关于与数据</button>
   </view>
 
-  <view wx:if="{{searchOpen}}" class="search-panel">
-    <input class="search-input" focus="{{searchOpen}}" type="text" placeholder="搜索：不要辣、去机场……" value="{{searchKeyword}}" bindinput="onSearchInput" />
-    <view wx:if="{{searchKeyword}}" class="search-results">
-      <view class="search-result" role="button" wx:for="{{searchResults}}" wx:key="id" data-lesson-id="{{item.lessonId}}" data-item-id="{{item.id}}" bindtap="openSearchResult">
-        <text class="result-chinese">{{item.chinese}}</text>
-        <text class="result-thai" lang="th">{{item.thai}}</text>
-        <text class="result-romanization">{{item.romanization}}</text>
-      </view>
-      <text wx:if="{{searchResults.length === 0}}" class="empty-copy">没有找到相关表达</text>
+  <view class="habit-card">
+    <view class="habit-heading-row">
+      <view class="habit-heading"><icon type="success" size="20" color="#f5b800" /><text>一周打卡日历</text></view>
+      <button class="check-in-button {{checkedInToday ? 'is-complete' : ''}}" bindtap="checkInToday">{{checkedInToday ? '今日已打卡' : '今日打卡'}}</button>
     </view>
+    <view class="habit-stats">
+      <text>本周打卡 <text class="habit-number">{{weekCheckInCount}}</text> 天</text>
+      <view class="habit-divider"></view>
+      <text>连续学习 <text class="habit-number">{{streakDays}}</text> 天</text>
+    </view>
+    <view class="week-grid">
+      <view class="week-day" wx:for="{{weekDays}}" wx:key="key">
+        <text class="week-label">{{item.label}}</text>
+        <view class="week-status {{item.checked ? 'is-checked' : ''}} {{item.isToday ? 'is-today' : ''}}">
+          <icon wx:if="{{item.checked}}" type="success_no_circle" size="16" color="#ffffff" />
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="reminder-row" role="button" aria-label="设置学习提醒" bindtap="configureReminder">
+    <view class="reminder-copy">
+      <text class="reminder-title">学习提醒 {{reminderTime}}</text>
+      <text class="reminder-status">{{reminderEnabled ? '已加入手机日历' : '点击设置每日提醒'}}</text>
+    </view>
+    <text class="reminder-action">{{reminderEnabled ? '说明' : '设置'}} ›</text>
   </view>
 
   <view class="continue-strip">
