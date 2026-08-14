@@ -4,6 +4,13 @@
     <text class="secondary-text">{{currentNumber}} / {{total}}</text>
   </view>
   <view class="progress-track"><view class="progress-value" style="width: {{percent}}%"></view></view>
+  <view class="expression-switch">
+    <text class="secondary-text">表达身份</text>
+    <view class="expression-options">
+      <button class="expression-button {{gender === 'male' ? 'selected' : ''}}" data-gender="male" bindtap="chooseGender">男性表达</button>
+      <button class="expression-button {{gender === 'female' ? 'selected' : ''}}" data-gender="female" bindtap="chooseGender">女性表达</button>
+    </view>
+  </view>
   <learning-card
     item="{{item}}"
     variant="{{variant}}"

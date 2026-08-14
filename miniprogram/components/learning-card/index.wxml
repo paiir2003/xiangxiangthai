@@ -17,7 +17,7 @@
   <button class="audio-button" bindtap="play">播放发音{{variant.audio.normal.available ? '' : ' · 待生成'}}</button>
 
   <view class="details">
-    <text class="details-title">词语拆解与使用说明</text>
+    <text class="details-title">逐词解析与使用说明</text>
     <text class="usage-note">{{item.usageNote}}</text>
     <view class="breakdown-row" wx:for="{{breakdown}}" wx:key="thai">
       <view class="breakdown-word">

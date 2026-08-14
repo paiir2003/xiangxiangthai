@@ -1,32 +1,38 @@
 import { contentService } from "../../services/content-service";
 import { storageService } from "../../services/storage-service";
-import type { GenderPreference } from "../../types/content";
 
 Page({
   data: {
-    gender: "male" as GenderPreference,
     favoriteCount: 0,
     studiedCount: 0,
     contentVersion: "",
+    contentCount: 0,
+    containsUnreviewedContent: false,
   },
 
   onShow() {
     const progress = storageService.getProgress();
+    const bundle = contentService.getBundle();
     this.setData({
-      gender: storageService.getGender(),
       favoriteCount: progress.favorites.length,
       studiedCount: Object.keys(progress.itemStates).length,
-      contentVersion: contentService.getBundle().meta.contentVersion,
+      contentVersion: bundle.meta.contentVersion,
+      contentCount: bundle.items.length,
+      containsUnreviewedContent: bundle.meta.containsUnreviewedContent,
     });
   },
 
-  chooseGender(event: { currentTarget: { dataset: { gender: GenderPreference } } }) {
-    storageService.setGender(event.currentTarget.dataset.gender);
-    this.setData({ gender: event.currentTarget.dataset.gender });
-  },
-
   clearData() {
-    storageService.clearUserData();
-    wx.redirectTo({ url: "/pages/onboarding/index" });
+    wx.showModal({
+      title: "清除学习数据？",
+      content: "学习记录、收藏和表达身份选择都会被清除，课程内容不会删除。",
+      confirmText: "确认清除",
+      confirmColor: "#a34237",
+      success: (result) => {
+        if (!result.confirm) return;
+        storageService.clearUserData();
+        wx.redirectTo({ url: "/pages/onboarding/index" });
+      },
+    });
   },
 });

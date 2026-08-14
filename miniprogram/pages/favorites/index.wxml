@@ -1,0 +1,25 @@
+<view class="page collection-page">
+  <view class="page-heading">
+    <text class="page-title">我的收藏</text>
+    <text class="secondary-text">{{items.length}} 条实用表达</text>
+  </view>
+
+  <view wx:if="{{items.length}}" class="expression-list">
+    <view class="expression-card" role="button" wx:for="{{items}}" wx:key="id" data-lesson-id="{{item.lessonId}}" data-item-id="{{item.id}}" bindtap="openItem">
+      <image class="expression-cover" src="{{item.cover}}" mode="aspectFill" />
+      <view class="expression-copy">
+        <text class="expression-context">{{item.categoryTitle}} · {{item.lessonTitle}}</text>
+        <text class="expression-chinese">{{item.chinese}}</text>
+        <text class="expression-thai" lang="th">{{item.thai}}</text>
+        <text class="expression-romanization">{{item.romanization}}</text>
+      </view>
+      <text class="expression-arrow">›</text>
+    </view>
+  </view>
+
+  <view wx:else class="empty-state">
+    <image class="empty-image" src="/assets/brand/avatar.jpg" mode="aspectFill" />
+    <text class="empty-title">还没有收藏</text>
+    <text class="secondary-text">学习时点右上角星标，常用表达会收在这里。</text>
+  </view>
+</view>

@@ -1,6 +1,25 @@
 import { contentService } from "../../services/content-service";
 import { storageService } from "../../services/storage-service";
-import { lessonProgress } from "../../utils/learning";
+import { lessonProgress, searchItems, selectVariant } from "../../utils/learning";
+import { CATEGORY_COVERS } from "../../utils/scenes";
+
+interface SceneCard {
+  id: string;
+  title: string;
+  description: string;
+  cover: string;
+  lessonId: string;
+  lessonCount: number;
+  studiedLessonCount: number;
+}
+
+interface SearchResult {
+  id: string;
+  lessonId: string;
+  chinese: string;
+  thai: string;
+  romanization: string;
+}
 
 Page({
   data: {
@@ -9,7 +28,14 @@ Page({
     continueTitle: "开始第一课",
     continueProgress: "0 / 0",
     continueLessonId: "",
-    categories: [] as Array<{ id: string; title: string; description: string }>,
+    continueItemId: "",
+    categories: [] as SceneCard[],
+    favoriteCount: 0,
+    historyCount: 0,
+    menuOpen: false,
+    searchOpen: false,
+    searchKeyword: "",
+    searchResults: [] as SearchResult[],
     updateNotice: "",
   },
 
@@ -34,21 +60,78 @@ Page({
     const progress = storageService.getProgress();
     const lesson = bundle.lessons.find((entry) => entry.id === progress.lastLessonId) || bundle.lessons[0];
     const current = lesson ? lessonProgress(lesson.itemIds, progress.itemStates) : { studied: 0, total: 0 };
+    const categories = bundle.categories.map((category) => {
+      const lessons = bundle.lessons.filter((entry) => entry.categoryId === category.id);
+      const nextLesson = lessons.find((entry) => lessonProgress(entry.itemIds, progress.itemStates).studied < entry.itemIds.length) || lessons[0];
+      const studiedLessonCount = lessons.filter((entry) => lessonProgress(entry.itemIds, progress.itemStates).studied > 0).length;
+      return {
+        id: category.id,
+        title: category.title,
+        description: category.description,
+        cover: CATEGORY_COVERS[category.id] || "/assets/brand/avatar.jpg",
+        lessonId: nextLesson?.id || "",
+        lessonCount: lessons.length,
+        studiedLessonCount,
+      };
+    });
     this.setData({
       dailyCount: Math.min(progress.daily.completedItemIds.length, 5),
       dailyPercent: Math.min(progress.daily.completedItemIds.length / 5 * 100, 100),
       continueTitle: lesson?.title || "暂无课程",
       continueProgress: `${current.studied} / ${current.total}`,
       continueLessonId: lesson?.id || "",
-      categories: bundle.categories.filter((entry) => entry.id !== "cat_pronunciation").slice(0, 4),
+      continueItemId: progress.lastItemId,
+      categories,
+      favoriteCount: progress.favorites.length,
+      historyCount: progress.history.length,
     });
   },
 
   continueLearning() {
-    if (this.data.continueLessonId) wx.navigateTo({ url: `/pages/lesson/index?lessonId=${this.data.continueLessonId}` });
+    if (!this.data.continueLessonId) return;
+    const itemQuery = this.data.continueItemId ? `&itemId=${this.data.continueItemId}` : "";
+    wx.navigateTo({ url: `/pages/lesson/index?lessonId=${this.data.continueLessonId}${itemQuery}` });
   },
 
-  openCategory() {
-    wx.switchTab({ url: "/pages/learn/index" });
+  openCategory(event: { currentTarget: { dataset: { lessonId: string } } }) {
+    if (event.currentTarget.dataset.lessonId) wx.navigateTo({ url: `/pages/lesson/index?lessonId=${event.currentTarget.dataset.lessonId}` });
+  },
+
+  toggleMenu() {
+    this.setData({ menuOpen: !this.data.menuOpen });
+  },
+
+  toggleSearch() {
+    this.setData({ searchOpen: !this.data.searchOpen, menuOpen: false, searchKeyword: "", searchResults: [] });
+  },
+
+  onSearchInput(event: { detail: { value: string } }) {
+    const searchKeyword = event.detail.value;
+    const bundle = contentService.getBundle();
+    const gender = storageService.getGender();
+    const searchResults = searchItems(bundle, searchKeyword).slice(0, 30).map((item) => {
+      const variant = selectVariant(item, gender);
+      return { id: item.id, lessonId: item.lessonId, chinese: item.chinese, thai: variant.thai, romanization: variant.romanization };
+    });
+    this.setData({ searchKeyword, searchResults });
+  },
+
+  openSearchResult(event: { currentTarget: { dataset: { lessonId: string; itemId: string } } }) {
+    wx.navigateTo({ url: `/pages/lesson/index?lessonId=${event.currentTarget.dataset.lessonId}&itemId=${event.currentTarget.dataset.itemId}` });
+  },
+
+  openFavorites() {
+    this.setData({ menuOpen: false });
+    wx.navigateTo({ url: "/pages/favorites/index" });
+  },
+
+  openHistory() {
+    this.setData({ menuOpen: false });
+    wx.navigateTo({ url: "/pages/history/index" });
+  },
+
+  openAbout() {
+    this.setData({ menuOpen: false });
+    wx.navigateTo({ url: "/pages/profile/index" });
   },
 });

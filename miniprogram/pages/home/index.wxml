@@ -1,29 +1,56 @@
 <view class="page home-page">
   <view class="brand-row">
-    <image class="brand-avatar" src="/assets/brand/avatar.png" mode="aspectFill" />
-    <view>
+    <image class="brand-avatar" src="/assets/brand/avatar.jpg" mode="aspectFill" />
+    <view class="brand-copy">
       <text class="brand-name">象象泰语</text>
-      <text class="secondary-text brand-subtitle">สวัสดี · 今天也学 5 句</text>
+      <text class="secondary-text brand-subtitle">今天想学什么？</text>
+    </view>
+    <view class="header-actions">
+      <button class="header-button" aria-label="搜索" bindtap="toggleSearch"><icon type="search" size="18" color="#4a2a18" /></button>
+      <button class="header-button more-button" aria-label="更多功能" bindtap="toggleMenu">···</button>
     </view>
   </view>
 
-  <view class="card daily-card">
-    <view class="row"><text class="card-title">每日 5 句</text><text>{{dailyCount}} / 5</text></view>
-    <view class="progress-track"><view class="progress-value" style="width: {{dailyPercent}}%"></view></view>
+  <view wx:if="{{menuOpen}}" class="quick-menu">
+    <button class="quick-menu-item" bindtap="openFavorites">收藏<text wx:if="{{favoriteCount}}"> · {{favoriteCount}}</text></button>
+    <button class="quick-menu-item" bindtap="openHistory">学习记录<text wx:if="{{historyCount}}"> · {{historyCount}}</text></button>
+    <button class="quick-menu-item" open-type="feedback">意见反馈</button>
+    <button class="quick-menu-item" bindtap="openAbout">关于与数据</button>
   </view>
 
-  <view class="card">
-    <text class="secondary-text">继续学习</text>
-    <view class="row lesson-heading"><text class="card-title">{{continueTitle}}</text><text>{{continueProgress}}</text></view>
-    <button class="primary-button" bindtap="continueLearning">继续学习</button>
+  <view wx:if="{{searchOpen}}" class="search-panel">
+    <input class="search-input" focus="{{searchOpen}}" type="text" placeholder="搜索：不要辣、去机场……" value="{{searchKeyword}}" bindinput="onSearchInput" />
+    <view wx:if="{{searchKeyword}}" class="search-results">
+      <view class="search-result" role="button" wx:for="{{searchResults}}" wx:key="id" data-lesson-id="{{item.lessonId}}" data-item-id="{{item.id}}" bindtap="openSearchResult">
+        <text class="result-chinese">{{item.chinese}}</text>
+        <text class="result-thai" lang="th">{{item.thai}}</text>
+        <text class="result-romanization">{{item.romanization}}</text>
+      </view>
+      <text wx:if="{{searchResults.length === 0}}" class="empty-copy">没有找到相关表达</text>
+    </view>
+  </view>
+
+  <view class="continue-strip">
+    <view class="continue-row">
+      <view class="continue-copy"><text class="continue-label">继续学习</text><text class="continue-title">{{continueTitle}}</text></view>
+      <text class="continue-progress">{{continueProgress}}</text>
+      <button class="continue-button" bindtap="continueLearning">继续</button>
+    </view>
+    <view class="progress-track"><view class="progress-value" style="width: {{dailyPercent}}%"></view></view>
+    <text class="daily-count">今日 {{dailyCount}} / 5 句</text>
   </view>
 
   <text wx:if="{{updateNotice}}" class="secondary-text update-notice">{{updateNotice}}</text>
-  <text class="section-title">常用场景</text>
-  <view class="category-grid">
-    <button class="category-card" wx:for="{{categories}}" wx:key="id" data-id="{{item.id}}" bindtap="openCategory">
-      <text class="category-title">{{item.title}}</text>
-      <text class="secondary-text">{{item.description}}</text>
-    </button>
+  <text class="section-title">生活场景</text>
+  <view class="scene-list">
+    <view class="scene-row" role="button" wx:for="{{categories}}" wx:key="id" data-lesson-id="{{item.lessonId}}" bindtap="openCategory">
+      <image class="scene-cover" src="{{item.cover}}" mode="aspectFill" />
+      <view class="scene-copy">
+        <text class="scene-title">{{item.title}}</text>
+        <text class="scene-description">{{item.description}}</text>
+        <text class="scene-meta">{{item.lessonCount}} 课 · 已学 {{item.studiedLessonCount}} 课</text>
+      </view>
+      <text class="scene-arrow">›</text>
+    </view>
   </view>
 </view>

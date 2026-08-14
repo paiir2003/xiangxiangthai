@@ -70,11 +70,33 @@ for (const configFile of files.filter((entry) => entry.endsWith(".json") && entr
   }
 }
 
+for (const file of files.filter((entry) => entry.endsWith(".ts") || entry.endsWith(".wxml"))) {
+  const source = await fs.readFile(file, "utf8");
+  for (const [, assetPath] of source.matchAll(/["'](\/assets\/[^"']+)["']/g)) {
+    try {
+      await fs.access(path.join(miniRoot, assetPath.replace(/^\//, "")));
+    } catch {
+      errors.push(`${path.relative(projectRoot, file)} 引用了不存在的静态资源：${assetPath}`);
+    }
+  }
+}
+
 const manifest = JSON.parse(await fs.readFile(path.join(projectRoot, "cloud-dist", "current.json"), "utf8"));
 const bundle = JSON.parse(await fs.readFile(path.join(projectRoot, "cloud-dist", manifest.contentFile), "utf8"));
 if (manifest.contentVersion !== bundle.meta.contentVersion) errors.push("current.json 与内容版本不一致");
 if (manifest.counts.items !== bundle.items.length) errors.push("current.json 学习卡数量不一致");
 if (manifest.counts.lessons !== bundle.lessons.length) errors.push("current.json 课程数量不一致");
+for (const item of bundle.items) {
+  for (const variant of item.variants) {
+    const audio = variant.audio?.normal;
+    if (!audio?.available || /^https:\/\//.test(audio.path)) continue;
+    try {
+      await fs.access(path.join(miniRoot, audio.path.replace(/^\//, "")));
+    } catch {
+      errors.push(`LearningItem ${item.id} 标记音频可用，但文件不存在：${audio.path}`);
+    }
+  }
+}
 
 if (errors.length) {
   console.error(`项目校验失败（${errors.length} 项）：\n- ${errors.join("\n- ")}`);

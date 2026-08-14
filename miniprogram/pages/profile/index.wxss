@@ -1,5 +1,6 @@
-.stats-card,
-.gender-grid {
+.page-title { display: block; margin: 8rpx 0 10rpx; font-size: 40rpx; font-weight: 650; }
+.intro { display: block; margin-bottom: 26rpx; line-height: 1.7; }
+.stats-card {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 16rpx;
@@ -7,7 +8,8 @@
 }
 
 .stat-value,
-.version {
+.info-line,
+.review-warning {
   display: block;
 }
 
@@ -16,26 +18,12 @@
   font-weight: 500;
 }
 
-.settings-title {
-  margin-top: 0;
-}
-
-.gender-grid {
-  grid-template-columns: 1fr 1fr;
-}
-
-.gender-button,
+.card-title { display: block; margin-bottom: 12rpx; font-size: 31rpx; font-weight: 600; }
+.info-line { margin-top: 8rpx; line-height: 1.6; }
+.review-warning { margin-top: 16rpx; padding: 16rpx; border-radius: 16rpx; background: #fff1c3; color: #765018; font-size: 24rpx; line-height: 1.6; }
 .clear-button {
   border-radius: 22rpx;
   background: #ffffff;
   border: 2rpx solid #eadfc9;
 }
-
-.gender-button.selected {
-  background: #fff0b0;
-  border-color: #f5b800;
-}
-
-.clear-button {
-  color: #a34237;
-}
+.clear-button { color: #a34237; }

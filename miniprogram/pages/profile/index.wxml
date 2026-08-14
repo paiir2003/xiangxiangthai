@@ -1,20 +1,23 @@
 <view class="page">
+  <text class="page-title">关于象象泰语</text>
+  <text class="secondary-text intro">为中文零基础用户准备的实用泰语学习小程序。每天 5 句，从真实生活场景开始。</text>
+
   <view class="card stats-card">
     <view><text class="stat-value">{{studiedCount}}</text><text class="secondary-text">已学习</text></view>
     <view><text class="stat-value">{{favoriteCount}}</text><text class="secondary-text">收藏</text></view>
   </view>
 
   <view class="card">
-    <text class="section-title settings-title">表达方式</text>
-    <view class="gender-grid">
-      <button class="gender-button {{gender === 'male' ? 'selected' : ''}}" data-gender="male" bindtap="chooseGender">男性表达</button>
-      <button class="gender-button {{gender === 'female' ? 'selected' : ''}}" data-gender="female" bindtap="chooseGender">女性表达</button>
-    </view>
+    <text class="card-title">内容说明</text>
+    <text class="secondary-text info-line">课程版本：{{contentVersion}}</text>
+    <text class="secondary-text info-line">学习表达：{{contentCount}} 条</text>
+    <text wx:if="{{containsUnreviewedContent}}" class="review-warning">当前课程尚未完成泰语专业复核，仅供内部体验测试。</text>
   </view>
 
   <view class="card">
-    <text>内容版本</text>
-    <text class="secondary-text version">{{contentVersion}} · 内部未审核</text>
+    <text class="card-title">数据与隐私</text>
+    <text class="secondary-text info-line">无需微信登录，不收集昵称、头像或手机号。</text>
+    <text class="secondary-text info-line">学习记录、收藏和表达身份选择仅保存在本机。</text>
   </view>
 
   <button class="clear-button" bindtap="clearData">清除本地学习数据</button>

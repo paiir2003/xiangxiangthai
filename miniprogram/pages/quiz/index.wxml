@@ -28,5 +28,5 @@
     </button>
   </view>
 
-  <button class="confirm-button" disabled="{{!selectedId}}" bindtap="confirmAnswer">{{confirmText}}</button>
+  <button class="confirm-button {{!selectedId ? 'confirm-button-disabled' : ''}}" disabled="{{!selectedId}}" bindtap="confirmAnswer">{{confirmText}}</button>
 </view>

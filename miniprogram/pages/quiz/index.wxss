@@ -147,7 +147,7 @@
   font-weight: 600;
 }
 
-.confirm-button[disabled] {
+.confirm-button-disabled {
   background: #e6dfd1;
   color: #9d9286;
 }

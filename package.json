@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
   "description": "象象泰语微信原生小程序",
   "scripts": {
     "content:export": "powershell -ExecutionPolicy Bypass -File scripts/export-workbook.ps1",

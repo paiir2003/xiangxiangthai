@@ -1,7 +1,7 @@
 import { audioService } from "../../services/audio-service";
 import { contentService } from "../../services/content-service";
 import { storageService } from "../../services/storage-service";
-import type { BreakdownPart, ItemVariant, LearningItem } from "../../types/content";
+import type { BreakdownPart, GenderPreference, ItemVariant, LearningItem } from "../../types/content";
 import { selectVariant } from "../../utils/learning";
 
 Page({
@@ -16,19 +16,21 @@ Page({
     item: null as LearningItem | null,
     variant: null as ItemVariant | null,
     breakdown: [] as BreakdownPart[],
+    gender: "male" as GenderPreference,
     favorite: false,
     nextButtonText: "下一句",
   },
 
-  onLoad(query: { lessonId?: string }) {
+  onLoad(query: { lessonId?: string; itemId?: string }) {
     const bundle = contentService.getBundle();
     const lesson = bundle.lessons.find((entry) => entry.id === query.lessonId) || bundle.lessons[0];
     if (!lesson) {
       wx.showToast({ title: "暂无课程", icon: "none" });
       return;
     }
-    this.setData({ lessonId: lesson.id, lessonTitle: lesson.title, itemIds: lesson.itemIds, total: lesson.itemIds.length });
-    this.showItem(0);
+    const initialIndex = query.itemId ? Math.max(lesson.itemIds.indexOf(query.itemId), 0) : 0;
+    this.setData({ lessonId: lesson.id, lessonTitle: lesson.title, itemIds: lesson.itemIds, total: lesson.itemIds.length, gender: storageService.getGender() });
+    this.showItem(initialIndex);
   },
 
   onUnload() {
@@ -63,6 +65,13 @@ Page({
     if (!this.data.item) return;
     const progress = storageService.toggleFavorite(this.data.item.id);
     this.setData({ favorite: progress.favorites.includes(this.data.item.id) });
+  },
+
+  chooseGender(event: { currentTarget: { dataset: { gender: GenderPreference } } }) {
+    const gender = event.currentTarget.dataset.gender;
+    storageService.setGender(gender);
+    this.setData({ gender });
+    this.showItem(this.data.currentIndex);
   },
 
   nextItem() {

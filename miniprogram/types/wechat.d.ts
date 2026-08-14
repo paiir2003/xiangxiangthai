@@ -22,8 +22,17 @@ interface WxApi {
   request<T>(options: WxRequestOptions<T>): void;
   createInnerAudioContext(): WxAudioContext;
   showToast(options: { title: string; icon?: "none" | "success"; duration?: number }): void;
+  showModal(options: {
+    title: string;
+    content: string;
+    confirmText?: string;
+    cancelText?: string;
+    confirmColor?: string;
+    success?: (result: { confirm: boolean; cancel: boolean }) => void;
+  }): void;
   navigateTo(options: { url: string }): void;
   redirectTo(options: { url: string }): void;
+  navigateBack(options?: { delta?: number }): void;
   switchTab(options: { url: string }): void;
 }
 

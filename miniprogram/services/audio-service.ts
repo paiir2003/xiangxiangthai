@@ -6,7 +6,7 @@ let context: WxAudioContext | null = null;
 function resolveAudioUrl(path: string): string {
   if (/^https:\/\//.test(path)) return path;
   const base = CONTENT_CONFIG.audioBaseUrl.replace(/\/$/, "");
-  return base ? `${base}/${path.replace(/^\//, "")}` : "";
+  return base ? `${base}/${path.replace(/^\//, "")}` : `/${path.replace(/^\//, "")}`;
 }
 
 export const audioService = {
