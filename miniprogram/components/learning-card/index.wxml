@@ -14,7 +14,12 @@
     <text class="meaning-title">{{item.chinese}}</text>
   </view>
 
-  <button class="audio-button" bindtap="play">播放发音{{variant.audio.normal.available ? '' : ' · 待生成'}}</button>
+  <button class="audio-button {{audioState === 'playing' ? 'audio-button-playing' : ''}}" bindtap="play">
+    <text wx:if="{{!variant.audio.normal.available}}">音频待生成</text>
+    <text wx:elif="{{audioState === 'loading'}}">正在加载…</text>
+    <text wx:elif="{{audioState === 'playing'}}">停止播放</text>
+    <text wx:else>播放发音</text>
+  </button>
 
   <view class="details">
     <text class="details-title">逐词解析与使用说明</text>

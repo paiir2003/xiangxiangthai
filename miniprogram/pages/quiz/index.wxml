@@ -8,7 +8,7 @@
   <text class="question-title">请选择正确的泰语表达</text>
   <view class="prompt-card">
     <text class="prompt-text">{{prompt}}</text>
-    <button class="prompt-audio" bindtap="playPrompt" aria-label="播放题目发音">
+    <button class="prompt-audio {{audioState === 'playing' ? 'prompt-audio-playing' : ''}}" bindtap="playPrompt" aria-label="{{audioState === 'playing' ? '停止题目发音' : '播放题目发音'}}">
       <image class="prompt-audio-icon" src="/assets/icons/volume-up-fill.svg" mode="aspectFit"></image>
     </button>
   </view>

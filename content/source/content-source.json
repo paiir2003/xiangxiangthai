@@ -9278,7 +9278,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_pron_002/neutral-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9288,7 +9288,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_pron_003/neutral-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9298,7 +9298,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_pron_004/neutral-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9308,7 +9308,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_pron_005/neutral-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9318,7 +9318,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_pron_006/neutral-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9328,7 +9328,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_pron_001/neutral-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9338,7 +9338,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_pron_007/neutral-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9348,7 +9348,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_pron_008/neutral-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9358,7 +9358,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_pron_009/neutral-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9368,7 +9368,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_pron_010/neutral-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9378,7 +9378,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_001/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9388,7 +9388,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_001/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9398,7 +9398,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_002/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9408,7 +9408,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_002/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9418,7 +9418,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_003/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9428,7 +9428,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_003/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9438,7 +9438,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_004/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9448,7 +9448,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_004/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9458,7 +9458,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_005/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9468,7 +9468,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_005/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9478,7 +9478,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_006/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9488,7 +9488,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_006/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9498,7 +9498,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_007/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9508,7 +9508,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_007/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9518,7 +9518,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_008/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9528,7 +9528,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_008/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9538,7 +9538,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_009/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9548,7 +9548,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_009/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9558,7 +9558,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_010/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9568,7 +9568,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_010/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9578,7 +9578,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_011/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9588,7 +9588,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_011/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9598,7 +9598,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_012/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9608,7 +9608,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_012/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9618,7 +9618,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_013/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9628,7 +9628,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_013/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9638,7 +9638,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_014/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9648,7 +9648,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_014/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9658,7 +9658,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_015/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9668,7 +9668,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_basic_015/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9678,7 +9678,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_001/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9688,7 +9688,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_001/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9698,7 +9698,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_004/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9708,7 +9708,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_004/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9718,7 +9718,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_005/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9728,7 +9728,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_005/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9738,7 +9738,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_006/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9748,7 +9748,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_006/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9758,7 +9758,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_007/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9768,7 +9768,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_007/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9778,7 +9778,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_002/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9788,7 +9788,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_002/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9798,7 +9798,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_008/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9808,7 +9808,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_008/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9818,7 +9818,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_009/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9828,7 +9828,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_009/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9838,7 +9838,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_010/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9848,7 +9848,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_010/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9858,7 +9858,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_011/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9868,7 +9868,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_011/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9878,7 +9878,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_012/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9888,7 +9888,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_012/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9898,7 +9898,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_013/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9908,7 +9908,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_013/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9918,7 +9918,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_014/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9928,7 +9928,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_014/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9938,7 +9938,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_003/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9948,7 +9948,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_003/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9958,7 +9958,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_015/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9968,7 +9968,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_food_015/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9978,7 +9978,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_001/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9988,7 +9988,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_001/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -9998,7 +9998,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_003/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10008,7 +10008,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_003/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10018,7 +10018,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_004/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10028,7 +10028,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_004/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10038,7 +10038,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_005/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10048,7 +10048,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_005/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10058,7 +10058,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_002/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10068,7 +10068,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_002/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10078,7 +10078,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_006/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10088,7 +10088,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_006/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10098,7 +10098,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_007/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10108,7 +10108,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_007/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10118,7 +10118,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_008/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10128,7 +10128,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_008/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10138,7 +10138,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_009/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10148,7 +10148,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_009/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10158,7 +10158,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_010/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10168,7 +10168,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_010/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10178,7 +10178,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_011/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10188,7 +10188,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_011/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10198,7 +10198,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_012/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10208,7 +10208,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_012/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10218,7 +10218,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_013/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10228,7 +10228,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_013/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10238,7 +10238,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_014/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10248,7 +10248,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_014/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10258,7 +10258,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_015/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10268,7 +10268,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_transport_015/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10278,7 +10278,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_001/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10288,7 +10288,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_001/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10298,7 +10298,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_002/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10308,7 +10308,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_002/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10318,7 +10318,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_003/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10328,7 +10328,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_003/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10338,7 +10338,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_004/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10348,7 +10348,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_004/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10358,7 +10358,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_005/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10368,7 +10368,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_005/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10378,7 +10378,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_006/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10388,7 +10388,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_006/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10398,7 +10398,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_007/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10408,7 +10408,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_007/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10418,7 +10418,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_008/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10428,7 +10428,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_008/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10438,7 +10438,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_009/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10448,7 +10448,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_009/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10458,7 +10458,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_010/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10468,7 +10468,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_010/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10478,7 +10478,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_011/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10488,7 +10488,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_011/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10498,7 +10498,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_012/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10508,7 +10508,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_012/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10518,7 +10518,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_013/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10528,7 +10528,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_013/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10538,7 +10538,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_014/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10548,7 +10548,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_014/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10558,7 +10558,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_015/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10568,7 +10568,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_shopping_015/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10578,7 +10578,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_001/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10588,7 +10588,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_001/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10598,7 +10598,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_005/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10608,7 +10608,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_005/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10618,7 +10618,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_006/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10628,7 +10628,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_006/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10638,7 +10638,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_002/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10648,7 +10648,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_002/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10658,7 +10658,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_007/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10668,7 +10668,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_007/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10678,7 +10678,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_003/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10688,7 +10688,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_003/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10698,7 +10698,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_008/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10708,7 +10708,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_008/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10718,7 +10718,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_009/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10728,7 +10728,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_009/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10738,7 +10738,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_010/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10748,7 +10748,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_010/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10758,7 +10758,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_004/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10768,7 +10768,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_004/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10778,7 +10778,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_011/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10788,7 +10788,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_011/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10798,7 +10798,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_012/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10808,7 +10808,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_012/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10818,7 +10818,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_013/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10828,7 +10828,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_013/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10838,7 +10838,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_014/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10848,7 +10848,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_014/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10858,7 +10858,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_015/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10868,7 +10868,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_stay_015/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10878,7 +10878,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_001/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10888,7 +10888,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_001/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10898,7 +10898,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_002/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10908,7 +10908,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_002/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10918,7 +10918,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_003/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10928,7 +10928,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_003/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10938,7 +10938,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_004/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10948,7 +10948,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_004/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10958,7 +10958,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_005/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10968,7 +10968,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_005/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10978,7 +10978,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_006/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10988,7 +10988,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_006/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -10998,7 +10998,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_007/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11008,7 +11008,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_007/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11018,7 +11018,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_008/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11028,7 +11028,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_008/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11038,7 +11038,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_009/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11048,7 +11048,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_009/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11058,7 +11058,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_010/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11068,7 +11068,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_emergency_010/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11078,7 +11078,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_001/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11088,7 +11088,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_001/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11098,7 +11098,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_004/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11108,7 +11108,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_004/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11118,7 +11118,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_002/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11128,7 +11128,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_002/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11138,7 +11138,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_003/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11148,7 +11148,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_003/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11158,7 +11158,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_005/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11168,7 +11168,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_005/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11178,7 +11178,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_006/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11188,7 +11188,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_006/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11198,7 +11198,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_007/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11208,7 +11208,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_007/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11218,7 +11218,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_008/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11228,7 +11228,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_008/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11238,7 +11238,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_009/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11248,7 +11248,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_009/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11258,7 +11258,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_010/male-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   },
                   {
@@ -11268,7 +11268,7 @@
                       "speed":  "普通",
                       "path":  "audio/item_night_010/female-normal.mp3",
                       "source":  "TTS",
-                      "reviewStatus":  "待生成",
+                      "reviewStatus":  "已通过",
                       "notes":  "文本复核后再生成；生成后须真机逐条试听"
                   }
               ]

@@ -16,6 +16,7 @@
     variant="{{variant}}"
     breakdown="{{breakdown}}"
     favorite="{{favorite}}"
+    audioState="{{audioState}}"
     bindplay="onPlay"
     bindfavorite="onFavorite"
   />

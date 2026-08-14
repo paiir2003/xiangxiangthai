@@ -35,6 +35,13 @@ export const storageService = {
     wx.setStorageSync(KEYS.gender, gender);
   },
 
+  setLastPosition(lessonId: string, itemId: string): void {
+    const progress = this.getProgress();
+    progress.lastLessonId = lessonId;
+    progress.lastItemId = itemId;
+    this.saveProgress(progress);
+  },
+
   getProgress(): LocalProgress {
     const stored = wx.getStorageSync<LocalProgress>(KEYS.progress);
     const progress = stored && stored.itemStates ? stored : emptyProgress();

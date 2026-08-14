@@ -10,6 +10,7 @@
   "scripts": {
     "content:export": "powershell -ExecutionPolicy Bypass -File scripts/export-workbook.ps1",
     "content:build": "node scripts/build-content.mjs",
+    "tts:prepare": "node scripts/prepare-tts-files.mjs",
     "test": "node --test scripts/*.test.mjs tests/*.test.mjs",
     "validate": "node scripts/validate-project.mjs"
   }

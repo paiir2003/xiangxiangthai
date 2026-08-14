@@ -1,12 +1,12 @@
 // Generated from the content workbook. Do not edit.
 export default {
   "schemaVersion": 1,
-  "contentVersion": "v2026.08.004",
+  "contentVersion": "v2026.08.005",
   "minimumAppVersion": "0.1.0",
   "channel": "internal",
   "containsUnreviewedContent": true,
-  "contentFile": "v2026.08.004/content.json",
-  "contentBytes": 339628,
+  "contentFile": "v2026.08.005/content.json",
+  "contentBytes": 339428,
   "counts": {
     "categories": 8,
     "lessons": 21,

@@ -18,6 +18,7 @@ Page({
     breakdown: [] as BreakdownPart[],
     gender: "male" as GenderPreference,
     favorite: false,
+    audioState: "idle" as "idle" | "loading" | "playing",
     nextButtonText: "下一句",
   },
 
@@ -38,12 +39,14 @@ Page({
   },
 
   showItem(index: number) {
+    audioService.stop();
     const bundle = contentService.getBundle();
     const itemId = this.data.itemIds[index];
     const item = bundle.items.find((entry) => entry.id === itemId);
     if (!item) return;
     const progress = storageService.getProgress();
     const variant = selectVariant(item, storageService.getGender());
+    storageService.setLastPosition(this.data.lessonId, item.id);
     this.setData({
       currentIndex: index,
       currentNumber: index + 1,
@@ -52,13 +55,23 @@ Page({
       variant,
       breakdown: item.breakdown.filter((part) => variant.thai.includes(part.thai)),
       favorite: progress.favorites.includes(item.id),
+      audioState: "idle",
       nextButtonText: index + 1 >= this.data.itemIds.length ? "开始测试" : "下一句",
     });
   },
 
   onPlay() {
     if (!this.data.variant) return;
-    audioService.play(this.data.variant.audio.normal);
+    if (this.data.audioState === "playing") {
+      audioService.stop();
+      return;
+    }
+    audioService.play(this.data.variant.audio.normal, {
+      onLoading: () => this.setData({ audioState: "loading" }),
+      onPlaying: () => this.setData({ audioState: "playing" }),
+      onIdle: () => this.setData({ audioState: "idle" }),
+      onError: () => this.setData({ audioState: "idle" }),
+    });
   },
 
   onFavorite() {
@@ -68,6 +81,7 @@ Page({
   },
 
   chooseGender(event: { currentTarget: { dataset: { gender: GenderPreference } } }) {
+    audioService.stop();
     const gender = event.currentTarget.dataset.gender;
     storageService.setGender(gender);
     this.setData({ gender });

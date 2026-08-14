@@ -107,6 +107,11 @@
   color: #4a2a18;
 }
 
+.audio-button-playing {
+  border-color: #f5b800;
+  background: #fff7d6;
+}
+
 .details {
   border-top: 2rpx solid #eadfc9;
   padding-top: 22rpx;

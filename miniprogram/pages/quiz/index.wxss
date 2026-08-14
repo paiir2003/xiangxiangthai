@@ -71,6 +71,11 @@
   vertical-align: middle;
 }
 
+.prompt-audio-playing {
+  border-color: #f5b800;
+  background: #fff7d6;
+}
+
 .options-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;

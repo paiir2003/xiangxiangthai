@@ -20,6 +20,7 @@ Page({
     correctId: "",
     confirmed: false,
     score: 0,
+    audioState: "idle" as "idle" | "loading" | "playing",
     confirmText: "确认",
   },
 
@@ -40,6 +41,7 @@ Page({
   },
 
   showQuestion(index: number) {
+    audioService.stop();
     const question = this.data.questions[index];
     if (!question) return;
     this.setData({
@@ -52,12 +54,23 @@ Page({
       selectedId: "",
       correctId: question.correctItemId,
       confirmed: false,
+      audioState: "idle",
       confirmText: "确认",
     });
   },
 
   playPrompt() {
-    if (this.data.audio) audioService.play(this.data.audio);
+    if (!this.data.audio) return;
+    if (this.data.audioState === "playing") {
+      audioService.stop();
+      return;
+    }
+    audioService.play(this.data.audio, {
+      onLoading: () => this.setData({ audioState: "loading" }),
+      onPlaying: () => this.setData({ audioState: "playing" }),
+      onIdle: () => this.setData({ audioState: "idle" }),
+      onError: () => this.setData({ audioState: "idle" }),
+    });
   },
 
   selectOption(event: { currentTarget: { dataset: { id: string } } }) {

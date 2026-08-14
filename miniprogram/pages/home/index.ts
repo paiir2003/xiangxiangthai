@@ -1,6 +1,6 @@
 import { contentService } from "../../services/content-service";
 import { storageService } from "../../services/storage-service";
-import { lessonProgress, searchItems, selectVariant } from "../../utils/learning";
+import { lessonProgress, searchItems, selectContinueLesson, selectVariant } from "../../utils/learning";
 import { CATEGORY_COVERS } from "../../utils/scenes";
 
 interface SceneCard {
@@ -58,12 +58,15 @@ Page({
   refresh() {
     const bundle = contentService.getBundle();
     const progress = storageService.getProgress();
-    const lesson = bundle.lessons.find((entry) => entry.id === progress.lastLessonId) || bundle.lessons[0];
+    const lesson = selectContinueLesson(bundle.lessons, progress.itemStates, progress.lastLessonId);
     const current = lesson ? lessonProgress(lesson.itemIds, progress.itemStates) : { studied: 0, total: 0 };
     const categories = bundle.categories.map((category) => {
       const lessons = bundle.lessons.filter((entry) => entry.categoryId === category.id);
       const nextLesson = lessons.find((entry) => lessonProgress(entry.itemIds, progress.itemStates).studied < entry.itemIds.length) || lessons[0];
-      const studiedLessonCount = lessons.filter((entry) => lessonProgress(entry.itemIds, progress.itemStates).studied > 0).length;
+      const studiedLessonCount = lessons.filter((entry) => {
+        const value = lessonProgress(entry.itemIds, progress.itemStates);
+        return value.total > 0 && value.studied === value.total;
+      }).length;
       return {
         id: category.id,
         title: category.title,
@@ -80,7 +83,7 @@ Page({
       continueTitle: lesson?.title || "暂无课程",
       continueProgress: `${current.studied} / ${current.total}`,
       continueLessonId: lesson?.id || "",
-      continueItemId: progress.lastItemId,
+      continueItemId: lesson?.id === progress.lastLessonId && current.studied < current.total ? progress.lastItemId : "",
       categories,
       favoriteCount: progress.favorites.length,
       historyCount: progress.history.length,

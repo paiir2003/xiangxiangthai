@@ -171,7 +171,7 @@ async function writeJson(filePath, value) {
   await fs.writeFile(filePath, `${JSON.stringify(value, null, 2)}\n`, "utf8");
 }
 
-export async function buildContent({ contentVersion = process.env.CONTENT_VERSION || "v2026.08.004" } = {}) {
+export async function buildContent({ contentVersion = process.env.CONTENT_VERSION || "v2026.08.005" } = {}) {
   const sourcePath = path.join(projectRoot, "content", "source", "content-source.json");
   const source = JSON.parse(await fs.readFile(sourcePath, "utf8"));
   const bundle = buildBundle(source, contentVersion);

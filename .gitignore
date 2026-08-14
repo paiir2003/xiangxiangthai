@@ -11,6 +11,7 @@ node_modules/
 .tmp/
 *.log
 *.inspect.ndjson
+outputs/tts/
 
 # Generated cloud content is rebuilt from the workbook
 content/generated/*

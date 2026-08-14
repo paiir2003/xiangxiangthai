@@ -12,6 +12,10 @@ interface WxAudioContext {
   play(): void;
   stop(): void;
   destroy(): void;
+  onCanplay(callback: () => void): void;
+  onPlay(callback: () => void): void;
+  onEnded(callback: () => void): void;
+  onStop(callback: () => void): void;
   onError(callback: (error: { errMsg: string }) => void): void;
 }
 

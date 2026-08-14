@@ -1,4 +1,4 @@
-import type { AudioResource, ContentBundle, GenderPreference, ItemVariant, LearningItem, LearningState } from "../types/content";
+import type { AudioResource, ContentBundle, GenderPreference, ItemVariant, LearningItem, LearningState, Lesson } from "../types/content";
 
 export interface QuizOption {
   itemId: string;
@@ -34,6 +34,21 @@ export function searchItems(bundle: ContentBundle, keyword: string): LearningIte
 
 export function lessonProgress(itemIds: string[], states: Record<string, LearningState>): { studied: number; total: number } {
   return { studied: itemIds.filter((id) => Boolean(states[id])).length, total: itemIds.length };
+}
+
+export function selectContinueLesson(
+  lessons: Lesson[],
+  states: Record<string, LearningState>,
+  lastLessonId: string,
+): Lesson | undefined {
+  const lastLesson = lessons.find((entry) => entry.id === lastLessonId);
+  if (lastLesson) {
+    const current = lessonProgress(lastLesson.itemIds, states);
+    if (current.studied < current.total) return lastLesson;
+  }
+  return lessons.find((entry) => lessonProgress(entry.itemIds, states).studied < entry.itemIds.length)
+    || lastLesson
+    || lessons[0];
 }
 
 export function todayKey(now = new Date()): string {
