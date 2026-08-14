@@ -107,6 +107,12 @@ Page({
     this.setData({ menuOpen: !this.data.menuOpen });
   },
 
+  closeMenu() {
+    this.setData({ menuOpen: false });
+  },
+
+  stopMenuTap() {},
+
   checkInToday() {
     if (this.data.checkedInToday) {
       wx.showToast({ title: "今天已经打卡", icon: "success" });

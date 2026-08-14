@@ -12,12 +12,6 @@
     </view>
   </view>
 
-  <view wx:if="{{menuOpen}}" class="quick-menu">
-    <button class="quick-menu-item" bindtap="openFavorites">收藏<text wx:if="{{favoriteCount}}"> · {{favoriteCount}}</text></button>
-    <button class="quick-menu-item" open-type="feedback">意见反馈</button>
-    <button class="quick-menu-item" bindtap="openAbout">关于与数据</button>
-  </view>
-
   <view class="habit-card">
     <view class="habit-heading-row">
       <view class="habit-heading"><icon type="success" size="20" color="#f5b800" /><text>一周打卡日历</text></view>
@@ -68,5 +62,19 @@
       </view>
       <text class="scene-arrow">›</text>
     </view>
+  </view>
+
+  <view wx:if="{{menuOpen}}" class="more-sheet-mask" bindtap="closeMenu"></view>
+  <view wx:if="{{menuOpen}}" class="more-sheet" role="dialog" aria-label="更多功能" catchtap="stopMenuTap">
+    <view class="more-sheet-heading">
+      <text class="more-sheet-title">更多功能</text>
+      <view class="more-sheet-close" role="button" aria-label="关闭更多功能" bindtap="closeMenu"><icon type="clear" size="20" color="#6f5e50" /></view>
+    </view>
+    <button class="more-sheet-item" bindtap="openFavorites">
+      <text>收藏</text>
+      <text class="more-sheet-meta">{{favoriteCount}} 条</text>
+    </button>
+    <button class="more-sheet-item" open-type="feedback">意见反馈</button>
+    <button class="more-sheet-item" bindtap="openAbout">关于与数据</button>
   </view>
 </view>
