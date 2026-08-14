@@ -29,7 +29,9 @@ Page({
       wx.showToast({ title: "暂无课程", icon: "none" });
       return;
     }
-    const initialIndex = query.itemId ? Math.max(lesson.itemIds.indexOf(query.itemId), 0) : 0;
+    const savedItemId = storageService.getLessonPosition(lesson.id);
+    const initialItemId = query.itemId || savedItemId;
+    const initialIndex = initialItemId ? Math.max(lesson.itemIds.indexOf(initialItemId), 0) : 0;
     this.setData({ lessonId: lesson.id, lessonTitle: lesson.title, itemIds: lesson.itemIds, total: lesson.itemIds.length, gender: storageService.getGender() });
     this.showItem(initialIndex);
   },

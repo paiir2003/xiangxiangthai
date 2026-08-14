@@ -1,5 +1,6 @@
 import type { GenderPreference, LearningState, LocalProgress } from "../types/content";
 import { todayKey } from "../utils/learning";
+import { normalizeProgress, updateLessonPosition, type StoredProgress } from "../utils/progress";
 
 const KEYS = {
   gender: "xxthai.gender",
@@ -11,10 +12,9 @@ const KEYS = {
 const emptyProgress = (): LocalProgress => ({
   itemStates: {},
   favorites: [],
-  history: [],
   daily: { date: todayKey(), completedItemIds: [] },
+  lessonPositions: {},
   lastLessonId: "",
-  lastItemId: "",
 });
 
 export const storageService = {
@@ -37,18 +37,16 @@ export const storageService = {
 
   setLastPosition(lessonId: string, itemId: string): void {
     const progress = this.getProgress();
-    progress.lastLessonId = lessonId;
-    progress.lastItemId = itemId;
-    this.saveProgress(progress);
+    this.saveProgress(updateLessonPosition(progress, lessonId, itemId));
+  },
+
+  getLessonPosition(lessonId: string): string {
+    return this.getProgress().lessonPositions[lessonId] || "";
   },
 
   getProgress(): LocalProgress {
-    const stored = wx.getStorageSync<LocalProgress>(KEYS.progress);
-    const progress = stored && stored.itemStates ? stored : emptyProgress();
-    if (!Array.isArray(progress.favorites)) progress.favorites = [];
-    if (!Array.isArray(progress.history)) progress.history = Object.keys(progress.itemStates).reverse();
-    if (progress.daily.date !== todayKey()) progress.daily = { date: todayKey(), completedItemIds: [] };
-    return progress;
+    const stored = wx.getStorageSync<StoredProgress>(KEYS.progress);
+    return stored ? normalizeProgress(stored, todayKey()) : emptyProgress();
   },
 
   saveProgress(progress: LocalProgress): void {
@@ -58,9 +56,7 @@ export const storageService = {
   markItem(itemId: string, lessonId: string, state: LearningState): LocalProgress {
     const progress = this.getProgress();
     progress.itemStates[itemId] = state;
-    progress.history = [itemId, ...progress.history.filter((id) => id !== itemId)].slice(0, 100);
-    progress.lastItemId = itemId;
-    progress.lastLessonId = lessonId;
+    updateLessonPosition(progress, lessonId, itemId);
     if (!progress.daily.completedItemIds.includes(itemId)) progress.daily.completedItemIds.push(itemId);
     this.saveProgress(progress);
     return progress;

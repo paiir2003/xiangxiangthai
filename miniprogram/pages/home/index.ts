@@ -31,7 +31,6 @@ Page({
     continueItemId: "",
     categories: [] as SceneCard[],
     favoriteCount: 0,
-    historyCount: 0,
     menuOpen: false,
     searchOpen: false,
     searchKeyword: "",
@@ -83,10 +82,9 @@ Page({
       continueTitle: lesson?.title || "暂无课程",
       continueProgress: `${current.studied} / ${current.total}`,
       continueLessonId: lesson?.id || "",
-      continueItemId: lesson?.id === progress.lastLessonId && current.studied < current.total ? progress.lastItemId : "",
+      continueItemId: lesson ? progress.lessonPositions[lesson.id] || "" : "",
       categories,
       favoriteCount: progress.favorites.length,
-      historyCount: progress.history.length,
     });
   },
 
@@ -126,11 +124,6 @@ Page({
   openFavorites() {
     this.setData({ menuOpen: false });
     wx.navigateTo({ url: "/pages/favorites/index" });
-  },
-
-  openHistory() {
-    this.setData({ menuOpen: false });
-    wx.navigateTo({ url: "/pages/history/index" });
   },
 
   openAbout() {

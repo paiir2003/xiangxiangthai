@@ -16,7 +16,7 @@
   <view class="card">
     <text class="card-title">数据与隐私</text>
     <text class="secondary-text info-line">无需微信登录，不收集昵称、头像或手机号。</text>
-    <text class="secondary-text info-line">学习记录、收藏和表达身份选择仅保存在本机。</text>
+    <text class="secondary-text info-line">课程进度、收藏和表达身份选择仅保存在本机。</text>
   </view>
 
   <button class="clear-button" bindtap="clearData">清除本地学习数据</button>

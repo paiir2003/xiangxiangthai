@@ -104,8 +104,7 @@ export interface ContentManifest {
 export interface LocalProgress {
   itemStates: Record<string, LearningState>;
   favorites: string[];
-  history: string[];
   daily: { date: string; completedItemIds: string[] };
+  lessonPositions: Record<string, string>;
   lastLessonId: string;
-  lastItemId: string;
 }

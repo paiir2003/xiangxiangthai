@@ -13,7 +13,6 @@
 
   <view wx:if="{{menuOpen}}" class="quick-menu">
     <button class="quick-menu-item" bindtap="openFavorites">收藏<text wx:if="{{favoriteCount}}"> · {{favoriteCount}}</text></button>
-    <button class="quick-menu-item" bindtap="openHistory">学习记录<text wx:if="{{historyCount}}"> · {{historyCount}}</text></button>
     <button class="quick-menu-item" open-type="feedback">意见反馈</button>
     <button class="quick-menu-item" bindtap="openAbout">关于与数据</button>
   </view>

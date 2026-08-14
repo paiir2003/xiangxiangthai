@@ -23,7 +23,7 @@ Page({
   clearData() {
     wx.showModal({
       title: "清除学习数据？",
-      content: "学习记录、收藏和表达身份选择都会被清除，课程内容不会删除。",
+      content: "课程进度、收藏和表达身份选择都会被清除，课程内容不会删除。",
       confirmText: "确认清除",
       confirmColor: "#a34237",
       success: (result) => {

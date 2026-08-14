@@ -3,7 +3,6 @@
     "pages/home/index",
     "pages/profile/index",
     "pages/favorites/index",
-    "pages/history/index",
     "pages/onboarding/index",
     "pages/lesson/index",
     "pages/quiz/index"
