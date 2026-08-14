@@ -88,10 +88,26 @@
   font-weight: 600;
 }
 
+.previous-button,
 .next-button {
+  box-sizing: border-box;
   width: 100%;
-  max-width: 686rpx;
-  margin: 0 auto;
+  min-width: 0;
+  margin: 0;
+  font-size: 30rpx;
+}
+
+.previous-button {
+  border: 2rpx solid #e2d4bb;
+  border-radius: 24rpx;
+  background: #ffffff;
+  color: #4a2a18;
+}
+
+.previous-button[disabled] {
+  border-color: #eee5d5;
+  background: #f8f3e9;
+  color: #a99b8d;
 }
 
 .lesson-bottom-action {
@@ -100,6 +116,9 @@
   right: 0;
   bottom: 0;
   left: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: 16rpx;
   box-sizing: border-box;
   padding: 16rpx 32rpx calc(16rpx + constant(safe-area-inset-bottom));
   padding: 16rpx 32rpx calc(16rpx + env(safe-area-inset-bottom));

@@ -24,6 +24,7 @@
     bindplay="onPlay"
   />
   <view class="lesson-bottom-action">
+    <button class="previous-button" disabled="{{currentIndex === 0}}" bindtap="previousItem">上一句</button>
     <button class="primary-button next-button" bindtap="nextItem">{{nextButtonText}}</button>
   </view>
 </view>

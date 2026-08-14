@@ -98,6 +98,11 @@ export function createLessonPage(): Record<string, unknown> & ThisType<any> {
       this.showItem(this.data.currentIndex);
     },
 
+    previousItem() {
+      if (this.data.currentIndex <= 0) return;
+      this.showItem(this.data.currentIndex - 1);
+    },
+
     nextItem() {
       if (this.data.item) storageService.markItem(this.data.item.id, this.data.lessonId, "known");
       if (this.data.currentIndex + 1 >= this.data.itemIds.length) {
