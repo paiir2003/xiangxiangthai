@@ -2,8 +2,8 @@ import { audioService } from "../services/audio-service";
 import { contentService } from "../services/content-service";
 import { storageService } from "../services/storage-service";
 import type { BreakdownPart, GenderPreference, ItemVariant, LearningItem } from "../types/content";
-import { hasGenderExpressionDifference, selectVariant } from "../utils/learning";
-import { getPackagedAudioResource, getQuizRoute } from "../utils/package-routing";
+import { hasGenderExpressionDifference, selectVariant, transformBreakdown } from "../utils/learning";
+import { getLessonRoute, getPackagedAudioResource, getQuizRoute } from "../utils/package-routing";
 
 export function createLessonPage(): Record<string, unknown> & ThisType<any> {
   return {
@@ -24,6 +24,20 @@ export function createLessonPage(): Record<string, unknown> & ThisType<any> {
       audioState: "idle" as "idle" | "loading" | "playing",
       audioSpeed: "" as "" | "normal" | "slow",
       nextButtonText: "下一句",
+    },
+
+    onShareAppMessage() {
+      const itemId = this.data.item?.id || "";
+      return {
+        title: this.data.lessonTitle ? `一起学习「${this.data.lessonTitle}」` : "一起学实用泰语",
+        path: this.data.lessonId ? getLessonRoute(this.data.lessonId, itemId) : "/pages/home/index",
+      };
+    },
+
+    onShareTimeline() {
+      return {
+        title: this.data.lessonTitle ? `一起学习「${this.data.lessonTitle}」` : "一起学实用泰语",
+      };
     },
 
     onLoad(query: { lessonId?: string; itemId?: string; restart?: string }) {
@@ -59,7 +73,7 @@ export function createLessonPage(): Record<string, unknown> & ThisType<any> {
         percent: this.data.total ? (index + 1) / this.data.total * 100 : 0,
         item,
         variant,
-        breakdown: item.breakdown.filter((part) => variant.thai.includes(part.thai)),
+        breakdown: transformBreakdown(item.breakdown, storageService.getGender()).filter((part) => variant.thai.includes(part.thai)),
         showGenderSwitch: hasGenderExpressionDifference(item),
         favorite: progress.favorites.includes(item.id),
         audioState: "idle",

@@ -1,23 +1,29 @@
 <view class="page">
-  <input class="search-input" type="text" placeholder="搜索：不要辣、去机场……" value="{{searchKeyword}}" bindinput="onSearchInput" />
+  <input wx:if="{{showSearch}}" class="search-input" type="text" placeholder="搜索：不要辣、去机场……" value="{{searchKeyword}}" bindinput="onSearchInput" />
+
+  <text wx:if="{{singleCategory}}" class="secondary-text sub-topic-hint">选择子主题，每个子主题 5 句</text>
 
   <view wx:if="{{searchKeyword}}" class="search-results">
     <text class="section-title">搜索结果</text>
-    <view class="result-row" role="button" wx:for="{{searchResults}}" wx:key="id" data-id="{{item.lessonId}}" bindtap="openLesson">
+    <view class="result-row {{item.locked ? 'is-locked' : ''}}" role="button" wx:for="{{searchResults}}" wx:key="id" data-id="{{item.lessonId}}" data-locked="{{item.locked}}" data-unlock-text="{{item.unlockText}}" bindtap="openLesson">
       <text>{{item.chinese}}</text><text class="thai-preview">{{item.thai}}</text>
+      <text wx:if="{{item.locked}}" class="lock-badge">🔒</text>
     </view>
     <text wx:if="{{searchResults.length === 0}}" class="secondary-text">没有找到相关表达</text>
   </view>
 
   <block wx:else>
     <view wx:for="{{categories}}" wx:key="id" class="category-section">
-      <view class="category-header">
+      <view wx:if="{{!singleCategory}}" class="category-header">
         <text class="section-title category-name">{{item.title}}</text>
         <text class="secondary-text">{{item.description}}</text>
       </view>
-      <view class="lesson-row" role="button" wx:for="{{item.lessons}}" wx:for-item="lesson" wx:key="id" data-id="{{lesson.id}}" bindtap="openLesson">
+      <view class="lesson-row {{lesson.locked ? 'is-locked' : ''}}" role="button" wx:for="{{item.lessons}}" wx:for-item="lesson" wx:key="id" data-id="{{lesson.id}}" data-locked="{{lesson.locked}}" data-unlock-text="{{lesson.unlockText}}" bindtap="openLesson">
         <view class="lesson-copy"><text class="lesson-title">{{lesson.title}}</text><text class="secondary-text">{{lesson.summary}}</text></view>
-        <text>›</text>
+        <view class="lesson-meta">
+          <text wx:if="{{lesson.locked}}" class="unlock-hint">{{lesson.unlockText}}</text>
+          <text class="chevron">{{lesson.locked ? '🔒' : '›'}}</text>
+        </view>
       </view>
       <text wx:if="{{item.lessons.length === 0}}" class="secondary-text empty-copy">内容准备中</text>
     </view>

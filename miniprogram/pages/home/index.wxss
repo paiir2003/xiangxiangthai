@@ -54,18 +54,19 @@
   justify-content: center;
   flex: none;
   box-sizing: border-box;
-  width: 76rpx;
-  min-width: 76rpx;
+  width: auto;
+  min-width: 136rpx;
   height: 76rpx;
   margin: 0;
-  padding: 5rpx;
+  padding: 5rpx 14rpx 5rpx 6rpx;
   border: 2rpx solid #efbf31;
-  border-radius: 50%;
+  border-radius: 40rpx;
   background: #fffdf7;
   box-shadow: 0 6rpx 16rpx rgba(124, 84, 35, 0.12);
 }
 
-.profile-avatar { display: block; width: 100%; height: 100%; border-radius: 50%; }
+.profile-avatar { display: block; flex: none; width: 62rpx; height: 62rpx; border-radius: 50%; }
+.profile-label { margin-left: 8rpx; color: #4a2a18; font-size: 28rpx; font-weight: 600; }
 
 .habit-card {
   margin-bottom: 20rpx;
@@ -77,9 +78,7 @@
 
 .habit-heading-row,
 .habit-heading,
-.habit-stats,
-.reminder-row,
-.reminder-copy {
+.habit-stats {
   display: flex;
   align-items: center;
 }
@@ -97,23 +96,6 @@
 .week-status { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 46rpx; height: 46rpx; margin: 10rpx auto 0; border-radius: 50%; background: #f3ead9; }
 .week-status.is-checked { background: #f5b800; }
 .week-status.is-today { border: 4rpx solid #f5b800; box-shadow: inset 0 0 0 4rpx #fff9ec; }
-
-.reminder-row {
-  justify-content: space-between;
-  box-sizing: border-box;
-  width: 100%;
-  margin: 0 0 20rpx;
-  padding: 20rpx 24rpx;
-  border: 2rpx solid #eadfc9;
-  border-radius: 26rpx;
-  background: rgba(255, 255, 255, 0.62);
-  color: #4a2a18;
-  text-align: left;
-}
-.reminder-copy { align-items: flex-start; flex-direction: column; min-width: 0; }
-.reminder-title { font-size: 29rpx; font-weight: 600; }
-.reminder-status { margin-top: 4rpx; color: #6f5e50; font-size: 26rpx; }
-.reminder-action { flex: none; margin-left: 18rpx; color: #8b735f; font-size: 27rpx; }
 
 .continue-strip {
   padding: 20rpx 22rpx;
@@ -134,6 +116,11 @@
 .daily-count { display: block; margin-top: 8rpx; color: #6f5e50; font-size: 28rpx; text-align: right; }
 
 .section-title { margin: 28rpx 8rpx 16rpx; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; margin: 28rpx 8rpx 16rpx; }
+.section-heading .section-title { margin: 0; }
+.more-link { display: flex; align-items: center; gap: 4rpx; padding: 8rpx; color: #8b735f; }
+.more-text { font-size: 28rpx; }
+.more-arrow { font-size: 34rpx; line-height: 1; }
 .scene-list { overflow: hidden; border: 2rpx solid #eadfc9; border-radius: 30rpx; background: rgba(255, 255, 255, 0.62); }
 .scene-row {
   display: flex;

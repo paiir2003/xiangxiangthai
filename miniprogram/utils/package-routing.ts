@@ -1,15 +1,23 @@
 import type { AudioResource } from "../types/content";
 
 const PACKAGE_BY_LESSON_PREFIX: Record<string, string> = {
-  pron: "foundation",
-  basic: "foundation",
-  food: "dining",
-  nightlife: "dining",
-  transport: "travel",
-  emergency: "travel",
-  shopping: "essentials",
-  stay: "essentials",
+  basic: "basic", nightlife: "nightlife", visa: "visa", money: "money", travel: "travel",
+  transport: "transport", stay: "stay", numbers: "numbers", time: "time", weather: "weather",
+  convenience: "convenience", shopping: "shopping", attractions: "attractions", food: "food",
+  nightmarket: "nightmarket", social: "social", spa: "spa", festival: "festival",
+  emergency: "emergency", health: "health",
 };
+
+// 本次上传打包的场景（其余 8 个场景内容保留在 content.json，第二批加回对应分包即可，无需改内容）。
+// 注意：这里存的是 content.json 中 category.id 的完整值（如 cat_basic），不是 lessonId 前缀。
+export const PACKAGED_CATEGORY_IDS: readonly string[] = [
+  "cat_basic", "cat_visa", "cat_travel", "cat_transport", "cat_stay", "cat_money",
+  "cat_food", "cat_nightlife", "cat_numbers", "cat_time", "cat_attractions", "cat_convenience",
+];
+
+export function isCategoryPackaged(categoryId: string): boolean {
+  return PACKAGED_CATEGORY_IDS.includes(categoryId);
+}
 
 export function getCoursePackageName(lessonId: string): string {
   const prefix = lessonId.split("_")[1] || "";

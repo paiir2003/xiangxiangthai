@@ -1,4 +1,4 @@
-import type { AudioResource, ContentBundle, GenderPreference, ItemVariant, LearningItem, LearningState, Lesson } from "../types/content";
+import type { AudioResource, BreakdownPart, ContentBundle, GenderPreference, ItemVariant, LearningItem, LearningState, Lesson } from "../types/content";
 
 export interface QuizOption {
   itemId: string;
@@ -35,7 +35,52 @@ export function hasGenderExpressionDifference(item: LearningItem): boolean {
   const female = item.variants.find((entry) => entry.type === "女性");
   if (!male || !female) return false;
   return male.thai.trim() !== female.thai.trim()
-    || male.romanization.trim() !== female.romanization.trim();
+    || male.romanization.trim() !== female.romanization.trim()
+    || male.audio.normal.id !== female.audio.normal.id
+    || male.audio.slow.id !== female.audio.slow.id;
+}
+
+const GENDER_TRANSFORM: Record<GenderPreference, Record<string, string>> = {
+  male: {
+    ค่ะ: "ครับ",
+    คะ: "ครับ",
+    ฉัน: "ผม",
+    kâ: "kráp",
+    "khá": "kráp",
+    chǎn: "pǒm",
+  },
+  female: {
+    ครับ: "ค่ะ",
+    ผม: "ฉัน",
+    kráp: "kâ",
+    pǒm: "chǎn",
+  },
+};
+
+function transformToken(value: string, map: Record<string, string>): string {
+  let result = value;
+  for (const [from, to] of Object.entries(map)) {
+    result = result.split(from).join(to);
+  }
+  return result;
+}
+
+function transformGenderNote(text: string, gender: GenderPreference): string {
+  if (gender === "male") {
+    return text.replace(/女性/g, "男性");
+  }
+  return text.replace(/男性/g, "女性");
+}
+
+export function transformBreakdown(parts: BreakdownPart[], gender: GenderPreference): BreakdownPart[] {
+  const map = GENDER_TRANSFORM[gender];
+  return parts.map((part) => ({
+    ...part,
+    thai: transformGenderNote(transformToken(part.thai, map), gender),
+    romanization: transformGenderNote(transformToken(part.romanization, map), gender),
+    chinese: transformGenderNote(part.chinese, gender),
+    note: transformGenderNote(part.note, gender),
+  }));
 }
 
 export function buildQuizSummary(score: number, total: number): QuizSummary {

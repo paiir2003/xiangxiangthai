@@ -33,7 +33,7 @@ $schemas = [ordered]@{
         columns = [ordered]@{
             id = "id*"; categoryId = "场景 ID*"; title = "课程标题*"; summary = "课程简介*"
             order = "排序*"; estimatedMinutes = "预计分钟*"; itemIds = "学习卡 ID（|分隔）*"
-            dialogueIds = "对话 ID（|分隔）"; status = "状态*"; notes = "备注"
+            dialogueIds = "对话 ID（|分隔）"; status = "状态*"; notes = "备注"; unlock = "解锁方式"
         }
     }
     items = [ordered]@{
@@ -151,6 +151,24 @@ finally {
     Release-ComObject $excel
     [GC]::Collect()
     [GC]::WaitForPendingFinalizers()
+}
+
+# 将课程的「解锁方式」文本转换为 unlock 对象（build-content.mjs 需要 {type, days}）
+if ($result.ContainsKey("lessons")) {
+    $converted = @()
+    foreach ($les in $result["lessons"]) {
+        $unlockObj = [ordered]@{ type = "free" }
+        if ($les.unlock -match "连续打卡\s*(\d+)\s*天") {
+            $unlockObj = [ordered]@{ type = "streak"; days = [int]$Matches[1] }
+        }
+        $newLesson = [ordered]@{}
+        foreach ($prop in $les.PSObject.Properties) {
+            if ($prop.Name -eq "unlock") { $newLesson["unlock"] = $unlockObj }
+            else { $newLesson[$prop.Name] = $prop.Value }
+        }
+        $converted += [pscustomobject]$newLesson
+    }
+    $result["lessons"] = $converted
 }
 
 $outputDirectory = Split-Path -Parent $OutputPath

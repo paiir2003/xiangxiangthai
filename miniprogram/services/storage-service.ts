@@ -8,13 +8,7 @@ const KEYS = {
   progress: "xxthai.progress",
   cachedContent: "xxthai.cachedContent",
   checkInDates: "xxthai.checkInDates",
-  reminder: "xxthai.reminder",
 } as const;
-
-export interface ReminderPreference {
-  enabled: boolean;
-  time: string;
-}
 
 const emptyProgress = (): LocalProgress => ({
   itemStates: {},
@@ -89,21 +83,11 @@ export const storageService = {
     return dates;
   },
 
-  getReminder(): ReminderPreference {
-    const value = wx.getStorageSync<ReminderPreference>(KEYS.reminder);
-    return value && /^\d{2}:\d{2}$/.test(value.time) ? value : { enabled: false, time: "20:30" };
-  },
-
-  setReminder(value: ReminderPreference): void {
-    wx.setStorageSync(KEYS.reminder, value);
-  },
-
   clearUserData(): void {
     wx.removeStorageSync(KEYS.gender);
     wx.removeStorageSync(KEYS.onboarding);
     wx.removeStorageSync(KEYS.progress);
     wx.removeStorageSync(KEYS.checkInDates);
-    wx.removeStorageSync(KEYS.reminder);
   },
 
   getCachedContent<T>(): T | null {

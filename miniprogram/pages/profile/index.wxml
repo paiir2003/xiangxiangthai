@@ -33,11 +33,5 @@
     <view class="menu-row" role="button" aria-label="打开我的收藏" bindtap="openFavorites">
       <view><text class="menu-title">我的收藏</text><text class="menu-subtitle">已收藏 {{favoriteCount}} 句表达</text></view><text class="menu-arrow">›</text>
     </view>
-    <view class="menu-row" role="button" aria-label="设置学习提醒" bindtap="configureReminder">
-      <view><text class="menu-title">学习提醒</text><text class="menu-subtitle">{{reminderEnabled ? '每天 ' + reminderTime : '点击设置每日提醒'}}</text></view><text class="menu-arrow">›</text>
-    </view>
-    <view class="menu-row" role="button" aria-label="返回首页" bindtap="backHome">
-      <view><text class="menu-title">返回首页</text><text class="menu-subtitle">继续今天的泰语学习</text></view><text class="menu-arrow">›</text>
-    </view>
   </view>
 </view>

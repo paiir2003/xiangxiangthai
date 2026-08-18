@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "学习",
+  "usingComponents": {
+    "learning-card": "/components/learning-card/index"
+  }
+}

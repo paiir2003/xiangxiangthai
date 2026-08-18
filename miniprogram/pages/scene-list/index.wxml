@@ -1,0 +1,16 @@
+<view class="page scene-list-page">
+  <text class="page-title">生活场景</text>
+  <text class="page-subtitle">选择你想学习的场景，每天 5 句</text>
+
+  <view class="scene-list">
+    <view class="scene-row" role="button" wx:for="{{categories}}" wx:key="id" data-category-id="{{item.id}}" bindtap="openCategory">
+      <image class="scene-cover" src="{{item.cover}}" mode="aspectFill" />
+      <view class="scene-copy">
+        <text class="scene-title">{{item.title}}</text>
+        <text class="scene-description">{{item.description}}</text>
+        <text class="scene-meta">{{item.lessonCount}} 课 · 已学 {{item.studiedLessonCount}} 课</text>
+      </view>
+      <text class="scene-arrow">›</text>
+    </view>
+  </view>
+</view>

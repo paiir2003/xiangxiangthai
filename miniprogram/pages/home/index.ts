@@ -1,8 +1,8 @@
 import { contentService } from "../../services/content-service";
 import { storageService } from "../../services/storage-service";
 import { lessonProgress, selectContinueLesson } from "../../utils/learning";
-import { buildWeekDays, countCurrentStreak, localDateKey, nextReminderTimestamp, type WeekDayStatus } from "../../utils/habit";
-import { getLessonRoute } from "../../utils/package-routing";
+import { buildWeekDays, countCurrentStreak, localDateKey, type WeekDayStatus } from "../../utils/habit";
+import { getLessonRoute, isCategoryPackaged } from "../../utils/package-routing";
 import { CATEGORY_COVERS } from "../../utils/scenes";
 
 interface SceneCard {
@@ -15,6 +15,8 @@ interface SceneCard {
   studiedLessonCount: number;
 }
 
+const HOME_SCENE_PREVIEW_COUNT = 5;
+
 Page({
   data: {
     dailyCount: 0,
@@ -24,13 +26,27 @@ Page({
     continueLessonId: "",
     continueItemId: "",
     categories: [] as SceneCard[],
+    displayedCategories: [] as SceneCard[],
+    hiddenSceneCount: 0,
+    hasMoreScenes: false,
     weekDays: [] as WeekDayStatus[],
     weekCheckInCount: 0,
     streakDays: 0,
     checkedInToday: false,
-    reminderEnabled: false,
-    reminderTime: "20:30",
     updateNotice: "",
+  },
+
+  onShareAppMessage() {
+    return {
+      title: "象象泰语：每天学 5 句实用泰语",
+      path: "/pages/home/index",
+    };
+  },
+
+  onShareTimeline() {
+    return {
+      title: "象象泰语：每天学 5 句实用泰语",
+    };
   },
 
   onShow() {
@@ -52,28 +68,30 @@ Page({
   refresh() {
     const bundle = contentService.getBundle();
     const progress = storageService.getProgress();
-    const lesson = selectContinueLesson(bundle.lessons, progress.itemStates, progress.lastLessonId);
+    const packagedLessons = bundle.lessons.filter((entry) => isCategoryPackaged(entry.categoryId));
+    const lesson = selectContinueLesson(packagedLessons, progress.itemStates, progress.lastLessonId);
     const current = lesson ? lessonProgress(lesson.itemIds, progress.itemStates) : { studied: 0, total: 0 };
-    const categories = bundle.categories.map((category) => {
-      const lessons = bundle.lessons.filter((entry) => entry.categoryId === category.id);
-      const nextLesson = lessons.find((entry) => lessonProgress(entry.itemIds, progress.itemStates).studied < entry.itemIds.length) || lessons[0];
-      const studiedLessonCount = lessons.filter((entry) => {
-        const value = lessonProgress(entry.itemIds, progress.itemStates);
-        return value.total > 0 && value.studied === value.total;
-      }).length;
-      return {
-        id: category.id,
-        title: category.title,
-        description: category.description,
-        cover: CATEGORY_COVERS[category.id] || "/assets/brand/avatar.jpg",
-        lessonId: nextLesson?.id || "",
-        lessonCount: lessons.length,
-        studiedLessonCount,
-      };
-    });
+    const categories = bundle.categories
+      .filter((category) => isCategoryPackaged(category.id))
+      .map((category) => {
+        const lessons = bundle.lessons.filter((entry) => entry.categoryId === category.id);
+        const nextLesson = lessons.find((entry) => lessonProgress(entry.itemIds, progress.itemStates).studied < entry.itemIds.length) || lessons[0];
+        const studiedLessonCount = lessons.filter((entry) => {
+          const value = lessonProgress(entry.itemIds, progress.itemStates);
+          return value.total > 0 && value.studied === value.total;
+        }).length;
+        return {
+          id: category.id,
+          title: category.title,
+          description: category.description,
+          cover: CATEGORY_COVERS[category.id] || "/assets/brand/avatar.jpg",
+          lessonId: nextLesson?.id || "",
+          lessonCount: lessons.length,
+          studiedLessonCount,
+        };
+      });
     const checkInDates = storageService.getCheckInDates();
     const weekDays = buildWeekDays(checkInDates);
-    const reminder = storageService.getReminder();
     this.setData({
       dailyCount: Math.min(progress.daily.completedItemIds.length, 5),
       dailyPercent: Math.min(progress.daily.completedItemIds.length / 5 * 100, 100),
@@ -82,12 +100,13 @@ Page({
       continueLessonId: lesson?.id || "",
       continueItemId: lesson ? progress.lessonPositions[lesson.id] || "" : "",
       categories,
+      displayedCategories: categories.slice(0, HOME_SCENE_PREVIEW_COUNT),
+      hiddenSceneCount: Math.max(0, categories.length - HOME_SCENE_PREVIEW_COUNT),
+      hasMoreScenes: categories.length > HOME_SCENE_PREVIEW_COUNT,
       weekDays,
       weekCheckInCount: weekDays.filter((day) => day.checked).length,
       streakDays: countCurrentStreak(checkInDates),
       checkedInToday: checkInDates.includes(localDateKey()),
-      reminderEnabled: reminder.enabled,
-      reminderTime: reminder.time,
     });
   },
 
@@ -96,8 +115,9 @@ Page({
     wx.navigateTo({ url: getLessonRoute(this.data.continueLessonId, this.data.continueItemId) });
   },
 
-  openCategory(event: { currentTarget: { dataset: { lessonId: string } } }) {
-    if (event.currentTarget.dataset.lessonId) wx.navigateTo({ url: getLessonRoute(event.currentTarget.dataset.lessonId) });
+  openCategory(event: { currentTarget: { dataset: { categoryId: string } } }) {
+    const categoryId = event.currentTarget.dataset.categoryId;
+    if (categoryId) wx.navigateTo({ url: `/pages/learn/index?categoryId=${encodeURIComponent(categoryId)}` });
   },
 
   checkInToday() {
@@ -119,45 +139,11 @@ Page({
     wx.showToast({ title: "打卡成功", icon: "success" });
   },
 
-  configureReminder() {
-    if (this.data.reminderEnabled) {
-      wx.showModal({
-        title: "提醒已加入手机日历",
-        content: `当前设置为每天 ${this.data.reminderTime}。如需修改或删除，请在手机系统日历中管理“象象泰语 · 每日学习”。`,
-        showCancel: false,
-      });
-      return;
-    }
-    const choices = ["20:00", "20:30", "21:00", "21:30"];
-    wx.showActionSheet({
-      alertText: "选择每天的学习提醒时间",
-      itemList: choices.map((time) => `每天 ${time}`),
-      success: ({ tapIndex }) => this.addCalendarReminder(choices[tapIndex]),
-    });
-  },
-
-  addCalendarReminder(time: string) {
-    if (!wx.canIUse("addPhoneRepeatCalendar")) {
-      wx.showModal({ title: "当前微信版本不支持", content: "请更新微信后再设置学习提醒。", showCancel: false });
-      return;
-    }
-    wx.addPhoneRepeatCalendar({
-      title: "象象泰语 · 每日学习",
-      description: "打开象象泰语，完成今天的 5 句学习。",
-      startTime: nextReminderTimestamp(time),
-      alarm: true,
-      alarmOffset: 0,
-      repeatInterval: "day",
-      success: () => {
-        storageService.setReminder({ enabled: true, time });
-        this.setData({ reminderEnabled: true, reminderTime: time });
-        wx.showToast({ title: "提醒已加入日历", icon: "success" });
-      },
-      fail: () => wx.showToast({ title: "未能添加提醒", icon: "none" }),
-    });
-  },
-
   openProfile() {
     wx.navigateTo({ url: "/pages/profile/index" });
+  },
+
+  openSceneList() {
+    wx.navigateTo({ url: "/pages/scene-list/index" });
   },
 });

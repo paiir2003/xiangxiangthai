@@ -23,8 +23,7 @@
   </view>
 
   <view class="details">
-    <text class="details-title">逐词解析与使用说明</text>
-    <text class="usage-note">{{item.usageNote}}</text>
+    <text class="details-title">逐词解析</text>
     <view class="breakdown-row" wx:for="{{breakdown}}" wx:key="thai">
       <view class="breakdown-word">
         <text class="breakdown-thai" lang="th">{{item.thai}}</text>
@@ -35,6 +34,5 @@
         <text class="breakdown-note">{{item.note}}</text>
       </view>
     </view>
-    <text wx:if="{{item.commonMistake}}" class="warning">容易读错：{{item.commonMistake}}</text>
   </view>
 </view>

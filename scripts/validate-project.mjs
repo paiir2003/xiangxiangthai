@@ -88,8 +88,11 @@ for (const file of files.filter((entry) => entry.endsWith(".ts") || entry.endsWi
 const manifest = JSON.parse(await fs.readFile(path.join(projectRoot, "cloud-dist", "current.json"), "utf8"));
 const bundle = JSON.parse(await fs.readFile(path.join(projectRoot, "cloud-dist", manifest.contentFile), "utf8"));
 const packageByLessonPrefix = {
-  pron: "foundation", basic: "foundation", food: "dining", nightlife: "dining",
-  transport: "travel", emergency: "travel", shopping: "essentials", stay: "essentials",
+  basic: "basic", nightlife: "nightlife", visa: "visa", money: "money", travel: "travel",
+  transport: "transport", stay: "stay", numbers: "numbers", time: "time", weather: "weather",
+  convenience: "convenience", shopping: "shopping", attractions: "attractions", food: "food",
+  nightmarket: "nightmarket", social: "social", spa: "spa", festival: "festival",
+  emergency: "emergency", health: "health",
 };
 if (manifest.contentVersion !== bundle.meta.contentVersion) errors.push("current.json 与内容版本不一致");
 if (manifest.counts.items !== bundle.items.length) errors.push("current.json 学习卡数量不一致");

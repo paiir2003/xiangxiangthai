@@ -13,20 +13,12 @@
 .romanization,
 .meaning-label,
 .meaning-title,
-.usage-note,
 .details-title,
-.warning,
 .breakdown-thai,
 .breakdown-romanization,
 .breakdown-chinese,
 .breakdown-note {
   display: block;
-}
-
-.usage-note,
-.warning {
-  color: #6f5e50;
-  font-size: 28rpx;
 }
 
 .thai {
@@ -144,8 +136,4 @@
 .breakdown-chinese {
   font-size: 28rpx;
   line-height: 1.4;
-}
-
-.warning {
-  margin-top: 12rpx;
 }

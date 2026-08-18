@@ -66,6 +66,7 @@ export interface Lesson {
   itemIds: string[];
   dialogueIds: string[];
   status: string;
+  unlock?: { type: "free" | "streak"; days?: number };
 }
 
 export interface Dialogue {

@@ -9,6 +9,7 @@
     </view>
     <view class="profile-button" role="button" aria-label="打开个人中心" bindtap="openProfile">
       <image class="profile-avatar" src="/assets/brand/avatar.jpg" mode="aspectFill" />
+      <text class="profile-label">我的</text>
     </view>
   </view>
 
@@ -32,14 +33,6 @@
     </view>
   </view>
 
-  <view class="reminder-row" role="button" aria-label="设置学习提醒" bindtap="configureReminder">
-    <view class="reminder-copy">
-      <text class="reminder-title">学习提醒 {{reminderTime}}</text>
-      <text class="reminder-status">{{reminderEnabled ? '已加入手机日历' : '点击设置每日提醒'}}</text>
-    </view>
-    <text class="reminder-action">{{reminderEnabled ? '说明' : '设置'}} ›</text>
-  </view>
-
   <view class="continue-strip">
     <view class="continue-row">
       <view class="continue-copy"><text class="continue-label">继续学习</text><text class="continue-title">{{continueTitle}}</text></view>
@@ -51,9 +44,15 @@
   </view>
 
   <text wx:if="{{updateNotice}}" class="secondary-text update-notice">{{updateNotice}}</text>
-  <text class="section-title">生活场景</text>
+  <view class="section-heading">
+    <text class="section-title">生活场景</text>
+    <view wx:if="{{hasMoreScenes}}" class="more-link" role="button" aria-label="查看更多场景" bindtap="openSceneList">
+      <text class="more-text">更多({{hiddenSceneCount}})</text>
+      <text class="more-arrow">›</text>
+    </view>
+  </view>
   <view class="scene-list">
-    <view class="scene-row" role="button" wx:for="{{categories}}" wx:key="id" data-lesson-id="{{item.lessonId}}" bindtap="openCategory">
+    <view class="scene-row" role="button" wx:for="{{displayedCategories}}" wx:key="id" data-category-id="{{item.id}}" bindtap="openCategory">
       <image class="scene-cover" src="{{item.cover}}" mode="aspectFill" />
       <view class="scene-copy">
         <text class="scene-title">{{item.title}}</text>

@@ -12,6 +12,19 @@ Page({
     percent: 0,
   },
 
+  onShareAppMessage() {
+    return {
+      title: `我刚完成「${this.data.lessonTitle}」测试，来一起学泰语吧`,
+      path: "/pages/home/index",
+    };
+  },
+
+  onShareTimeline() {
+    return {
+      title: `我刚完成「${this.data.lessonTitle}」测试，来一起学泰语吧`,
+    };
+  },
+
   onLoad(query: { lessonId?: string; score?: string; total?: string }) {
     const lessonId = query.lessonId || "";
     const lesson = contentService.getBundle().lessons.find((entry) => entry.id === lessonId);

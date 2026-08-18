@@ -1,6 +1,8 @@
 {
   "pages": [
     "pages/home/index",
+    "pages/scene-list/index",
+    "pages/learn/index",
     "pages/profile/index",
     "pages/achievements/index",
     "pages/favorites/index",
@@ -8,26 +10,18 @@
     "pages/quiz-result/index"
   ],
   "subpackages": [
-    {
-      "root": "packages/foundation",
-      "name": "foundation",
-      "pages": ["pages/lesson/index", "pages/quiz/index"]
-    },
-    {
-      "root": "packages/dining",
-      "name": "dining",
-      "pages": ["pages/lesson/index", "pages/quiz/index"]
-    },
-    {
-      "root": "packages/travel",
-      "name": "travel",
-      "pages": ["pages/lesson/index", "pages/quiz/index"]
-    },
-    {
-      "root": "packages/essentials",
-      "name": "essentials",
-      "pages": ["pages/lesson/index", "pages/quiz/index"]
-    }
+    { "root": "packages/basic", "name": "basic", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/visa", "name": "visa", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/travel", "name": "travel", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/transport", "name": "transport", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/stay", "name": "stay", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/money", "name": "money", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/food", "name": "food", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/nightlife", "name": "nightlife", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/numbers", "name": "numbers", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/time", "name": "time", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/attractions", "name": "attractions", "pages": ["pages/lesson/index", "pages/quiz/index"] },
+    { "root": "packages/convenience", "name": "convenience", "pages": ["pages/lesson/index", "pages/quiz/index"] }
   ],
   "window": {
     "navigationBarTitleText": "象象泰语",

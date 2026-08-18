@@ -47,9 +47,23 @@ export function countCurrentStreak(checkedDates: string[], today = new Date()): 
   return count;
 }
 
-export function nextReminderTimestamp(time: string, now = new Date()): number {
-  const [hour, minute] = time.split(":").map(Number);
-  const next = new Date(now.getFullYear(), now.getMonth(), now.getDate(), hour, minute, 0, 0);
-  if (next.getTime() <= now.getTime()) next.setDate(next.getDate() + 1);
-  return Math.floor(next.getTime() / 1000);
+// 历史最长连续打卡天数：用于成就解锁判定（断了不回收已解锁内容）
+export function maxConsecutiveStreak(checkedDates: string[]): number {
+  const sorted = Array.from(new Set(checkedDates))
+    .filter((key) => /^\d{4}-\d{2}-\d{2}$/.test(key))
+    .sort();
+  let max = 0;
+  let run = 0;
+  let prev: Date | null = null;
+  for (const key of sorted) {
+    const cur = new Date(`${key}T12:00:00`);
+    if (prev && cur.getTime() - prev.getTime() === DAY_MS) {
+      run += 1;
+    } else {
+      run = 1;
+    }
+    if (run > max) max = run;
+    prev = cur;
+  }
+  return max;
 }

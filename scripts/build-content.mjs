@@ -153,6 +153,7 @@ export function buildBundle(source, contentVersion) {
       id: row.id, categoryId: row.categoryId, title: row.title, summary: row.summary,
       order: Number(row.order), estimatedMinutes: Number(row.estimatedMinutes),
       itemIds: splitIds(row.itemIds), dialogueIds: splitIds(row.dialogueIds), status: row.status,
+      unlock: row.unlock || { type: "free" },
     })),
     items: source.items.map((row) => ({
       id: row.id, lessonId: row.lessonId, order: Number(row.order), chinese: row.chinese,

@@ -26,6 +26,19 @@ export function createQuizPage(): Record<string, unknown> & ThisType<any> {
       confirmText: "确认",
     },
 
+    onShareAppMessage() {
+      return {
+        title: this.data.lessonTitle ? `挑战「${this.data.lessonTitle}」泰语测试` : "来挑战泰语测试",
+        path: "/pages/home/index",
+      };
+    },
+
+    onShareTimeline() {
+      return {
+        title: this.data.lessonTitle ? `挑战「${this.data.lessonTitle}」泰语测试` : "来挑战泰语测试",
+      };
+    },
+
     onLoad(query: { lessonId?: string }) {
       const bundle = contentService.getBundle();
       const lesson = bundle.lessons.find((entry) => entry.id === query.lessonId);
